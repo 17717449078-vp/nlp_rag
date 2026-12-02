@@ -14,5 +14,21 @@
   {"id":"pn","name":"PN 结","aliases":["pn结及其能带图","p-n结"],"section":"6.1 pn 结及其能带图","pdf_page":169,"print_page":156},
   {"id":"builtin","name":"内建电势","aliases":["内建电场","接触电势差","内建电势差"],"section":"6.1.4 pn 结接触电势差","pdf_page":172,"print_page":159},
   {"id":"absorption","name":"本征吸收","aliases":["吸收长波限","吸收边","吸收阈值"],"section":"10.2 半导体的光吸收 · 本征吸收","pdf_page":289,"print_page":276},
-  {"id":"laser","name":"半导体激光","aliases":["半导体激光器","半导体LD"],"section":"10.6 半导体激光","pdf_page":310,"print_page":297}
+  {"id":"laser","name":"半导体激光","aliases":["半导体激光器","半导体LD"],"section":"10.6 半导体激光","pdf_page":310,"print_page":297},
+  {"id":"effective-mass","name":"有效质量","aliases":["电子有效质量","能带曲率","带底有效质量"],"section":"1.3.1 半导体中 E(k) 与 k 的关系","pdf_page":25,"print_page":12},
+  {"id":"density-of-states","name":"状态密度","aliases":["能态密度","导带状态密度","价带状态密度"],"section":"3.1.2 状态密度","pdf_page":70,"print_page":57},
+  {"id":"carrier-product","name":"平衡载流子浓度乘积","aliases":["载流子浓度乘积","质量作用定律","电子空穴浓度乘积","n0p0","ni²"],"section":"3.2.4 载流子浓度乘积","pdf_page":77,"print_page":64},
+  {"id":"excess-carriers","name":"非平衡载流子","aliases":["过剩载流子","非平衡载流子注入","光注入"],"section":"5.1 非平衡载流子的注入与复合","pdf_page":139,"print_page":126},
+  {"id":"quasi-fermi","name":"准费米能级","aliases":["准费米能","准费米能级分裂"],"section":"5.3 准费米能级","pdf_page":142,"print_page":129},
+  {"id":"depletion-region","name":"耗尽层","aliases":["耗尽区","耗尽宽度","空间电荷区"],"section":"6.1.2 空间电荷区","pdf_page":171,"print_page":158},
+  {"id":"pn-iv","name":"PN 结伏安特性","aliases":["PN 结电流电压特性","PN 结电流–电压特性","PN结I-V特性","PN结伏安曲线"],"section":"6.2 pn 结电流—电压特性","pdf_page":174,"print_page":161},
+  {"id":"junction-capacitance","name":"PN 结电容","aliases":["结电容","势垒电容","扩散电容"],"section":"6.3.1 pn 结电容的来源","pdf_page":184,"print_page":171},
+  {"id":"direct-indirect-transition","name":"直接跃迁与间接跃迁","aliases":["直接跃迁","间接跃迁","非直接跃迁","直接带隙","间接带隙"],"section":"10.2.2 直接跃迁和间接跃迁","pdf_page":291,"print_page":278},
+  {"id":"photoconductivity","name":"光电导","aliases":["光电导效应","附加光电导","暗电导"],"section":"10.3 半导体的光电导","pdf_page":296,"print_page":283},
+  {"id":"photovoltaic","name":"光生伏特效应","aliases":["光伏效应","光生电压","PN 结光伏"],"section":"10.4.1 pn 结的光生伏特效应","pdf_page":303,"print_page":290},
+  {"id":"luminescence","name":"半导体发光","aliases":["半导体发光机理","半导体发光原理"],"section":"10.5 半导体发光","pdf_page":305,"print_page":292},
+  {"id":"radiative-recombination","name":"辐射复合","aliases":["辐射跃迁","辐射跃迁复合","辐射跃迁寿命"],"section":"10.5.1 辐射跃迁","pdf_page":306,"print_page":293},
+  {"id":"nonradiative-recombination","name":"非辐射复合","aliases":["无辐射复合","非辐射跃迁","俄歇复合","Auger复合"],"section":"10.5.2 发光效率","pdf_page":308,"print_page":295},
+  {"id":"double-heterojunction","name":"双异质结","aliases":["双异质结构","双异质结激光器","双异质结LD"],"section":"10.7.2 双异质结激光器","pdf_page":316,"print_page":303},
+  {"id":"optical-confinement","name":"光学限制","aliases":["光限制","光场限制","光学限域","光学限制因子"],"section":"10.7.2 双异质结激光器","pdf_page":316,"print_page":303}
 ]
