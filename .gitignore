@@ -1,0 +1,13 @@
+# Local materials and generated files
+/光电材料
+.env
+.env.*
+secrets.toml
+.DS_Store
+.venv/
+.runtime/
+__pycache__/
+.pytest_cache/
+artifacts
+results/
+datasets/
