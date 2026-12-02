@@ -81,9 +81,16 @@ def run_online(cases, baseline_prompt, output, generation):
 def main():
     parser = argparse.ArgumentParser(description="用固定讲义证据初测课程答疑 Prompt")
     parser.add_argument("--baseline-prompt", type=Path, help="提供旧 Prompt 进行真实 DeepSeek 对照")
+    parser.add_argument("--case", action="append", help="筛选用例，可重复指定题号")
     parser.add_argument("--output", type=Path, help="保存联调 JSON 或真实对照 JSONL")
     args = parser.parse_args()
     generation, cases = load_cases()
+    if args.case:
+        known_ids = {case["id"] for case, _ in cases}
+        unknown_ids = set(args.case) - known_ids
+        if unknown_ids:
+            parser.error(f"未知用例：{', '.join(sorted(unknown_ids))}")
+        cases = [(case, chunks) for case, chunks in cases if case["id"] in args.case]
     samples = offline_fixtures(cases)
     print(f"{len(samples)} 个固定样例通过答疑入口和 JSON 校验。", flush=True)
     if args.baseline_prompt is None:
