@@ -7,7 +7,7 @@ from datetime import datetime
 from pathlib import Path
 
 from model_api import DeepSeek, ModelError
-from qa import PROMPT_VERSION, answer_question
+from qa import BLOCKED_STATES, PROMPT_VERSION, answer_question
 from retrieval import Retriever
 from sources import MATERIALS, PROJECT
 
@@ -84,6 +84,8 @@ def write_review(rows, path):
             key = {"id": case["id"], "mode": row["mode"]}
             expected = case["expected"]
             observed = row["answer"] or f"{row['status']}: {row['reason']}"
+            if row["status"] == "partial":
+                observed = f"{observed}\n缺项：{row['reason']}"
             kind = "answer" if case["expected_status"] == "answered" else "refusal"
             writer.writerow({**key, "kind": kind, "number": 1, "expected": expected, "observed": observed})
             for i, citation in enumerate(row["citations"], 1):
@@ -157,7 +159,7 @@ def score(path):
     for row in rows:
         mode = row["mode"]
         if row["case"]["expected_status"] == "answered" and not row.get("error"):
-            counts[mode]["false_refusal"][0] += row["status"] != "answered"
+            counts[mode]["false_refusal"][0] += row["status"] in BLOCKED_STATES
             counts[mode]["false_refusal"][1] += 1
         if row.get("error"):
             counts[mode]["api_or_output_error"][0] += 1

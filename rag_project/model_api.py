@@ -1,21 +1,37 @@
 import json
 import os
+import subprocess
+import sys
 
 from openai import OpenAI
 
 MODEL = "deepseek-flash"
 BASE_URL = "https://api.deepseek.com"
 MAX_TOKENS = 1600
+KEYCHAIN_SERVICE = "org.nlp-rag.deepseek"
 
 
 class ModelError(RuntimeError):
     pass
 
 
+def keychain_api_key():
+    if sys.platform != "darwin":
+        return ""
+    try:
+        result = subprocess.run(
+            ["/usr/bin/security", "find-generic-password", "-a", "deepseek", "-s", KEYCHAIN_SERVICE, "-w"],
+            capture_output=True, text=True, timeout=12,
+        )
+    except (OSError, subprocess.TimeoutExpired):
+        return ""
+    return result.stdout.strip() if result.returncode == 0 else ""
+
+
 def create_client(api_key=None):
-    key = (api_key or os.environ.get("DEEPSEEK_API_KEY", "")).strip()
+    key = (api_key or "").strip() or os.environ.get("DEEPSEEK_API_KEY", "").strip() or keychain_api_key()
     if not key:
-        raise ModelError("请在页面输入 DeepSeek API Key，或设置 DEEPSEEK_API_KEY。")
+        raise ModelError("请在页面输入 DeepSeek API Key、设置 DEEPSEEK_API_KEY，或使用 macOS 钥匙串。")
     return OpenAI(
         api_key=key, base_url=BASE_URL, timeout=45, max_retries=2,
     )

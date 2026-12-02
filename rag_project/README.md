@@ -18,7 +18,7 @@ python3.13 -m venv .runtime
 .runtime/bin/python -m streamlit run app.py --server.address 127.0.0.1 --server.port 8501 --server.headless true --browser.gatherUsageStats false
 ```
 
-打开 [本地答疑](http://127.0.0.1:8501)。侧栏可输入 DeepSeek API Key，或由启动进程的 `DEEPSEEK_API_KEY` 环境变量提供。会话中输入的凭证保存在当前页面会话状态。
+打开 [本地答疑](http://127.0.0.1:8501)。可在侧栏输入 DeepSeek API Key，或由启动环境中的 `DEEPSEEK_API_KEY`、预先配置的 macOS 钥匙串提供。钥匙串设置和 Prompt 对照见 [Prompt 工程联调](Prompt工程联调.md)。
 
 「只查看讲义证据」可以离线验证检索和页码。「提交问题」调用 DeepSeek，返回答案、引用或拒答原因。更改讲义后重新运行 `ingest.py`，以同步索引和 PDF 页码。
 
@@ -32,7 +32,7 @@ python3.13 -m venv .runtime
     .runtime/bin/python evaluate.py --case Q01 --case R01
     .runtime/bin/python evaluate.py
 
-第二、三条命令使用进程环境中的 DEEPSEEK_API_KEY。评分时打开对应结果目录的 review.csv，逐行填写 pass 为 1 或 0。答案行核对必要步骤、数值和单位。拒答行核对状态和原因。引用行核对原文是否支持该结论。公式、数字或单位易受文本提取影响时，用源 PDF 复查。完成后执行：
+第二、三条命令从进程环境或本机钥匙串读取 DeepSeek 凭证。评分时打开对应结果目录的 review.csv，逐行填写 pass 为 1 或 0。答案行核对必要步骤、数值和单位。拒答行核对状态和原因。引用行核对原文是否支持该结论。公式、数字或单位易受文本提取影响时，用源 PDF 复查。完成后执行：
 
     .runtime/bin/python evaluate.py --score results/运行目录名
 

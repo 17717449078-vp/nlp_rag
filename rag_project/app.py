@@ -53,7 +53,7 @@ with st.sidebar:
         st.caption("已配置 DeepSeek API Key")
         api_key = None
     else:
-        api_key = st.text_input("DeepSeek API Key", type="password", help="仅供当前页面会话使用。")
+        api_key = st.text_input("DeepSeek API Key", type="password", help="仅供当前页面会话使用。留空可使用已配置的本机钥匙串。")
     st.caption("本地完成检索，DeepSeek 接收问题和命中的讲义片段。")
 
 with st.form("question"):
@@ -90,8 +90,10 @@ if "preview" in st.session_state:
 if "result" in st.session_state:
     submitted_question, result = st.session_state["result"]
     st.subheader("答案")
-    if result["status"] == "answered":
+    if result["status"] in {"answered", "partial"}:
         st.markdown(result["answer"])
+        if result["status"] == "partial":
+            st.info(result["reason"])
     elif result["status"] == "missing_conditions":
         st.info("需要补充题设。 " + result["reason"])
     else:
