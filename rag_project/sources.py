@@ -42,11 +42,14 @@ def compact(text):
     return re.sub(r"[\s‐‑–-]+", "", normalized(text)).casefold()
 
 
+def load_textbook_concepts():
+    return json.loads((PROJECT / "textbook_concepts.json").read_text(encoding="utf-8"))
+
+
 def textbook_links(question, cited_sections=()):
-    concepts = json.loads((PROJECT / "textbook_concepts.json").read_text(encoding="utf-8"))
     haystacks = [compact(question), *(compact(section) for section in cited_sections)]
     matches = []
-    for concept in concepts:
+    for concept in load_textbook_concepts():
         aliases = [compact(alias) for alias in [concept["name"], *concept["aliases"]]]
         score = max(
             ((not i, len(alias)) for i, text in enumerate(haystacks) for alias in aliases if alias in text),

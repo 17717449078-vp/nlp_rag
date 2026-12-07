@@ -1,39 +1,58 @@
-# 光电材料课程答疑
+# 实现与评测说明
 
-本地浏览器原型使用六章讲义检索证据，以 DeepSeek 生成答案。《半导体物理学（第 8 版）》有 32 条已核对的 PDF 跳页映射，覆盖清单中的 30 个核心概念。15 道习题只用于评测。
+[返回项目首页](../README.md)查看安装、课程资料和 DeepSeek 配置。以下命令从 `rag_project/` 运行。
 
-## 本机资料
+## 数据与代码
 
-在仓库根目录（与 `rag_project/` 同级）创建 `光电材料/`，放入 `第一章.pdf` 至 `第六章.pdf`。如需教材跳页，在同一目录放入一份文件名以 `半导体物理学(第8版)` 开头的 PDF，括号用半角字符。请使用你可访问的课程材料。
+| 模块 | 职责 |
+| --- | --- |
+| [`ingest.py`](ingest.py) · [`lecture_corrections.json`](lecture_corrections.json) | 提取六章讲义。按 PDF 页和段落切块，目标约 500 字符，上限 650 字符，并受 BGE 的 512 token 上限约束。按原片段 ID 应用校订，保留原始提取和原页。 |
+| [`embedding.py`](embedding.py) · [`retrieval.py`](retrieval.py) | BGE small zh v1.5 生成 512 维向量，FAISS 做语义检索。BM25 使用中文双字词元及英文、数字等词元。RRF 合并，去重后选主片段。 |
+| [`lecture_concepts.py`](lecture_concepts.py) · [`lecture_concepts.json`](lecture_concepts.json) | 按名称和别名匹配概念。单概念题补定义与适用条件，命中已登记关系的衔接题补前置概念、连接理由和后续概念。通过锚点取出相应讲义片段。 |
+| [`ppt_review.json`](ppt_review.json) · [`textbook_concepts.json`](textbook_concepts.json) | 记录 44 张照片对应的讲义页及 32 条教材定位。教材映射负责页面跳转。 |
+| [`qa.py`](qa.py) · [`prompt.txt`](prompt.txt) · [`model_api.py`](model_api.py) | 问题和编号讲义片段交给 DeepSeek。Prompt 定义概念、小题和分问的答法。本地代码校验 JSON、分问顺序、状态和引用编号。 |
+| [`app.py`](app.py) · [`sources.py`](sources.py) | Streamlit 提供提问、讲义片段预览、答案与缺项展示、讲义原页及教材跳转。 |
 
-## 安装与启动
+建库将讲义清单、片段和 FAISS 索引写入 `artifacts/<索引ID>/`，由 `artifacts/active` 指定页面正在使用的版本。BM25 在应用加载时用同一版片段文本构建。讲义或校订发生变化后，用 `ingest.py` 重建。当前知识树补查依赖命中已登记的概念别名，纯描述性问法仍由混合检索兜底。模型回答的出处支持程度通过评测复核。
 
-需要 Python 3.13、Poppler（`pdftotext` 和 `pdftoppm`）和 Python 依赖。首次建库会下载固定版本的 BGE 权重。在仓库根目录运行：
+## 运行评测
+
+### 固定样例与检索测试
+
+已建库时可离线运行。下面第一条执行 10 项检索与校订单元测试，第二条验证 8 个固定答疑样例。
 
 ```bash
-cd rag_project
-python3.13 -m venv .runtime
-.runtime/bin/python -m pip install -r requirements.txt
-.runtime/bin/python ingest.py
-.runtime/bin/python -m streamlit run app.py --server.address 127.0.0.1 --server.port 8501 --server.headless true --browser.gatherUsageStats false
+.runtime/bin/python -m unittest test_concept_links test_lecture_concepts
+.runtime/bin/python prompt_eval.py --output results/prompt-fixtures-local.json
 ```
 
-打开 [本地答疑](http://127.0.0.1:8501)。可在侧栏输入 DeepSeek API Key，或由启动环境中的 `DEEPSEEK_API_KEY`、预先配置的 macOS 钥匙串提供。钥匙串设置和 Prompt 对照见 [Prompt 工程联调](Prompt工程联调.md)。
+### 课程习题与拒答回归
 
-「只查看讲义证据」可以离线验证检索和页码。「提交问题」调用 DeepSeek，返回答案、引用或拒答原因。更改讲义后重新运行 `ingest.py`，以同步索引和 PDF 页码。
+[首页资料表](../README.md#1-准备本机资料)列出所需的习题整理稿。全量对照用 15 道课堂习题和 5 道拒答题比较启用与关闭检索。Streamlit 侧栏和以下 CLI 共用评测入口。
 
-## 评测
+```bash
+.runtime/bin/python evaluate.py --retrieval-only
+.runtime/bin/python evaluate.py --case Q01 --case R01
+.runtime/bin/python evaluate.py
+```
 
-运行课程回归评测前，将项目使用的习题整理稿放在 `光电材料/output/习题课15题_完整题目与解题过程.md`（相对于仓库根目录）。已有课程回归和外部独立评测数据在本地单独维护。
+第一条只统计讲义证据召回。后两条使用环境变量或本机钥匙串中的 DeepSeek 凭证。程序会打印本次输出目录。在对应的 `review.csv` 中补齐人工评分，再用 `.runtime/bin/python evaluate.py --score` 加上该目录路径汇总。题面、模型回复和证据保存在 `raw.jsonl`，检索证据覆盖见 `summary.json`。
 
-在侧栏展开「对照评测」可运行 15 道习题和 5 道拒答题，每题在两种模式运行一次。程序保存原始响应、检索证据和待人工打分表。也可在 rag_project 目录运行：
+### 概念与知识树对照
 
-    .runtime/bin/python evaluate.py --retrieval-only
-    .runtime/bin/python evaluate.py --case Q01 --case R01
-    .runtime/bin/python evaluate.py
+[课堂重点验收](benchmarks/课堂重点知识树验收.md)覆盖单概念、同章跨节、跨章、易混概念和拒答。三组共用同一批题、同一 Prompt 和每题最多 5 个主片段加 2 个邻页片段。第一组复现 PR #4 的原讲义文本和两条关系，第二组只替换校订文本，第三组再启用扩展知识树。
 
-第二、三条命令从进程环境或本机钥匙串读取 DeepSeek 凭证。评分时打开对应结果目录的 review.csv，逐行填写 pass 为 1 或 0。答案行核对必要步骤、数值和单位。拒答行核对状态和原因。引用行核对原文是否支持该结论。公式、数字或单位易受文本提取影响时，用源 PDF 复查。完成后执行：
+```bash
+.runtime/bin/python ingest.py --raw --no-activate
+.runtime/bin/python ingest.py --no-activate
+```
 
-    .runtime/bin/python evaluate.py --score results/运行目录名
+把终端分别打印的第一、第二个索引 ID 填入下面两项。默认仅复跑检索与证据覆盖，加 `--online` 同时调用 DeepSeek 复跑回答和引用。
 
-summary.json 包含讲义页级证据召回。results 中的评分和输出不包含凭证。历史评测汇总见 [项目报告](报告.md)，讲义抽查见 [校对记录](任务一_讲义抽查与教材定位.md)，后续分工见 [三份更新任务与联调](../更新计划.md)。
+```bash
+.runtime/bin/python benchmark_ppt.py \
+  --baseline 原始索引ID --corrected 校订索引ID \
+  --output /tmp/ppt-comparison.json
+```
+
+[题面与评分要点](benchmarks/ppt_cases.json) · [实测答案与引用](benchmarks/ppt_comparison_20261203.json) · [Prompt 联调与前端格式](Prompt工程联调.md)

@@ -4,13 +4,20 @@ from collections import defaultdict
 
 from embedding import DIMENSION, MAX_TOKENS, MODEL, REVISION, load_model
 from ingest import digest
+from lecture_concepts import LectureConcepts
+from lecture_corrections import correction_revision
 
 import numpy as np
-from sources import ARTIFACTS, LECTURES, normalized
+from sources import ARTIFACTS, LECTURES, PROJECT, compact, load_textbook_concepts, normalized
 
 QUERY_PREFIX = "为这个句子生成表示以用于检索相关文章："
 TERM = re.compile(r"[\u3400-\u9fff]+|[A-Za-z0-9]+(?:[_./^-][A-Za-z0-9]+)*|[λΔμρτσφϕΩ]+")
 SUBSCRIPT = re.compile(r"([A-Za-z])_\{([A-Za-z0-9]+)\}")
+PRIMARY_LIMIT = 5
+
+
+def quote_signature(chunk):
+    return " ".join(normalized(chunk["quote"]).split())
 
 
 def tokens(text):
@@ -44,7 +51,9 @@ def active_generation():
 
 
 class Retriever:
-    def __init__(self, generation=None):
+    concepts = None
+
+    def __init__(self, generation=None, *, expanded_concepts=None):
         import faiss
         from rank_bm25 import BM25Okapi
 
@@ -56,6 +65,19 @@ class Retriever:
             raise ValueError("讲义 PDF 有变更，请重建索引以保证引用正确。")
         self.generation = metadata["generation"]
         self.chunks = metadata["chunks"]
+        self.by_id = {chunk["id"]: chunk for chunk in self.chunks}
+        revision = metadata.get("correction_revision")
+        if revision is not None and revision != correction_revision():
+            raise ValueError("讲义校订内容已变更，请运行 ingest.py 重建索引。")
+        if expanded_concepts and revision is None:
+            raise ValueError("请先用已校订的讲义建立索引，再启用扩展知识树。")
+        if revision is not None and expanded_concepts is not False:
+            self.concepts = LectureConcepts(self.by_id)
+        self.concept_links = json.loads((PROJECT / "concept_links.json").read_text(encoding="utf-8"))
+        self.concept_aliases = {
+            concept["id"]: tuple(compact(name) for name in (concept["name"], *concept["aliases"]))
+            for concept in load_textbook_concepts()
+        }
         self.vector_index = faiss.read_index(str(directory / "lectures.faiss"))
         if self.vector_index.ntotal != len(self.chunks) or self.vector_index.d != DIMENSION:
             raise ValueError("索引与片段清单不匹配，请重建索引。")
@@ -67,6 +89,41 @@ class Retriever:
         self.by_page = defaultdict(list)
         for chunk in self.chunks:
             self.by_page[chunk["source_id"], chunk["page"]].append(chunk)
+
+    def cover_concept_links(self, question, primary):
+        if self.concepts is not None:
+            required = self.concepts.required_chunks(question, PRIMARY_LIMIT)
+            return self.reserve_evidence(primary, (self.by_id[chunk_id] for chunk_id in required))
+
+        query = compact(question)
+        matched = {concept for concept, aliases in self.concept_aliases.items()
+                   if any(alias in query for alias in aliases)}
+        if len(matched) < 2:
+            return primary
+
+        # The relation is metadata. Only its verified, currently indexed lecture chunks enter the answer.
+        candidates = (
+            self.by_id[chunk_id] for link in self.concept_links
+            if link["prerequisite"] in matched and link["next"] in matched
+            for chunk_id in link["evidence"].values() if chunk_id in self.by_id
+        )
+        return self.reserve_evidence(primary, candidates)
+
+    @staticmethod
+    def reserve_evidence(primary, candidates):
+        anchors = {}
+        for chunk in candidates:
+            anchors.setdefault(quote_signature(chunk), chunk)
+        anchors = dict(list(anchors.items())[:PRIMARY_LIMIT])
+        present = {quote_signature(chunk) for chunk in primary}
+        missing = [chunk for signature, chunk in anchors.items() if signature not in present]
+        if not missing:
+            return primary
+
+        keep = {chunk["id"] for chunk in primary if quote_signature(chunk) in anchors}
+        unreserved = [chunk["id"] for chunk in primary if chunk["id"] not in keep]
+        keep.update(unreserved[:PRIMARY_LIMIT - len(keep) - len(missing)])
+        return [chunk for chunk in primary if chunk["id"] in keep] + missing
 
     def search(self, question):
         query = QUERY_PREFIX + question
@@ -86,13 +143,14 @@ class Retriever:
         seen = set()
         for index in fuse(semantic, lexical):
             chunk = self.chunks[index]
-            signature = " ".join(normalized(chunk["quote"]).split())
+            signature = quote_signature(chunk)
             if signature not in seen:
                 primary.append(chunk)
                 seen.add(signature)
-            if len(primary) == 5:
+            if len(primary) == PRIMARY_LIMIT:
                 break
 
+        primary = self.cover_concept_links(question, primary)
         selected = {chunk["id"] for chunk in primary}
         supplemental = []
         for chunk in primary[:2]:
