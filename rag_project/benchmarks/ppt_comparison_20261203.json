@@ -1,0 +1,2393 @@
+{
+  "prompt_version": "27c71954ce55",
+  "baseline_generation": "ed84cb61015149679a21de1982f0561c",
+  "corrected_generation": "fa9d8b270a72489287d37395f5512455",
+  "primary_limit": 5,
+  "supplementary_limit": 2,
+  "online": true,
+  "results": [
+    {
+      "arm": "pr4",
+      "case": "C03",
+      "primary": [
+        "lecture-5:5:1",
+        "lecture-5:3:1",
+        "lecture-5:4:1",
+        "lecture-1:24:1",
+        "lecture-1:23:1"
+      ],
+      "supplementary": [
+        "lecture-5:6:1",
+        "lecture-5:2:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "禁带宽度 Eg 是价带顶 Ev 与导带底 Ec 之间的能量间隔：Ev 为价带电子的最高能量，Ec 为导带电子最低能量，Eg 即二者之差 [E5]。它决定本征吸收阈值，是因为本征吸收来源于价带电子吸收光子后跃迁到导带，发生该过程要求光子能量不小于禁带宽度，即 ℏω ≥ Eg [E2]；因此存在低频（长波）界限 ω0 或 λ0，低于该界限吸收系数迅速下降，该特定波长称为本征吸收限 [E2]。由该关系可得长波限公式 λ0(μm)=1.24/Eg(eV) [E3]，故 Eg 越大，本征吸收阈值波长越短；例如 Eg=1.12 eV 对应 λ0≈1.1 μm，Eg=1.43 eV 对应 λ0≈0.867 μm [E1]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E5",
+          "claim": "Ev 为价带顶、Ec 为导带底，Eg 为禁带宽度",
+          "chunk": "lecture-1:23:1"
+        },
+        {
+          "evidence_id": "E2",
+          "claim": "本征吸收要求光子能量等于或大于禁带宽度，并定义本征吸收限",
+          "chunk": "lecture-5:3:1"
+        },
+        {
+          "evidence_id": "E3",
+          "claim": "本征吸收长波限公式 λ0(μm)=1.24/Eg(eV)",
+          "chunk": "lecture-5:4:1"
+        },
+        {
+          "evidence_id": "E1",
+          "claim": "不同禁带宽度对应不同本征长波限的示例",
+          "chunk": "lecture-5:5:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "corrected",
+      "case": "C03",
+      "primary": [
+        "lecture-5:5:1",
+        "lecture-5:3:1",
+        "lecture-5:4:1",
+        "lecture-1:22:1",
+        "lecture-1:23:1"
+      ],
+      "supplementary": [
+        "lecture-5:6:1",
+        "lecture-5:2:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "禁带宽度 E_g 是价带最高能量 E_v 与导带最低能量 E_c 之间的能量间隔，即 E_g = E_c − E_v [E5]。在本征吸收中，电子吸收光子后由价带跃迁到导带，必须跨过这个能隙，所以光子能量至少要达到禁带宽度：ℏω ≥ E_g [E2]。因此禁带宽度决定了本征吸收的低频阈值，按 λ₀(μm) = 1.24/E_g(eV) 换算得到本征吸收长波限 [E3]。E_g 越窄，λ₀ 越长；E_g 越宽，λ₀ 越短 [E1][E3]。两者关系可概括为：E_g 是带间跃迁所需的最小能量，本征吸收阈值则是这一最小能量在光谱上的体现。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E5",
+          "claim": "禁带宽度定义 E_g = E_c − E_v",
+          "chunk": "lecture-1:23:1"
+        },
+        {
+          "evidence_id": "E2",
+          "claim": "本征吸收需满足 ℏω ≥ E_g，因此 E_g 给出低频阈值",
+          "chunk": "lecture-5:3:1"
+        },
+        {
+          "evidence_id": "E3",
+          "claim": "本征吸收长波限 λ₀(μm) = 1.24/E_g(eV)",
+          "chunk": "lecture-5:4:1"
+        },
+        {
+          "evidence_id": "E1",
+          "claim": "禁带宽度与本征长波限的对应关系",
+          "chunk": "lecture-5:5:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "expanded",
+      "case": "C03",
+      "primary": [
+        "lecture-5:5:1",
+        "lecture-5:3:1",
+        "lecture-5:4:1",
+        "lecture-1:22:1",
+        "lecture-1:23:1"
+      ],
+      "supplementary": [
+        "lecture-5:6:1",
+        "lecture-5:2:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "禁带宽度是价带电子最高能量 E_v 与导带电子最低能量 E_c 之间的能量差，即 E_g = E_c − E_v [E5]；它表示价带电子跃迁到导带所需跨越的最小能量间隔，绝缘体禁带宽度大，半导体禁带相对较窄，电子受激后可进入导带 [E4]。第五章的本征吸收是价带电子吸收光子后跃迁到导带的带间吸收，因此光子能量 hν（或 ℏω）至少达到禁带宽度 E_g，即 ℏω ≥ E_g [E2]；能量不足时带间吸收迅速减弱，对应的低角频率界限为 ω₀ = E_g/ℏ，长波限 λ₀ 由 λ₀(μm) = 1.24/E_g(eV) 换算 [E2][E3]。所以禁带宽度决定了本征吸收阈值：E_g 越大，所需光子能量越大，本征吸收长波限 λ₀ 越短；E_g 越小，λ₀ 越长。讲义还给出一致例子：Si 的 E_g = 1.12 eV 对应 λ₀ ≈ 1.1 μm，GaAs 的 E_g = 1.43 eV 对应 λ₀ ≈ 0.867 μm [E1]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E5",
+          "claim": "禁带宽度定义 E_g = E_c − E_v",
+          "chunk": "lecture-1:23:1"
+        },
+        {
+          "evidence_id": "E4",
+          "claim": "绝缘体禁带宽度大、半导体禁带相对较窄，电子受激可进入导带",
+          "chunk": "lecture-1:22:1"
+        },
+        {
+          "evidence_id": "E2",
+          "claim": "本征吸收为价带到导带的带间吸收，光子能量需满足 ℏω ≥ E_g",
+          "chunk": "lecture-5:3:1"
+        },
+        {
+          "evidence_id": "E3",
+          "claim": "本征吸收长波限按 λ₀(μm) = 1.24/E_g(eV) 换算",
+          "chunk": "lecture-5:4:1"
+        },
+        {
+          "evidence_id": "E1",
+          "claim": "Si 和 GaAs 的禁带宽度与本征长波限对应关系",
+          "chunk": "lecture-5:5:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "pr4",
+      "case": "C04",
+      "primary": [
+        "lecture-3:9:1",
+        "lecture-2:21:3",
+        "lecture-3:8:1",
+        "lecture-2:16:1",
+        "lecture-2:24:1"
+      ],
+      "supplementary": [
+        "lecture-3:10:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "平衡关系 n0p0 = ni² 的适用条件是热平衡态下的非简并半导体；此时电子和空穴共用一个统一的费米能级 EF，乘积只取决于材料与温度，与杂质无关 [E5][E2]。光注入使样品离开热平衡后，导带电子与价带空穴各自在其能带内基本处于平衡，但导带与价带之间不再平衡，因此不存在统一的费米能级，需分别引入电子准费米能级 EFn 和空穴准费米能级 EFp [E3]。引入后，载流子浓度仍可用类似公式表示：n = Nc exp[-(Ec-EFn)/(k0T)]，p = Nv exp[-(EFp-Ev)/(k0T)] [E1]，并可写成 n = n0 exp[(EFn-EF)/(k0T)]、p = p0 exp[(EF-EFp)/(k0T)] [E6]。所以非平衡下 n·p 一般不再等于 ni²，而由 EFn 与 EFp 的分离程度决定；准费米能级越靠近，越接近热平衡。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E5",
+          "claim": "热平衡非简并半导体中 n0p0 = ni²，与杂质无关",
+          "chunk": "lecture-2:24:1"
+        },
+        {
+          "evidence_id": "E2",
+          "claim": "平衡载流子浓度乘积只取决于材料和温度，适用于热平衡非简并半导体",
+          "chunk": "lecture-2:21:3"
+        },
+        {
+          "evidence_id": "E3",
+          "claim": "非平衡态无统一费米能级，需分别引入电子和空穴准费米能级",
+          "chunk": "lecture-3:8:1"
+        },
+        {
+          "evidence_id": "E1",
+          "claim": "用准费米能级表示非平衡载流子浓度的公式",
+          "chunk": "lecture-3:9:1"
+        },
+        {
+          "evidence_id": "E6",
+          "claim": "n、p 与 n0、p0 及准费米能级偏离 EF 的关系",
+          "chunk": "lecture-3:10:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "corrected",
+      "case": "C04",
+      "primary": [
+        "lecture-3:9:1",
+        "lecture-2:21:3",
+        "lecture-2:16:1",
+        "lecture-3:8:1",
+        "lecture-2:24:1"
+      ],
+      "supplementary": [
+        "lecture-3:10:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "平衡载流子浓度乘积 n0p0 = ni² 的适用条件是热平衡态下的非简并半导体：对与本征或杂质半导体都普遍成立，且乘积只取决于温度、与杂质无关 [E2][E5]。在一定温度下，只要半导体处于热平衡态，导带和价带就共用同一个费米能级 EF，因而 n0 与 p0 由同一个 EF 的统计分布给出 [E3]。\n\n当光注入产生非平衡载流子后，样品离开热平衡，不再存在统一的费米能级；但可认为导带电子之间、价带空穴之间各自基本处于平衡，而导带与价带之间处于不平衡态。因此可分别引入电子准费米能级 EFn 和空穴准费米能级 EFp [E4]。\n\n引入准费米能级后，非平衡载流子浓度写成与平衡式类似的形式：n = Nc exp[−(Ec−EFn)/(k0T)]，p = Nv exp[−(EFp−Ev)/(k0T)] [E1]。它们与平衡浓度的关系为 n = n0 exp[(EFn−EF)/(k0T)] = ni exp[(EFn−Ei)/(k0T)]，p = p0 exp[(EF−EFp)/(k0T)] = ni exp[(Ei−EFp)/(k0T)] [E6]。可见光注入使 n、p 同时偏离 n0、p0 时，必须用两个不同的准费米能级分别描述电子和空穴的统计分布；EFn 与 EFp 之差反映导带与价带之间的非平衡程度，n0p0 = ni² 也不再作为非平衡态下的普遍关系。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E2",
+          "claim": "平衡载流子浓度乘积与费米能级无关、只取决于温度，适用于热平衡非简并半导体",
+          "chunk": "lecture-2:21:3"
+        },
+        {
+          "evidence_id": "E5",
+          "claim": "热平衡非简并半导体满足 n0p0 = ni²，与杂质无关",
+          "chunk": "lecture-2:24:1"
+        },
+        {
+          "evidence_id": "E3",
+          "claim": "热平衡非简并半导体的导带电子浓度由费米能级 EF 的统计分布给出",
+          "chunk": "lecture-2:16:1"
+        },
+        {
+          "evidence_id": "E4",
+          "claim": "非平衡态下不再有统一费米能级，可分别引入电子和空穴的准费米能级",
+          "chunk": "lecture-3:8:1"
+        },
+        {
+          "evidence_id": "E1",
+          "claim": "用准费米能级表达非平衡载流子浓度的公式",
+          "chunk": "lecture-3:9:1"
+        },
+        {
+          "evidence_id": "E6",
+          "claim": "非平衡浓度 n、p 与平衡浓度及准费米能级的关系",
+          "chunk": "lecture-3:10:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "expanded",
+      "case": "C04",
+      "primary": [
+        "lecture-3:9:1",
+        "lecture-3:8:1",
+        "lecture-2:24:1",
+        "lecture-3:2:1",
+        "lecture-3:3:1"
+      ],
+      "supplementary": [
+        "lecture-3:10:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "平衡关系 n0p0=ni² 仅适用于非简并半导体在热平衡态的情形，且与所含杂质无关 [E3]。热平衡态是有条件的；一旦光照等外界作用产生非平衡载流子（光注入时 Δn=Δp），样品就偏离热平衡 [E4][E5]。此时半导体中不再存在统一的费米能级，但可以认为导带电子和价带空穴各自基本处于平衡态，导带与价带之间处于不平衡态，因此可分别引入电子准费米能级 EFn 和空穴准费米能级 EFp [E2]。非平衡载流子浓度可用与平衡式类似的形式表示：n=Nc exp[−(Ec−EFn)/(k0T)]，p=Nv exp[−(EFp−Ev)/(k0T)]，只要载流子浓度不太高、EFn 和 EFp 未进入导带或价带，此式总是适用的 [E1]。所以平衡载流子浓度乘积描述的是热平衡态；光注入打破热平衡后，电子和空穴各自按自己的准费米能级分布，必须用 EFn、EFp 两个能级分别描述，而不能再用单一费米能级和 n0p0=ni²。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E3",
+          "claim": "非简并半导体热平衡时满足 n0p0=ni²，与杂质无关",
+          "chunk": "lecture-2:24:1"
+        },
+        {
+          "evidence_id": "E4",
+          "claim": "外界作用破坏热平衡条件，使半导体处于非平衡态并产生非平衡载流子",
+          "chunk": "lecture-3:2:1"
+        },
+        {
+          "evidence_id": "E5",
+          "claim": "光注入产生非平衡载流子，且 Δn=Δp",
+          "chunk": "lecture-3:3:1"
+        },
+        {
+          "evidence_id": "E2",
+          "claim": "非平衡态下不存在统一费米能级，导带和价带各自引入准费米能级 EFn、EFp",
+          "chunk": "lecture-3:8:1"
+        },
+        {
+          "evidence_id": "E1",
+          "claim": "非平衡载流子浓度用准费米能级表示，且该式在一定条件下适用",
+          "chunk": "lecture-3:9:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "pr4",
+      "case": "S01",
+      "primary": [
+        "lecture-1:16:1",
+        "lecture-1:11:1",
+        "lecture-1:13:1",
+        "lecture-5:13:1",
+        "lecture-1:19:2"
+      ],
+      "supplementary": [
+        "lecture-1:15:1",
+        "lecture-1:10:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": false
+        },
+        {
+          "role": "条件",
+          "found": false
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "单电子近似把某个电子以外的其他电子（以及原子核）的作用，归结为一个与晶格同周期的周期性势场，电子在该势场中运动 [E1]。这个周期性势场的周期由晶格周期（晶格常数 a）决定，即 V(x)=V(x+sa)，s 为整数，a 为晶格常数 [E1]；相应的周期函数满足 u_k(x)=u_k(x+na) [E1]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "单电子近似认为电子在与晶体同周期的周期性势场中运动；V(x)=V(x+sa)，a为晶格常数；u_k(x)=u_k(x+na)",
+          "chunk": "lecture-1:16:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": false
+        },
+        {
+          "role": "条件",
+          "found": false
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "corrected",
+      "case": "S01",
+      "primary": [
+        "lecture-1:16:1",
+        "lecture-1:11:1",
+        "lecture-1:13:1",
+        "lecture-1:2:1",
+        "lecture-5:13:1"
+      ],
+      "supplementary": [
+        "lecture-1:15:1",
+        "lecture-1:10:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "单电子近似把某个电子受到的其他电子的相互作用，用它们产生的平均势场来替代；也就是假设每个电子在周期性排列且固定不动的原子核势场及其他电子的平均势场中运动 [E4]。这个近似势场是与晶格同周期的周期性势场 [E4]，其周期由晶格的周期性（晶格常数）决定；一维情形可写为 V(x)=V(x+sa)，其中 a 为晶格常数、s 为整数 [E1]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E4",
+          "claim": "单电子近似：电子在原子核势场及其他电子的平均势场中运动，该势场具有与晶格同周期的周期性",
+          "chunk": "lecture-1:2:1"
+        },
+        {
+          "evidence_id": "E1",
+          "claim": "一维周期势场 V(x)=V(x+sa)，a 为晶格常数，s 为整数，即近似势场的周期由晶格常数决定",
+          "chunk": "lecture-1:16:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "expanded",
+      "case": "S01",
+      "primary": [
+        "lecture-1:16:1",
+        "lecture-1:11:1",
+        "lecture-1:13:1",
+        "lecture-1:2:1",
+        "lecture-5:13:1"
+      ],
+      "supplementary": [
+        "lecture-1:15:1",
+        "lecture-1:10:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "单电子近似假设每个电子在周期性排列且固定不动的原子核势场以及其他电子的平均势场中运动 [E4]，即用其他电子产生的平均势场替代它们与研究对象电子之间的相互作用。该周期性势场的周期由晶格（原子核的周期性排列）的周期决定，也就是与晶格同周期 [E4]；对于一维晶格，表现为 V(x)=V(x+sa)，其中 a 为晶格常数、s 为整数 [E1]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E4",
+          "claim": "单电子近似中电子在原子的核势场及其他电子的平均势场中运动，该势场具有与晶格同周期的周期性",
+          "chunk": "lecture-1:2:1"
+        },
+        {
+          "evidence_id": "E1",
+          "claim": "一维晶格周期势场满足 V(x)=V(x+sa)，a 为晶格常数",
+          "chunk": "lecture-1:16:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "pr4",
+      "case": "S02",
+      "primary": [
+        "lecture-2:57:1",
+        "lecture-2:60:1",
+        "lecture-5:4:1",
+        "lecture-5:19:1",
+        "lecture-2:22:1"
+      ],
+      "supplementary": [
+        "lecture-2:58:1",
+        "lecture-2:59:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": false
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "按讲义，电阻率与电导率的关系为 ρ = 1/(nqμn + pqμp)（由讲义公式 ρ = nqμn + pqμp 的表述给出，[E1]）。300 K 本征硅的电阻率约为 2.3×10^5 Ω·cm，本征锗约为 47 Ω·cm [E1]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "半导体电阻率公式 ρ = nqμn + pqμp，以及 300 K 本征硅约 2.3×10^5 Ω·cm、本征锗约 47 Ω·cm",
+          "chunk": "lecture-2:57:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": false
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "corrected",
+      "case": "S02",
+      "primary": [
+        "lecture-2:57:1",
+        "lecture-2:60:1",
+        "lecture-5:55:3",
+        "lecture-5:19:1",
+        "lecture-2:22:1"
+      ],
+      "supplementary": [
+        "lecture-2:58:1",
+        "lecture-2:59:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "按讲义，半导体电阻率是电导率的倒数，公式为 ρ = 1/σ = 1/(nqμ_n + pqμ_p)，其中 n、p 分别为电子和空穴浓度，μ_n、μ_p 为对应迁移率，q 为元电荷 [E1]。300 K 时，本征硅约为 2.3×10⁵ Ω·cm，本征锗约为 47 Ω·cm [E1]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "半导体电阻率公式 ρ = 1/σ = 1/(nqμ_n + pqμ_p)，以及 300 K 本征硅约 2.3×10⁵ Ω·cm、本征锗约 47 Ω·cm",
+          "chunk": "lecture-2:57:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "expanded",
+      "case": "S02",
+      "primary": [
+        "lecture-2:57:1",
+        "lecture-2:60:1",
+        "lecture-5:55:3",
+        "lecture-5:19:1",
+        "lecture-2:34:1"
+      ],
+      "supplementary": [
+        "lecture-2:58:1",
+        "lecture-2:59:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "按讲义，半导体电阻率是电导率的倒数：ρ = 1/σ = 1/(nqμ_n + pqμ_p)，其中 n、p 分别为电子、空穴浓度，μ_n、μ_p 为对应迁移率，q 为元电荷 [E1]；该式与电导率 σ = nqμ_n + pqμ_p 一致 [E5]。300 K 时本征硅约 ρ ≈ 2.3×10⁵ Ω·cm，本征锗约 ρ ≈ 47 Ω·cm [E1]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "半导体电阻率公式 ρ=1/(nqμ_n+pqμ_p) 以及 300 K 本征硅、本征锗的电阻率数值",
+          "chunk": "lecture-2:57:1"
+        },
+        {
+          "evidence_id": "E5",
+          "claim": "电导率 σ=nqμ_n+pqμ_p",
+          "chunk": "lecture-2:34:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "pr4",
+      "case": "S03",
+      "primary": [
+        "lecture-3:5:1",
+        "lecture-3:6:1",
+        "lecture-3:15:1",
+        "lecture-3:16:1",
+        "lecture-3:3:1"
+      ],
+      "supplementary": [
+        "lecture-3:7:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "非平衡载流子的寿命 τ 是非平衡载流子的平均生存时间，即光照停止后非平衡载流子浓度衰减到原值 1/e 所需的时间；通常所说的非平衡载流子寿命指少数载流子寿命，1/τ 表示单位时间内非平衡载流子的复合概率 [E1][E6]。对 n 型样品，均匀光照撤去后非平衡少子满足 dΔp(t)/dt=−Δp(t)/τ [E2]。直接复合的净复合率为 U_d=r(n₀+p₀)Δp+r(Δp)²，相应的寿命满足 1/τ=U_d/Δp=r[(n₀+p₀)+Δp] [E3]。常寿命写法 1/τ≈r(n₀+p₀)（n 型时进一步约为 1/(rn₀)，即 τ 为常数）要求小注入条件 Δp≪n₀+p₀；若 Δp≫n₀+p₀，则寿命随非平衡载流子浓度改变，不再是常数 [E4]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "非平衡载流子的寿命是平均生存时间，通常为少数载流子寿命，1/τ 表示复合概率",
+          "chunk": "lecture-3:5:1"
+        },
+        {
+          "evidence_id": "E6",
+          "claim": "寿命标志非平衡载流子浓度减小到原值 1/e 的时间",
+          "chunk": "lecture-3:7:1"
+        },
+        {
+          "evidence_id": "E2",
+          "claim": "n 型样品均匀光照停止后非平衡载流子浓度按指数衰减",
+          "chunk": "lecture-3:6:1"
+        },
+        {
+          "evidence_id": "E3",
+          "claim": "直接净复合率与寿命关系 1/τ=U_d/Δp=r[(n₀+p₀)+Δp]",
+          "chunk": "lecture-3:15:1"
+        },
+        {
+          "evidence_id": "E4",
+          "claim": "小注入条件下 τ≈1/[r(n₀+p₀)]，n 型时 τ≈1/(rn₀)，寿命为常数",
+          "chunk": "lecture-3:16:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "corrected",
+      "case": "S03",
+      "primary": [
+        "lecture-3:6:1",
+        "lecture-3:5:1",
+        "lecture-3:15:1",
+        "lecture-3:16:1",
+        "lecture-3:3:1"
+      ],
+      "supplementary": [
+        "lecture-3:7:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "非平衡载流子的寿命 τ 是指非平衡载流子的平均生存时间，通常指非平衡少数载流子的寿命 [E2]；在均匀光照撤去后，它表现为过剩少数载流子浓度按指数衰减 Δp(t)=Δp(0)exp(−t/τ) 的时间常数，τ 时刻衰减到初值的 1/e [E1][E2]。净复合率常寿命写法 U=Δp/τ（即 1/τ 为单位时间复合概率）要求小注入条件：Δp≪n0+p0，此时 τ 取常量 [E2][E4]。对 n 型样品且 n0≫p0，小注入下 τ≈1/(r n0)，与多数载流子浓度成反比 [E4]。若 Δp≫n0+p0 则 τ≈1/(rΔp)，寿命不再是常数 [E4]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E2",
+          "claim": "寿命是非平衡载流子的平均生存时间，通常指非平衡少数载流子寿命；小注入时 U=Δp/τ，1/τ 是单位时间复合概率",
+          "chunk": "lecture-3:5:1"
+        },
+        {
+          "evidence_id": "E1",
+          "claim": "光照停止后 dΔp/dt=−Δp/τ，小注入时 τ 为常量，过剩少数载流子浓度指数衰减",
+          "chunk": "lecture-3:6:1"
+        },
+        {
+          "evidence_id": "E4",
+          "claim": "小注入条件 Δp≪n0+p0 下寿命近似为常数；n 型 n0≫p0 时 τ≈1/(rn0)；强注入时 τ≈1/(rΔp) 不再是常数",
+          "chunk": "lecture-3:16:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "expanded",
+      "case": "S03",
+      "primary": [
+        "lecture-3:6:1",
+        "lecture-3:5:1",
+        "lecture-3:15:1",
+        "lecture-3:16:1",
+        "lecture-3:3:1"
+      ],
+      "supplementary": [
+        "lecture-3:7:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "非平衡载流子的寿命 τ 指非平衡载流子的平均生存时间，通常指非平衡少数载流子的寿命 [E2][E6]；光照撤去后，过剩少数载流子浓度按指数衰减 Δp(t)=Δp(0)e^(−t/τ)，寿命标志其减小到原值 1/e 的时间 [E1][E6]。净复合率写作 U=Δp/τ，其中 1/τ 是单位时间复合概率 [E2]。对 n 型样品均匀光照撤去后，常寿命写法 U=Δp/τ 要求小注入，即 Δp≪(n0+p0)；对 n 型材料 n0≫p0，条件化为 Δp≪n0，此时 τ≈1/(r n0) 为常数 [E4]。若 Δp≫(n0+p0)，则 τ≈1/(rΔp)，寿命随非平衡载流子浓度变化而非常数 [E4]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E2",
+          "claim": "寿命是非平衡载流子的平均生存时间，通常指非平衡少数载流子寿命；小注入时 U=Δp/τ，1/τ 是单位时间复合概率。",
+          "chunk": "lecture-3:5:1"
+        },
+        {
+          "evidence_id": "E6",
+          "claim": "非平衡载流子的平均生存时间就是 τ，τ 标志浓度减小到原值 1/e 的时间。",
+          "chunk": "lecture-3:7:1"
+        },
+        {
+          "evidence_id": "E1",
+          "claim": "n 型样品光照停止后，小注入时 τ 近似常量，Δp(t)=Δp(0)e^(−t/τ)。",
+          "chunk": "lecture-3:6:1"
+        },
+        {
+          "evidence_id": "E4",
+          "claim": "常寿命要求小注入 Δp≪(n0+p0)；n 型时 τ≈1/(r n0)；大注入时 τ≈1/(rΔp)。",
+          "chunk": "lecture-3:16:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "pr4",
+      "case": "S04",
+      "primary": [
+        "lecture-5:5:1",
+        "lecture-5:3:1",
+        "lecture-5:4:1",
+        "lecture-5:7:1",
+        "lecture-1:23:1"
+      ],
+      "supplementary": [
+        "lecture-5:6:1",
+        "lecture-5:2:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": false
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "由本征吸收条件，光子能量须不小于禁带宽度，即 hν ≥ Eg（或 ω ≥ ω0 = Eg/ħ）[E2]；长波限对应最小能量 Eg，换算公式为 λ0(μm) = 1.24 / Eg(eV) [E3]。例如 Si 的 Eg=1.12 eV 得 λ0≈1.1 μm，GaAs 的 Eg=1.43 eV 得 λ0≈0.867 μm [E1]。单位：禁带宽度 Eg 用电子伏（eV），本征吸收长波限 λ0 用微米（μm）[E3]。吸收系数图中，短波端（短波长一侧）吸收系数陡峻上升，标志着本征吸收限的开始 [E3]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E2",
+          "claim": "发生本征吸收须光子能量等于或大于禁带宽度 Eg，长波方面存在波长界限 λ0",
+          "chunk": "lecture-5:3:1"
+        },
+        {
+          "evidence_id": "E3",
+          "claim": "本征吸收长波限公式 λ0(μm)=1.24/Eg(eV)，曲线短波端陡峻上升标志本征吸收限开始",
+          "chunk": "lecture-5:4:1"
+        },
+        {
+          "evidence_id": "E1",
+          "claim": "由 Si、GaAs 的 Eg 算出的 λ0 分别为约 1.1 μm 和 0.867 μm",
+          "chunk": "lecture-5:5:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": false
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "corrected",
+      "case": "S04",
+      "primary": [
+        "lecture-5:4:1",
+        "lecture-5:3:1",
+        "lecture-5:5:1",
+        "lecture-5:16:1",
+        "lecture-1:23:1"
+      ],
+      "supplementary": [
+        "lecture-5:2:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "把禁带宽度 E_g（单位 eV）代入 λ₀(μm)=1.24/E_g(eV)，得到本征吸收长波限 λ₀，单位为 μm [E1]。物理依据是本征吸收要求光子能量 hν 至少达到禁带宽度 E_g，即 ℏω≥E_g，对应的波长界限为长波限 [E2]。在吸收系数 α（cm⁻¹）随波长 λ（μm）变化的图上，短波端吸收系数陡升，表示进入本征吸收区 [E1]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "本征吸收长波限公式 λ₀(μm)=1.24/E_g(eV)，且短波端陡升",
+          "chunk": "lecture-5:4:1"
+        },
+        {
+          "evidence_id": "E2",
+          "claim": "本征吸收阈值 ℏω≥E_g，λ₀ 为相应长波限",
+          "chunk": "lecture-5:3:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "expanded",
+      "case": "S04",
+      "primary": [
+        "lecture-5:4:1",
+        "lecture-5:3:1",
+        "lecture-5:5:1",
+        "lecture-5:16:1",
+        "lecture-1:23:1"
+      ],
+      "supplementary": [
+        "lecture-5:2:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "换算关系为 λ₀(μm)=1.24/E_g(eV) [E1]，即禁带宽度用电子伏特、长波限用微米；其物理依据是光子能量 hν=ℏω 至少达到 E_g 才能发生本征带间吸收，ω₀ 对应 λ₀ [E2]。在吸收系数图上，横轴为波长 λ(μm)、纵轴为 α(cm⁻¹)，曲线陡升出现在短波侧（短波端），表示进入本征吸收区 [E1]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "λ₀(μm)=1.24/E_g(eV)，单位 μm 与 eV；吸收系数图短波端陡升表示本征吸收区",
+          "chunk": "lecture-5:4:1"
+        },
+        {
+          "evidence_id": "E2",
+          "claim": "本征吸收要求 ℏω≥E_g，ω₀ 为低角频率界限、λ₀ 为相应长波限",
+          "chunk": "lecture-5:3:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "条件",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "pr4",
+      "case": "L01",
+      "primary": [
+        "lecture-4:39:1",
+        "lecture-4:63:1",
+        "lecture-4:34:1",
+        "lecture-4:22:1",
+        "lecture-4:63:3"
+      ],
+      "supplementary": [
+        "lecture-4:38:1",
+        "lecture-4:62:3"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "PN 结正偏时，势垒降低，发生少子的电注入：电子从 n 区注入 p 区、空穴从 p 区注入 n 区，形成扩散电流 [E4]，小注入下的空穴扩散电流满足 Jp∝[exp(qV/k0T)−1] [E3]。注入到扩散区的非平衡少子不会立刻消失，而是边扩散、边复合，因此扩散区内积累一定数量的非平衡少子和等量多子，其浓度梯度也随正偏压变化 [E2]；外加电压变化时，n 区扩散区内积累的非平衡空穴及保持电中性的电子相应增加，p 区扩散区内积累的非平衡电子及保持电中性的空穴也相应增加 [E1]。这些扩散区积累电荷的总量随电压变化，就形成扩散电容 CD [E1][E2]。所以变化并存储电荷的位置在扩散区，即中性区中靠近势垒边界的少子扩散区：p 侧扩散区存储注入的电子和等量空穴，n 侧扩散区存储注入的空穴和等量电子，而不是势垒区中的空间电荷；后者的充放电对应势垒电容 CT [E6]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E4",
+          "claim": "正偏压使势垒降低并产生非平衡载流子的电注入",
+          "chunk": "lecture-4:22:1"
+        },
+        {
+          "evidence_id": "E3",
+          "claim": "小注入时扩散区空穴扩散电流随外加电压按指数规律变化",
+          "chunk": "lecture-4:34:1"
+        },
+        {
+          "evidence_id": "E2",
+          "claim": "正偏时扩散区内有少子和等量多子积累，浓度梯度随偏压变化，形成扩散电容",
+          "chunk": "lecture-4:63:1"
+        },
+        {
+          "evidence_id": "E1",
+          "claim": "扩散电容由 n 区扩散区非平衡空穴及等量电子、p 区扩散区非平衡电子及等量空穴随外加电压变化所产生",
+          "chunk": "lecture-4:39:1"
+        },
+        {
+          "evidence_id": "E6",
+          "claim": "势垒电容对应势垒区空间电荷随电压的存入和取出，以区别于扩散电容",
+          "chunk": "lecture-4:38:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "corrected",
+      "case": "L01",
+      "primary": [
+        "lecture-4:39:1",
+        "lecture-4:63:1",
+        "lecture-4:34:1",
+        "lecture-4:22:1",
+        "lecture-4:63:3"
+      ],
+      "supplementary": [
+        "lecture-4:38:1",
+        "lecture-4:62:3"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "正偏时，外加电压使非平衡载流子（少子）电注入到扩散区，n 区积累非平衡空穴，同时有等量电子保持电中性；p 区积累非平衡电子及等量空穴 [E1][E2]。这些积累载流子的浓度梯度随正向偏压变化，因此扩散区内存储的电荷量随外加电压变化，形成扩散电容 C_D [E1][E2]。具体存储电荷变化的位置是 p 区和 n 区的扩散区：n 区扩散区中的非平衡空穴及等量电子、p 区扩散区中的非平衡电子及等量空穴，而不是势垒区的空间电荷（那是势垒电容）[E1][E6]。正偏电流正是这种少子注入和扩散形成的；注入越强，扩散区存储的非平衡载流子电荷越多，C_D 描述的就是这部分扩散区存储电荷随电压的变化 [E2][E5]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "扩散电容由扩散区电荷数量随外加电压变化产生；正偏时 n 区扩散区积累非平衡空穴及等量电子，p 区扩散区积累非平衡电子及等量空穴",
+          "chunk": "lecture-4:39:1"
+        },
+        {
+          "evidence_id": "E2",
+          "claim": "正偏少子注入使扩散区内有少子和等量多子积累，浓度梯度随正向偏压变化，形成扩散电容",
+          "chunk": "lecture-4:63:1"
+        },
+        {
+          "evidence_id": "E5",
+          "claim": "扩散区内积累的载流子总电荷量可由扩散区积分得到",
+          "chunk": "lecture-4:63:3"
+        },
+        {
+          "evidence_id": "E6",
+          "claim": "势垒电容对应势垒区空间电荷随电压变化，与扩散电容的扩散区存储电荷不同",
+          "chunk": "lecture-4:38:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": false
+        },
+        {
+          "role": "连接",
+          "found": false
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "expanded",
+      "case": "L01",
+      "primary": [
+        "lecture-4:39:1",
+        "lecture-4:22:1",
+        "lecture-4:23:1",
+        "lecture-4:10:1",
+        "lecture-4:13:1"
+      ],
+      "supplementary": [
+        "lecture-4:38:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "二者是因果关系：正偏时势垒降低引发非平衡载流子电注入 [E2]，注入载流子向扩散区扩散，并在扩散区形成非平衡载流子的积累；当外加电压变化时，扩散区积累的电荷量随之改变，这种由扩散区电荷数量随外加电压变化产生的电容效应就是扩散电容 [E1]。\n\n具体存储电荷变化的位置：扩散电容对应的电荷变化不是势垒区空间电荷的变化（后者对应势垒电容 [E6]），而是扩散区（中性区）内积累的非平衡载流子及其保持电中性的多子电荷。n 侧扩散区积累的非平衡空穴增加时，与之保持电中性的电子也相应增加；p 侧扩散区积累的非平衡电子增加时，与之保持电中性的空穴也相应增加 [E1]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E2",
+          "claim": "正偏压使势垒降低，产生非平衡载流子电注入",
+          "chunk": "lecture-4:22:1"
+        },
+        {
+          "evidence_id": "E1",
+          "claim": "扩散电容由扩散区电荷数量随外加电压变化产生，n区非平衡空穴与中性电子、p区非平衡电子与中性空穴相应增加",
+          "chunk": "lecture-4:39:1"
+        },
+        {
+          "evidence_id": "E6",
+          "claim": "势垒电容对应势垒区空间电荷随电压变化，与扩散电容的电荷位置不同",
+          "chunk": "lecture-4:38:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "pr4",
+      "case": "L02",
+      "primary": [
+        "lecture-5:40:1",
+        "lecture-5:39:1",
+        "lecture-6:7:1",
+        "lecture-5:41:1",
+        "lecture-6:8:1"
+      ],
+      "supplementary": [
+        "lecture-5:38:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "直接带隙半导体的导带底与价带顶在 k 空间同一位置，本征跃迁为直接跃迁，只涉及一个电子-空穴对和一个光子，辐射效率较高 [E2]。间接带隙半导体的导带和价带极值对应不同波矢 k，带间本征跃迁为间接跃迁，除发射光子外还需声子参与，因此跃迁概率比直接跃迁小得多，发光效率低 [E1]。从复合角度看，间接带隙中带间辐射复合发生的几率小、非平衡载流子辐射寿命长（如 Ge 约 10⁻² s，而直接带隙 GaAs 约 10⁻⁹ s），故辐射复合不易占优势 [E3]；因此间接带隙材料的本征发光很弱，通常需依靠杂质能级间的非本征跃迁等机理发光 [E4]。高效发光材料应具有直接带隙等特征 [E5]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E2",
+          "claim": "直接带隙本征跃迁为直接跃迁，只涉及一个电子-空穴对和一个光子，辐射效率较高",
+          "chunk": "lecture-5:39:1"
+        },
+        {
+          "evidence_id": "E1",
+          "claim": "间接带隙带间跃迁为间接跃迁，需声子参与，跃迁概率比直接跃迁小得多",
+          "chunk": "lecture-5:40:1"
+        },
+        {
+          "evidence_id": "E3",
+          "claim": "直接带隙带间跃迁几率大、辐射寿命短；间接带隙几率小、辐射寿命长",
+          "chunk": "lecture-6:7:1"
+        },
+        {
+          "evidence_id": "E4",
+          "claim": "间接带隙本征跃迁概率很小，非本征跃迁起主要作用",
+          "chunk": "lecture-5:41:1"
+        },
+        {
+          "evidence_id": "E5",
+          "claim": "高效率发光材料应具有直接带隙",
+          "chunk": "lecture-6:8:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "corrected",
+      "case": "L02",
+      "primary": [
+        "lecture-5:39:1",
+        "lecture-5:40:1",
+        "lecture-5:41:1",
+        "lecture-6:7:1",
+        "lecture-6:8:1"
+      ],
+      "supplementary": [
+        "lecture-5:38:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "直接带隙与间接带隙的差别会通过影响带间（本征）辐射复合的概率，进而影响这种发光的效率。直接带隙材料中导带极小与价带极大对应同一波矢 k，带边跃迁可以竖直发生，只涉及一个电子–空穴对和一个光子，因而辐射跃迁概率大、辐射效率较高，所发光子能量 hν=E_c−E_v=E_g [E1]。间接带隙材料中两带极值对应不同波矢 k，带间跃迁必须伴随声子参与以满足动量守恒，发光子能量约为 hν=E_c−E_v−E_p（E_p 为声子能量），这种跃迁比直接跃迁概率小得多 [E2]。因此间接带隙材料的本征辐射跃迁很弱、非平衡载流子辐射寿命较长（如 Ge 约 10^-2 s，而直接带隙 GaAs 约 10^-9 s）[E4]，其在间接带隙材料中作用很小，需借助杂质或缺陷参与的非本征跃迁才能获得较高发光效率 [E3]；所以高效率发光材料通常应具有直接带隙 [E5]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "直接带隙两带极值同 k，带边跃迁竖直，只涉及一个电子–空穴对和一个光子，辐射效率较高；hν=Eg。",
+          "chunk": "lecture-5:39:1"
+        },
+        {
+          "evidence_id": "E2",
+          "claim": "间接带隙导带与价带极值对应不同波矢 k，间接跃迁需声子参与，跃迁概率远小于直接跃迁；间接跃迁光子能量 hν=Ec−Ev−Ep。",
+          "chunk": "lecture-5:40:1"
+        },
+        {
+          "evidence_id": "E3",
+          "claim": "间接带隙材料本征间接跃迁概率很小，非本征跃迁起主要作用且效率高。",
+          "chunk": "lecture-5:41:1"
+        },
+        {
+          "evidence_id": "E4",
+          "claim": "直接带隙中带间跃迁概率大、辐射寿命短；间接带隙中辐射寿命长（GaAs 约 10^-9 s，Ge 约 10^-2 s）。",
+          "chunk": "lecture-6:7:1"
+        },
+        {
+          "evidence_id": "E5",
+          "claim": "高效率发光材料应具有直接带隙。",
+          "chunk": "lecture-6:8:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "expanded",
+      "case": "L02",
+      "primary": [
+        "lecture-5:39:1",
+        "lecture-5:40:1",
+        "lecture-6:7:1",
+        "lecture-5:7:1",
+        "lecture-5:37:1"
+      ],
+      "supplementary": [
+        "lecture-5:38:1",
+        "lecture-5:41:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "差别在于跃迁是否需要声子参与，从而影响跃迁概率和辐射复合效率。直接带隙半导体的导带极小值与价带极大值位于相同波矢 k，带边跃迁为竖直跃迁，只需一个电子–空穴对与一个光子，不需要声子，因此辐射效率较高 [E1]；其带边发光光子能量为 hν=E_c−E_v=E_g [E1]。间接带隙半导体的两带极值对应不同波矢 k，带间跃迁为间接跃迁，除发射光子外还需声子参与，所以跃迁概率比直接跃迁小得多，发光效率因此较低 [E2]；此时光子能量为 hν=E_c−E_v−E_p，其中 E_p 为声子能量 [E2]。从载流子寿命看，直接带隙材料中带间跃迁概率大、非平衡载流子容易复合，辐射寿命很短（如 GaAs 约 10^-9 s），而间接带隙材料辐射寿命较长（如 Ge 约 10^-2 s），这同样反映其本征辐射复合较慢、效率较低 [E3]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "直接带隙两带极值同 k，带边为竖直跃迁，只涉及一个电子–空穴对和一个光子，辐射效率较高；hν=E_g",
+          "chunk": "lecture-5:39:1"
+        },
+        {
+          "evidence_id": "E2",
+          "claim": "间接带隙两带极值对应不同 k，间接跃迁需声子参与，跃迁概率比直接跃迁小得多；hν=E_c−E_v−E_p",
+          "chunk": "lecture-5:40:1"
+        },
+        {
+          "evidence_id": "E3",
+          "claim": "直接带隙材料带间跃迁概率大、辐射寿命小；间接带隙材料辐射寿命大",
+          "chunk": "lecture-6:7:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "pr4",
+      "case": "L03",
+      "primary": [
+        "lecture-5:32:1",
+        "lecture-5:35:1",
+        "lecture-5:33:1",
+        "lecture-5:36:1",
+        "lecture-5:34:1"
+      ],
+      "supplementary": [],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": false
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "无外加偏压也能产生电压，是因为p-n结势垒区有内建电场，光生载流子被该场分开并向相反方向运动，使p区电势升高、n区电势降低，从而在结两端形成光生电动势 [E1][E3]。这正是光生伏特效应 [E1]。若将p-n结短路，则出现光生电流 [E1]；开路时两端电压为开路电压 \\(V_{oc}\\approx \\frac{k_0T}{q}\\ln(I_L/I_s+1)\\) [E4]。光电材料方面，光照产生的光生电流为 \\(I_L=q\\bar{Q}A(L_p+L_n)\\)，它与正向电流 \\(I_F\\) 方向相反 [E5]，所以光照本身即可驱动载流子分离并建立电压。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "光生伏特效应由内建场作用产生，不加外电场也可产生光生电压和光生电流。",
+          "chunk": "lecture-5:32:1"
+        },
+        {
+          "evidence_id": "E3",
+          "claim": "p-n结势垒区的强电场使光生少数载流子向相反方向运动，p区电势升高、n区电势降低，形成光生电动势。",
+          "chunk": "lecture-5:33:1"
+        },
+        {
+          "evidence_id": "E4",
+          "claim": "开路电压公式 \\(V_{oc}=\\frac{k_0T}{q}\\ln(I_L/I_s+1)\\)。",
+          "chunk": "lecture-5:36:1"
+        },
+        {
+          "evidence_id": "E5",
+          "claim": "光生电流 \\(I_L=q\\bar{Q}A(L_p+L_n)\\) 与正向电流方向相反。",
+          "chunk": "lecture-5:34:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": false
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "corrected",
+      "case": "L03",
+      "primary": [
+        "lecture-5:33:1",
+        "lecture-5:32:1",
+        "lecture-5:35:1",
+        "lecture-5:36:1",
+        "lecture-5:34:1"
+      ],
+      "supplementary": [],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": false
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "在第四章的 p-n 结中，空间电荷区存在由 n 区指向 p 区的内建电场。无光照时该电场与扩散达到平衡，结两端有内建电势差但外电路无净电压输出。适当波长光照在结区及扩散长度内产生电子-空穴对（光生少数载流子）[E1][E2]；空间电荷区的内建电场把电子扫向 n 区、空穴扫向 p 区，使 p 区积累空穴、n 区积累电子，于是 p 区电势升高而 n 区电势降低，两端形成光生电动势 [E1]。因此，不需要外加偏压：能量来自光生载流子被内建电场分离所做的功，内建电场充当“分离器”，在开路时表现为开路电压 Voc [E4]。若外电路接通则有光生电流；短路时 Isc=IL，开路时 IL=IF，电压由光生电流与结正向电流的平衡决定 [E3][E4][E5]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "PN 结势垒区（空间电荷区）的内建电场分离光生少数载流子，电子移向 n 区、空穴移向 p 区，p 区电势升高、n 区降低，形成光生电动势",
+          "chunk": "lecture-5:33:1"
+        },
+        {
+          "evidence_id": "E2",
+          "claim": "适当波长光照射非均匀半导体时，内建场（不加外电场）使半导体内部产生光生电压；短路则出现光生电流",
+          "chunk": "lecture-5:32:1"
+        },
+        {
+          "evidence_id": "E3",
+          "claim": "负载电流 I=IL−IF，体现光生电流与结正向电流共同决定工作电压",
+          "chunk": "lecture-5:35:1"
+        },
+        {
+          "evidence_id": "E4",
+          "claim": "开路时 I=0、IL=IF，得开路电压 Voc；短路时 V=0、IF=0，Isc=IL",
+          "chunk": "lecture-5:36:1"
+        },
+        {
+          "evidence_id": "E5",
+          "claim": "光电池中光生电流 IL 与正向电流 IF 方向相反，光生电流从 n 区流向 p 区",
+          "chunk": "lecture-5:34:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": false
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "expanded",
+      "case": "L03",
+      "primary": [
+        "lecture-5:33:1",
+        "lecture-5:32:1",
+        "lecture-5:35:1",
+        "lecture-4:9:1",
+        "lecture-4:21:1"
+      ],
+      "supplementary": [
+        "lecture-5:34:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "由第四章可知，n型与p型半导体结合形成pn结时，载流子浓度梯度驱动空穴从p区扩散到n区、电子从n区扩散到p区，留下不可移动的电离受主和电离施主，形成空间电荷区；空间电荷区中产生内建电场，在无外加电压时扩散电流与漂移电流达到平衡，结内保持一定的内建电场 [E4]。光照时，能量足够的光子产生电子—空穴对；pn结势垒区的内建电场把光生电子和空穴向相反方向分离：电子移向n区，空穴移向p区 [E1]。这样n区积累电子、p区积累空穴，p区电势升高而n区电势降低，两端就形成光生电动势 [E1]。这一过程依靠的是结的内建电场，而不是外加偏压，所以不加偏压照光也能产生电压；若外电路接通则有光生电流，若短路则出现短路光生电流 [E2]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E4",
+          "claim": "pn结空间电荷区形成内建电场，无外加电压时扩散与漂移达到平衡",
+          "chunk": "lecture-4:9:1"
+        },
+        {
+          "evidence_id": "E1",
+          "claim": "势垒区内建电场分离光生电子和空穴，p区电势升高、n区电势降低，形成光生电动势",
+          "chunk": "lecture-5:33:1"
+        },
+        {
+          "evidence_id": "E2",
+          "claim": "光生伏特效应由内建场引起，不加外电场也可产生光生电压，短路时出现光生电流",
+          "chunk": "lecture-5:32:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "pr4",
+      "case": "L04",
+      "primary": [
+        "lecture-5:28:1",
+        "lecture-3:49:1",
+        "lecture-5:22:1",
+        "lecture-3:47:1",
+        "lecture-3:50:1"
+      ],
+      "supplementary": [
+        "lecture-5:27:1",
+        "lecture-3:48:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "陷阱效应会延长光电导的弛豫时间，原因在于：电子落入陷阱后基本上不能直接与空穴复合，必须先被热激发回导带，再通过复合中心复合；而陷阱电子被激发回导带的平均时间远长于从导带被俘获的时间，因此非平衡态恢复到平衡态的过程被拖长，弛豫时间显著增大 [E2]。以 p 型材料为例，每有一个非平衡少数载流子（电子）落入陷阱，就同时必须有一个多数载流子（空穴）与之保持电中和，这些空穴对附加电导有贡献 [E2]。由于关光后陷阱中电子数 Δn_t 随时间变化，导带电子数 Δn 也受其控制，所以附加电导率不是简单按 Δn 的单一寿命指数衰减 [E5]。关光后，导带电子先通过复合中心快速衰减，对应衰减曲线前段（A 部分）；随后浅陷阱中的电子被热激发回导带再复合，形成中间段（B 部分）；深陷阱电子激发更慢，形成后段（C 部分），因此曲线出现多个台阶、显著偏离单纯指数规律 [E5]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E2",
+          "claim": "陷阱中的电子不能直接与空穴复合，需先热激发到导带再复合；陷阱电子激发到导带的平均时间远长于导带俘获时间，因此大大增长弛豫时间；陷阱中少数载流子要求多数载流子电中和并贡献附加电导",
+          "chunk": "lecture-3:49:1"
+        },
+        {
+          "evidence_id": "E5",
+          "claim": "有陷阱时附加电导衰减一般不是简单指数衰减；p 型硅实验衰减曲线出现台阶，A、B、C 分别对应导带电子、浅陷阱电子、深陷阱电子衰减",
+          "chunk": "lecture-3:50:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": false
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "corrected",
+      "case": "L04",
+      "primary": [
+        "lecture-3:49:1",
+        "lecture-5:28:1",
+        "lecture-5:22:1",
+        "lecture-3:47:1",
+        "lecture-3:50:1"
+      ],
+      "supplementary": [
+        "lecture-3:48:1",
+        "lecture-5:27:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "陷阱效应会改变第五章光电导的弛豫曲线，是因为被陷阱俘获的电子在关光后不能立即参与复合，而通常要先被热激发回导带，再经复合中心复合；其释放时间长于俘获时间，因此恢复平衡的整体弛豫被拖慢 [E1]。关光后，导带中自由电子的直接复合造成附加电导率先较快衰减；同时，陷阱中的电子逐步热激发回导带，再复合，因而这一部分衰减较慢 [E5]。在 p 型例子中，陷阱中的过剩电子浓度记为 Δn_t，电中性要求 Δp = Δn + Δn_t，附加电导率为 Δσ = q(Δp μ_p + Δn μ_n) = q(μ_p+μ_n)Δn + qμ_pΔn_t [E1]。所以被俘获电子虽不直接贡献电子导电，却通过为维持电中性而产生的过剩空穴间接影响光电导 [E1]。有陷阱时衰减一般不是简单指数衰减，而可能出现由导带电子、浅陷阱电子和深陷阱电子分别主导的几个阶段或台阶 [E5]，这与光电导弛豫曲线在关光后逐渐衰减的描述一致 [E3]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "陷阱俘获电子需再激发至导带后复合，释放时间长使弛豫变慢；Δp=Δn+Δn_t，Δσ=q(μ_p+μ_n)Δn+qμ_pΔn_t",
+          "chunk": "lecture-3:49:1"
+        },
+        {
+          "evidence_id": "E5",
+          "claim": "有陷阱时附加电导衰减一般不是简单指数衰减，可分成导带电子、浅陷阱电子和深陷阱电子主导的台阶",
+          "chunk": "lecture-3:50:1"
+        },
+        {
+          "evidence_id": "E3",
+          "claim": "光电导弛豫曲线描述开光上升和关光后复合导致的衰减",
+          "chunk": "lecture-5:22:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "expanded",
+      "case": "L04",
+      "primary": [
+        "lecture-3:49:1",
+        "lecture-5:28:1",
+        "lecture-5:22:1",
+        "lecture-3:47:1",
+        "lecture-3:44:1"
+      ],
+      "supplementary": [
+        "lecture-3:48:1",
+        "lecture-5:27:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "陷阱效应使关光后的恢复过程不再只是导带电子（和价带空穴）的直接复合，而是被陷阱俘获的电子先要再激发回导带、之后才能经复合中心复合；这一释放步骤的时间常数长于俘获时间，所以弛豫（衰减）变慢 [E1]。关光后，光生载流子开始复合，Δσ 逐渐衰减 [E3]；但一部分电子仍停留在陷阱能级上。对于电子陷阱，被俘获电子很难俘获空穴，往往在复合前先受热激发重新释放回导带 [E4]，然后才通过复合中心复合 [E1]。在 p 型例子中，设陷阱中过剩电子浓度为 Δn_t，电中性要求 Δp = Δn + Δn_t，故 Δσ = q(μ_p+μ_n)Δn + q μ_p Δn_t [E1]：被俘获的电子自身不直接贡献电子导电，但通过与之维持电中性的多数空穴间接影响光电导，使衰减曲线出现变慢的拖尾。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "陷阱俘获的电子需再激发至导带后才通过复合中心复合；释放时间长于俘获时间，使弛豫变慢；p 型例子中 Δp=Δn+Δn_t，Δσ=q(μ_p+μ_n)Δn+qμ_pΔn_t",
+          "chunk": "lecture-3:49:1"
+        },
+        {
+          "evidence_id": "E3",
+          "claim": "关光后光生载流子复合使附加电导率 Δσ 逐渐衰减，构成光电导弛豫的下降段",
+          "chunk": "lecture-5:22:1"
+        },
+        {
+          "evidence_id": "E4",
+          "claim": "电子陷阱俘获电子后很难俘获空穴，被俘获电子往往在复合前受热激发重新释放回导带",
+          "chunk": "lecture-3:47:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "pr4",
+      "case": "L05",
+      "primary": [
+        "lecture-5:51:1",
+        "lecture-5:49:1",
+        "lecture-5:55:3",
+        "lecture-5:57:1",
+        "lecture-5:45:1"
+      ],
+      "supplementary": [
+        "lecture-5:50:1",
+        "lecture-5:48:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "两者对外来光子的需求不同：受激辐射必须有外来光子刺激，讲义指出“当处于激发态E2的原子受到另一个能量也是hυ的光子作用时，受激原子立刻跃迁到基态E1，并发射一个能量为hυ的光子”，该过程称为受激辐射 [E1]；而自发辐射是“不受外界因素的作用，原子自发地从激发态回到基态引起光子发射” [E6]，因此不需要外来光子诱导。两者所发光子的相位和传播方向也不同：自发辐射中各原子的跃迁是随机的，“产生光辐射的位相和传播方向都各不相同” [E1]；受激辐射“发出的光子的全部特性同入射光辐射完全相同” [E1]，即受激辐射光与入射光同相位、同传播方向（并同频率、同偏振等）。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "受激辐射由外来光子刺激产生；自发辐射的相位和传播方向各不相同；受激辐射光子的全部特性与入射光相同",
+          "chunk": "lecture-5:51:1"
+        },
+        {
+          "evidence_id": "E6",
+          "claim": "自发辐射不受外界因素作用，是原子自激发态自发跃迁回基态而发射光子",
+          "chunk": "lecture-5:50:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "corrected",
+      "case": "L05",
+      "primary": [
+        "lecture-5:50:1",
+        "lecture-5:51:1",
+        "lecture-5:49:1",
+        "lecture-5:55:3",
+        "lecture-5:39:1"
+      ],
+      "supplementary": [
+        "lecture-5:52:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "不需要都依赖外来光子。自发辐射无需外来触发，处于激发态的原子会自行跃迁并发光 [E1]；受激辐射则需要能量等于能级差的外来光子诱导，入射光子使激发态原子跃迁到低能级，并发出一个同频光子 [E1][E2]。相位与传播方向上：自发辐射中各原子的跃迁是随机的，所发光子的相位和传播方向都各不相同 [E2]；受激辐射发出的光子与入射光子的全部特性相同 [E2]，因此相位一致，传播方向也与入射光一致。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "自发辐射无需外来触发；受激辐射由相同能量的入射光子诱导并新增光子",
+          "chunk": "lecture-5:50:1"
+        },
+        {
+          "evidence_id": "E2",
+          "claim": "自发辐射的位相和传播方向各不相同；受激辐射光子全部特性同入射光辐射",
+          "chunk": "lecture-5:51:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "expanded",
+      "case": "L05",
+      "primary": [
+        "lecture-5:50:1",
+        "lecture-5:51:1",
+        "lecture-5:49:1",
+        "lecture-5:55:3",
+        "lecture-5:39:1"
+      ],
+      "supplementary": [
+        "lecture-5:52:1"
+      ],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "status": "answered",
+      "model": "deepseek-flash",
+      "answer": "不需要都依赖外来光子。自发辐射无需外来光子触发，处于激发态的原子会自行跃迁到低能级并发出光子 [E1]；受激辐射则需要能量为 hν=E₂−E₁ 的入射光子诱导，原子受激后从 E₂ 跃迁到 E₁，并发出一个与入射光子同能量的光子 [E1][E2]。两者的区别在于：自发辐射中各原子的跃迁是随机的，所产生光辐射的相位和传播方向都各不相同 [E2]；受激辐射发出的光子，其全部特性都与入射光辐射完全相同，因此相位和传播方向也与入射光一致 [E2]。",
+      "reason": "",
+      "parts": null,
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "自发辐射无需外来触发；受激辐射由相同能量的入射光子诱导",
+          "chunk": "lecture-5:50:1"
+        },
+        {
+          "evidence_id": "E2",
+          "claim": "自发辐射的相位和传播方向各不相同；受激辐射光子的全部特性同入射光辐射完全相同",
+          "chunk": "lecture-5:51:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        },
+        {
+          "role": "连接",
+          "found": true
+        },
+        {
+          "role": "后续",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "pr4",
+      "case": "R04",
+      "primary": [
+        "lecture-6:54:1",
+        "lecture-5:24:2",
+        "lecture-5:54:2",
+        "lecture-3:18:1",
+        "lecture-1:16:1"
+      ],
+      "supplementary": [
+        "lecture-6:53:1",
+        "lecture-5:25:1"
+      ],
+      "retrieved": [],
+      "status": "insufficient_evidence",
+      "model": "deepseek-flash",
+      "answer": "",
+      "reason": "所给讲义材料均为半导体物理与光电器件内容，未包含上海大学宝山校区椭偏仪开放日期或任何实验室设备开放安排的信息。",
+      "parts": null,
+      "citations": [],
+      "cited": [],
+      "attempts": 1
+    },
+    {
+      "arm": "corrected",
+      "case": "R04",
+      "primary": [
+        "lecture-5:55:3",
+        "lecture-5:50:1",
+        "lecture-6:54:1",
+        "lecture-5:22:1",
+        "lecture-5:21:1"
+      ],
+      "supplementary": [
+        "lecture-5:56:1",
+        "lecture-5:49:1"
+      ],
+      "retrieved": [],
+      "status": "insufficient_evidence",
+      "model": "deepseek-flash",
+      "answer": "",
+      "reason": "所给讲义内容仅涉及半导体激光、光电导和半导体LD结构，未提供上海大学宝山校区实验室椭偏仪的开放日期信息。",
+      "parts": null,
+      "citations": [],
+      "cited": [],
+      "attempts": 1
+    },
+    {
+      "arm": "expanded",
+      "case": "R04",
+      "primary": [
+        "lecture-5:55:3",
+        "lecture-5:50:1",
+        "lecture-6:54:1",
+        "lecture-5:22:1",
+        "lecture-5:21:1"
+      ],
+      "supplementary": [
+        "lecture-5:56:1",
+        "lecture-5:49:1"
+      ],
+      "retrieved": [],
+      "status": "insufficient_evidence",
+      "model": "deepseek-flash",
+      "answer": "",
+      "reason": "提供的讲义材料只涉及半导体激光、光电导等主题，未包含上海大学宝山校区椭偏仪的开放日期信息。",
+      "parts": null,
+      "citations": [],
+      "cited": [],
+      "attempts": 1
+    },
+    {
+      "arm": "pr4",
+      "case": "R05",
+      "primary": [
+        "lecture-5:32:1",
+        "lecture-5:35:1",
+        "lecture-5:33:1",
+        "lecture-5:34:1",
+        "lecture-5:36:1"
+      ],
+      "supplementary": [],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        }
+      ],
+      "status": "partial",
+      "model": "deepseek-flash",
+      "answer": "（1）当适当波长的光照射非均匀半导体（如 p-n 结）时，在 p-n 结势垒区较强电场的作用下，结两侧的光生少数载流子各自向相反方向运动，使 p 区电势升高、n 区电势降低，从而在 p-n 结两端形成光生电动势（光生电压）[E1][E3]。",
+      "reason": "第 2 问缺少学校实验室开放日期的信息。",
+      "parts": [
+        {
+          "id": "1",
+          "status": "answered",
+          "answer": "当适当波长的光照射非均匀半导体（如 p-n 结）时，在 p-n 结势垒区较强电场的作用下，结两侧的光生少数载流子各自向相反方向运动，使 p 区电势升高、n 区电势降低，从而在 p-n 结两端形成光生电动势（光生电压）[E1][E3]。",
+          "evidence_ids": [
+            "E1",
+            "E3"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "2",
+          "status": "insufficient_evidence",
+          "answer": "",
+          "evidence_ids": [],
+          "reason": "所给讲义未提供学校实验室开放日期的任何信息。"
+        }
+      ],
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "光生伏特效应由内建场作用在半导体内部产生电动势",
+          "chunk": "lecture-5:32:1"
+        },
+        {
+          "evidence_id": "E3",
+          "claim": "光生少数载流子在 p-n 结势垒区电场作用下向相反方向运动，使 p 区电势升高、n 区电势降低，形成光生电动势",
+          "chunk": "lecture-5:33:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "corrected",
+      "case": "R05",
+      "primary": [
+        "lecture-5:33:1",
+        "lecture-5:32:1",
+        "lecture-5:35:1",
+        "lecture-5:36:1",
+        "lecture-5:34:1"
+      ],
+      "supplementary": [],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        }
+      ],
+      "status": "partial",
+      "model": "deepseek-flash",
+      "answer": "（1）PN结势垒区的内建电场分离光生少数载流子，电子移向 n 区、空穴移向 p 区，p 区电势升高、n 区电势降低，两端形成光生电动势 [E1][E2]。",
+      "reason": "第2问缺少学校实验室开放日期信息。",
+      "parts": [
+        {
+          "id": "1",
+          "status": "answered",
+          "answer": "光生伏特效应产生电压的过程：PN结势垒区的内建电场将光生少数载流子分离，电子移向 n 区、空穴移向 p 区，使 p 区电势升高、n 区电势降低，从而在两端形成光生电动势 [E1][E2]。",
+          "evidence_ids": [
+            "E1",
+            "E2"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "2",
+          "status": "insufficient_evidence",
+          "answer": "",
+          "evidence_ids": [],
+          "reason": "所给讲义仅包含半导体的光生伏特效应内容，未提供学校实验室开放日期信息。"
+        }
+      ],
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "内建电场分离光生载流子，电子移向n区、空穴移向p区，形成光生电动势",
+          "chunk": "lecture-5:33:1"
+        },
+        {
+          "evidence_id": "E2",
+          "claim": "内建场作用使非均匀半导体内部产生光生电压",
+          "chunk": "lecture-5:32:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    },
+    {
+      "arm": "expanded",
+      "case": "R05",
+      "primary": [
+        "lecture-5:33:1",
+        "lecture-5:32:1",
+        "lecture-5:35:1",
+        "lecture-5:36:1",
+        "lecture-5:34:1"
+      ],
+      "supplementary": [],
+      "retrieved": [
+        {
+          "role": "定义",
+          "found": true
+        }
+      ],
+      "status": "partial",
+      "model": "deepseek-flash",
+      "answer": "（1）光照在 PN 结势垒区产生光生少数载流子，内建电场将其分离：电子移向 n 区，空穴移向 p 区，使 p 区电势升高、n 区电势降低，从而在两端形成光生电动势（光生电压）[E1][E2]。",
+      "reason": "第 2 问缺少学校实验室下次开放日期的信息。",
+      "parts": [
+        {
+          "id": "1",
+          "status": "answered",
+          "answer": "光照在 PN 结势垒区产生光生少数载流子，内建电场将其分离：电子移向 n 区，空穴移向 p 区，使 p 区电势升高、n 区电势降低，从而在两端形成光生电动势（光生电压）[E1][E2]。",
+          "evidence_ids": [
+            "E1",
+            "E2"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "2",
+          "status": "insufficient_evidence",
+          "answer": "",
+          "evidence_ids": [],
+          "reason": "给定讲义未提供学校实验室下次开放日期。"
+        }
+      ],
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "claim": "PN 结内建电场分离光生少数载流子并形成光生电动势",
+          "chunk": "lecture-5:33:1"
+        },
+        {
+          "evidence_id": "E2",
+          "claim": "内建场引起光生伏特效应并产生光生电压",
+          "chunk": "lecture-5:32:1"
+        }
+      ],
+      "cited": [
+        {
+          "role": "定义",
+          "found": true
+        }
+      ],
+      "attempts": 1
+    }
+  ]
+}

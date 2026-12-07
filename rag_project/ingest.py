@@ -5,6 +5,7 @@ import re
 import uuid
 
 from embedding import DIMENSION, MAX_TOKENS, MODEL, REVISION, load_model
+from lecture_corrections import apply_corrections
 from sources import ARTIFACTS, CHAPTERS, LECTURES, normalized, pdf_pages
 
 TARGET_CHARS = 500
@@ -90,7 +91,13 @@ def digest(path):
         return hashlib.file_digest(file, "sha256").hexdigest()
 
 
-def build():
+def activate_generation(generation):
+    pointer = ARTIFACTS / f"{uuid.uuid4().hex}.tmp"
+    pointer.write_text(generation, encoding="ascii")
+    pointer.replace(ARTIFACTS / "active")
+
+
+def build(*, corrected=True, activate=True):
     import faiss
 
     pages, manifest = collect_lectures()
@@ -107,6 +114,7 @@ def build():
             })
     if not chunks:
         raise ValueError("未提取到讲义片段")
+    revision = apply_corrections(chunks, model.tokenizer, MAX_TOKENS) if corrected else None
     import numpy as np
 
     vectors = model.encode(
@@ -127,16 +135,20 @@ def build():
         "embedding_revision": REVISION, "dimension": DIMENSION,
         "sources": {source: digest(path) for source, path in LECTURES.items()},
         "manifest": manifest, "chunks": chunks,
+        "correction_revision": revision,
     }
     (directory / "lectures.json").write_text(
         json.dumps(metadata, ensure_ascii=False), encoding="utf-8"
     )
-    pointer = ARTIFACTS / f"{generation}.tmp"
-    pointer.write_text(generation, encoding="ascii")
-    pointer.replace(ARTIFACTS / "active")
-    print(f"已检查 {len(manifest)} 页讲义，建立 {len(chunks)} 个片段。")
+    if activate:
+        activate_generation(generation)
+    print(f"已检查 {len(manifest)} 页讲义，建立 {len(chunks)} 个片段：{generation}")
+    return generation
 
 
 if __name__ == "__main__":
-    argparse.ArgumentParser(description="给六章光电材料讲义建立本地检索索引").parse_args()
-    build()
+    parser = argparse.ArgumentParser(description="给六章光电材料讲义建立本地检索索引")
+    parser.add_argument("--raw", action="store_true", help="使用未校订的文本建立对照索引")
+    parser.add_argument("--no-activate", action="store_true", help="保留当前运行的索引")
+    args = parser.parse_args()
+    build(corrected=not args.raw, activate=not args.no_activate)
