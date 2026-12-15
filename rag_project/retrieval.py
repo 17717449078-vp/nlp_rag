@@ -129,14 +129,14 @@ class Retriever:
         keep.update(unreserved[:PRIMARY_LIMIT - len(keep) - len(missing)])
         return [chunk for chunk in primary if chunk["id"] in keep] + missing
 
-    def search(self, question):
+    def search(self, question, *, trace=None):
         query = QUERY_PREFIX + question
         if len(self.model.tokenizer.encode(query, verbose=False)) > MAX_TOKENS:
             raise ValueError("问题过长，请精简后再试。")
         vector = self.model.encode([query], normalize_embeddings=True, convert_to_numpy=True).astype("float32")
         if not np.isfinite(vector).all():
             raise ValueError("问题向量包含无效数值。")
-        _, neighbors = self.vector_index.search(vector, 15)
+        similarities, neighbors = self.vector_index.search(vector, 15)
         semantic = [int(index) for index in neighbors[0] if index >= 0]
         query_terms = set(tokens(question))
         scores = self.lexical.get_scores(sorted(query_terms))
@@ -145,7 +145,8 @@ class Retriever:
 
         primary = []
         seen = set()
-        for index in fuse(semantic, lexical):
+        ranking = fuse(semantic, lexical)
+        for index in ranking:
             chunk = self.chunks[index]
             signature = quote_signature(chunk)
             if signature not in seen:
@@ -154,6 +155,7 @@ class Retriever:
             if len(primary) == PRIMARY_LIMIT:
                 break
 
+        before = primary
         primary = self.cover_concept_links(question, primary)
         selected = {chunk["id"] for chunk in primary}
         supplemental = []
@@ -171,4 +173,17 @@ class Retriever:
                     supplemental.append(candidate)
                     selected.add(candidate["id"])
                     break
+        if trace is not None:
+            def ids(indices):
+                return [self.chunks[i]["id"] for i in indices]
+
+            trace.update(
+                semantic=ids(semantic), lexical=ids(lexical), fused=ids(ranking),
+                similarity=[float(x) for x in similarities[0][:len(semantic)]],
+                bm25=[float(scores[i]) for i in lexical],
+                added=[c["id"] for c in primary if c not in before],
+                adjacent=[c["id"] for c in supplemental],
+                concepts=[self.concepts.nodes[key]["name"] for key in self.concepts.match(question)]
+                if self.concepts else [],
+            )
         return primary, supplemental

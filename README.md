@@ -1,6 +1,8 @@
 # 光电材料课程答疑
 
-基于第一至第六章讲义的本地课程助教。可以问概念、公式适用条件、前后概念的关系，也可以提交小题和多分问计算题。Streamlit 在本机显示答案和讲义引用，DeepSeek 根据检索到的讲义片段作答。教材链接可直接打开已核对的 PDF 页。
+基于第一至第六章讲义的本地课程助教。可以问概念、公式适用条件、前后概念的关系，也可以提交小题和多分问计算题。[本地网页](rag_project/demo_web/index.html)通过 [Python 服务](rag_project/demo.py)显示答案和讲义引用，DeepSeek 根据检索到的讲义片段作答。教材链接可直接打开已核对的 PDF 页。
+
+![光电材料答疑首页](rag_project/preview/home.png)
 
 ## 新版做了什么
 
@@ -10,7 +12,7 @@
 
 ## 快速启动
 
-### 1. 直接测试检索
+### 1. 启动新版课程助教
 
 仓库已附六章讲义的 [480 条切片和 FAISS 索引](rag_project/artifacts/fa9d8b270a72489287d37395f5512455/) 以及 [15 道课程习题](rag_project/benchmarks/course_exercises.md)。使用 Python 3.13，从仓库根目录运行以下命令。首次检索需要联网下载固定版本的 BGE 模型，之后可离线测试。无需准备 PDF、安装 Poppler 或运行 `ingest.py`。
 
@@ -18,15 +20,19 @@
 cd rag_project
 python3.13 -m venv .runtime
 .runtime/bin/python -m pip install -r requirements.txt
-.runtime/bin/python evaluate.py --retrieval-only
-.runtime/bin/python -m streamlit run app_update.py --server.address 127.0.0.1 --server.port 8501
+.runtime/bin/python demo.py
 ```
 
-评测会运行 15 道习题和 5 道拒答题，结果保存在 `results/`。打开 [本地答疑](http://127.0.0.1:8501)，输入「空间电荷区为什么会让 PN 结在光照下产生电压？」并选择 **仅检索讲义证据**，可查看第四章和第五章的片段。生成智能解答需要 DeepSeek API Key，可在页面填写或设置环境变量 `DEEPSEEK_API_KEY`。
+打开终端显示的地址，默认是 [本地答疑](http://127.0.0.1:8000/)。已安装上述环境的 Mac 也可以双击仓库根目录的 [启动系统.command](启动系统.command)。Windows 上可用 `py -3.13 -m venv .runtime` 建环境，并将上面的 `.runtime/bin/python` 替换为 `.runtime\Scripts\python.exe`。
+
+- 点第一道样题和「仅查讲义」，查看第四、五章的证据。展开[「检索过程」](rag_project/preview/ranking.png)，移到任一片段即可对照其 FAISS、BM25 和 RRF 排名。
+- 「生成解答」会将问题和最多 7 条相关讲义片段发送给 DeepSeek。可在「模型设置」填写临时密钥，或配置 `DEEPSEEK_API_KEY`、macOS 钥匙串。点击回答里的 E 编号查看对应证据。
+- 只有本机安装 Poppler 并提供对应 PDF 时才显示原页链接。关闭服务请在启动窗口按 Control + C。
+- 检索回归可运行 `.runtime/bin/python evaluate.py --retrieval-only`。旧版 Streamlit 仍可用 `.runtime/bin/python -m streamlit run app_update.py --server.address 127.0.0.1 --server.port 8501` 启动。
 
 ### 2. 静态网页测试
 
-在 `rag_project/` 运行 `python3 -m http.server 8000 --bind 127.0.0.1 --directory docs`，打开 [静态网页](http://127.0.0.1:8000/)。浏览器从 [kb_public.json](rag_project/docs/data/kb_public.json) 读取 58 个概念摘要和 32 条教材定位。双击 HTML 可能只显示内置示例。修改知识树后用 `python3 build_static_kb.py` 重新导出。要评测 480 条切片的混合检索，请使用上面的 Streamlit 或评测命令。
+在 `rag_project/` 运行 `python3 -m http.server 8001 --bind 127.0.0.1 --directory docs`，打开 [静态网页](http://127.0.0.1:8001/)。浏览器从 [kb_public.json](rag_project/docs/data/kb_public.json) 读取 58 个概念摘要和 32 条教材定位。双击 HTML 可能只显示内置示例。修改知识树后用 `python3 build_static_kb.py` 重新导出。要评测 480 条切片的混合检索，请使用上面的新版网页或评测命令。
 
 ### 3. 可选的原页查看和重建
 
