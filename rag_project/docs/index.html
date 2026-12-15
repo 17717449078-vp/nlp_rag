@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>光电材料 · 智能课堂答疑</title>
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <!-- 顶部横幅与抽象几何光栅 -->
+    <header class="hero-banner">
+      <svg class="hero-svg-art" viewBox="0 0 420 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="waveGrad1" x1="0" y1="0" x2="420" y2="220" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+            <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.45"/>
+            <stop offset="100%" stop-color="#34d399" stop-opacity="0.55"/>
+          </linearGradient>
+          <radialGradient id="orbGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#67e8f9" stop-opacity="0.5"/>
+            <stop offset="100%" stop-color="#67e8f9" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="305" cy="95" r="98" fill="url(#orbGlow)"/>
+        <circle cx="305" cy="95" r="70" stroke="url(#waveGrad1)" stroke-width="1.5" stroke-dasharray="5 5"/>
+        <circle cx="305" cy="95" r="44" stroke="#e0f2fe" stroke-opacity="0.35" stroke-width="1.2"/>
+        <path d="M30 165 C 120 85, 220 195, 320 95 C 355 52, 385 72, 415 55" stroke="url(#waveGrad1)" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M55 190 C 145 120, 240 210, 345 120 C 375 88, 395 96, 420 85" stroke="#a5f3fc" stroke-opacity="0.32" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="202" cy="136" r="4" fill="#fde047" fill-opacity="0.85"/>
+        <circle cx="320" cy="95" r="5" fill="#67e8f9"/>
+        <circle cx="262" cy="64" r="3" fill="#c4b5fd"/>
+      </svg>
+      <div class="hero-top-row">
+        <span class="hero-kicker">Optoelectronic Materials · AI Learning Space</span>
+        <span id="serviceBadge" class="service-badge badge-checking">● 正在检测服务状态…</span>
+      </div>
+      <h1 class="hero-title">光电材料 · 智能课堂答疑</h1>
+      <p class="hero-desc">
+        围绕第 1–6 章课程讲义知识点进行检索与分问解答，支持章节页码溯源与《半导体物理学》延伸阅读（访问者无需填写密钥）。
+      </p>
+    </header>
+
+    <!-- 中央搜索与提问工作台 -->
+    <main class="main-stage">
+      <div class="search-header">
+        <h2 class="search-title">输入你的课程问题</h2>
+        <p class="search-sub">支持复合问题自动分问拆解，无需调用模型即可直接查阅讲义证据与页码</p>
+      </div>
+
+      <form id="questionForm" class="search-card">
+        <label for="questionInput" class="sr-only">课程问题</label>
+        <textarea
+          id="questionInput"
+          rows="4"
+          placeholder="例如：空间电荷区为什么会让 PN 结在光照下产生电压？&#10;支持多个问题连续提问，系统将自动拆解分问并匹配讲义证据……"
+        ></textarea>
+
+        <div class="action-bar">
+          <button type="submit" id="btnAskAI" class="btn btn-primary">✦ 生成智能解答</button>
+          <button type="button" id="btnSearchOnly" class="btn btn-secondary">🔎 仅查看讲义证据</button>
+          <button type="button" id="btnClear" class="btn btn-ghost">清空</button>
+        </div>
+      </form>
+
+      <!-- 常见课程问题（三按钮颜色完全一致） -->
+      <div class="sample-section">
+        <div class="sample-row-label">点击填入常见课程问题</div>
+        <div class="sample-grid">
+          <button type="button" class="sample-btn" data-q="空间电荷区为什么会让 PN 结在光照下产生电压？">
+            空间电荷区为什么会让 PN 结在光照下产生电压？
+          </button>
+          <button type="button" class="sample-btn" data-q="为什么 p 型半导体的多数载流子是空穴？">
+            为什么 p 型半导体的多数载流子是空穴？
+          </button>
+          <button type="button" class="sample-btn" data-q="光生载流子复合的主要机制有哪些？准费米能级如何描述非平衡状态？">
+            光生载流子复合的主要机制有哪些？准费米能级如何描述非平衡状态？
+          </button>
+        </div>
+      </div>
+
+      <!-- 检索模式说明条 -->
+      <div class="mode-notice">
+        <strong>检索机制说明：</strong>当前在线版基于构建时导出的脱敏概念摘要，在浏览器本地执行关键词加权与概念关联检索（无需密钥即可秒级定位章节页码）；Python 实验版采用 <code>BGE + FAISS</code> 向量与关键词混合检索。
+      </div>
+
+      <!-- 状态提示条 -->
+      <div id="statusBanner" class="status-banner hidden" role="status"></div>
+
+      <!-- 分问展示区 -->
+      <section id="subQuestionsSection" class="result-block hidden">
+        <h3 class="block-heading">🧩 问题拆解（分问视图）</h3>
+        <div id="subQuestionsList" class="subq-list"></div>
+      </section>
+
+      <!-- AI 回答展示区 -->
+      <section id="answerSection" class="result-block hidden">
+        <h3 class="block-heading">✦ 课程解答</h3>
+        <div id="answerPanel" class="ans-panel"></div>
+      </section>
+
+      <!-- 讲义引用与证据展示区 -->
+      <section id="evidenceSection" class="result-block hidden">
+        <h3 id="evidenceHeading" class="block-heading">📍 讲义引用与证据</h3>
+        <div id="evidenceList" class="evidence-list"></div>
+      </section>
+
+      <!-- 教材延伸阅读 -->
+      <section id="textbookSection" class="result-block hidden">
+        <h3 class="block-heading">📚 《半导体物理学》延伸阅读</h3>
+        <ul id="textbookList" class="textbook-list"></ul>
+      </section>
+
+      <!-- 底部三色说明卡片 -->
+      <section class="info-strip" aria-label="功能说明">
+        <div class="info-tile t1">
+          <div class="info-tile-title">讲义依据分问作答</div>
+          <div class="info-tile-desc">自动识别复合提问中的多个子问题，围绕课程讲义知识点逐一给出清晰物理图像。</div>
+        </div>
+        <div class="info-tile t2">
+          <div class="info-tile-title">免模型纯前端检索</div>
+          <div class="info-tile-desc">内置第四、五章等核心概念索引与页码定位，无需 API Key 即可随时查证讲义依据。</div>
+        </div>
+        <div class="info-tile t3">
+          <div class="info-tile-title">托管额度安全隔离</div>
+          <div class="info-tile-desc">DeepSeek 密钥由服务端 Secrets 托管并受频次与配额保护，前端零密钥暴露风险。</div>
+        </div>
+      </section>
+
+      <!-- 抽象几何装饰波纹 -->
+      <div class="abstract-footer-art" aria-hidden="true">
+        <svg viewBox="0 0 1200 110" width="100%" height="110" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="ribbonA" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+              <stop offset="50%" stop-color="#818cf8" stop-opacity="0.38"/>
+              <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.35"/>
+            </linearGradient>
+            <linearGradient id="ribbonB" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.22"/>
+              <stop offset="55%" stop-color="#6366f1" stop-opacity="0.25"/>
+              <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.28"/>
+            </linearGradient>
+          </defs>
+          <path d="M0,78 C240,18 440,105 680,48 C900,5 1060,88 1200,36 L1200,110 L0,110 Z" fill="url(#ribbonA)"/>
+          <path d="M0,90 C300,50 560,115 840,65 C1020,38 1120,78 1200,62 L1200,110 L0,110 Z" fill="url(#ribbonB)"/>
+          <circle cx="260" cy="50" r="16" fill="none" stroke="#6366f1" stroke-opacity="0.28" stroke-width="1.5"/>
+          <circle cx="260" cy="50" r="4" fill="#3b82f6" fill-opacity="0.55"/>
+          <circle cx="685" cy="48" r="22" fill="none" stroke="#0d9488" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <circle cx="685" cy="48" r="4.5" fill="#14b8a6" fill-opacity="0.6"/>
+          <circle cx="995" cy="58" r="13" fill="none" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="1.5"/>
+        </svg>
+      </div>
+    </main>
+  </div>
+
+  <!-- 可选：在部署时注入受控云函数代理地址（未配置时自动降级为纯证据检索模式） -->
+  <script>
+    window.APP_CONFIG = {
+      API_ENDPOINT: "" // 部署云函数后填写，例如 "https://your-worker.workers.dev/api/ask"
+    };
+  </script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>
