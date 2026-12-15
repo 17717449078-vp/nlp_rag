@@ -10,35 +10,35 @@
 
 ## 快速启动
 
-### 1. 准备本机资料
+### 1. 直接测试检索
 
-在仓库根目录创建 `光电材料/`。文件名需要和程序约定一致。讲义 PDF 用于建库，教材和习题按需放入。
-
-| 用途 | 仓库根目录下的路径 |
-| --- | --- |
-| **讲义建库，必需** | `光电材料/第一章.pdf` 至 `光电材料/第六章.pdf` |
-| 教材延伸阅读 | `光电材料/半导体物理学(第8版)……pdf`，使用半角括号，目录中只保留一份匹配的教材 PDF |
-| 课程习题回归 | `光电材料/output/习题课15题_完整题目与解题过程.md`，使用项目已有的整理稿 |
-
-### 2. 安装和建库
-
-需要 Python 3.13 和 Poppler，`pdftotext`、`pdftoppm` 需在终端可用。以下命令从仓库根目录运行。首次建库会下载固定版本的 BGE 模型。
+仓库已附六章讲义的 [480 条切片和 FAISS 索引](rag_project/artifacts/fa9d8b270a72489287d37395f5512455/) 以及 [15 道课程习题](rag_project/benchmarks/course_exercises.md)。使用 Python 3.13，从仓库根目录运行以下命令。首次检索需要联网下载固定版本的 BGE 模型，之后可离线测试。无需准备 PDF、安装 Poppler 或运行 `ingest.py`。
 
 ```bash
 cd rag_project
 python3.13 -m venv .runtime
 .runtime/bin/python -m pip install -r requirements.txt
-.runtime/bin/python ingest.py
-.runtime/bin/python -m streamlit run app.py --server.address 127.0.0.1 --server.port 8501 --server.headless true --browser.gatherUsageStats false
+.runtime/bin/python evaluate.py --retrieval-only
+.runtime/bin/python -m streamlit run app_update.py --server.address 127.0.0.1 --server.port 8501
 ```
 
-已有环境只需重新运行 `.runtime/bin/python ingest.py`，即可用当前校订数据重建索引并启用扩展知识树。
+评测会运行 15 道习题和 5 道拒答题，结果保存在 `results/`。打开 [本地答疑](http://127.0.0.1:8501)，输入「空间电荷区为什么会让 PN 结在光照下产生电压？」并选择 **仅检索讲义证据**，可查看第四章和第五章的片段。生成智能解答需要 DeepSeek API Key，可在页面填写或设置环境变量 `DEEPSEEK_API_KEY`。
 
-### 3. 打开页面
+### 2. 静态网页测试
 
-打开 [本地答疑](http://127.0.0.1:8501)。可以先问「空间电荷区为什么会让 PN 结在光照下产生电压？」并选择 **只查看讲义证据**，验证第四章与第五章的证据和原页跳转。这一步可离线进行。
+在 `rag_project/` 运行 `python3 -m http.server 8000 --bind 127.0.0.1 --directory docs`，打开 [静态网页](http://127.0.0.1:8000/)。浏览器从 [kb_public.json](rag_project/docs/data/kb_public.json) 读取 58 个概念摘要和 32 条教材定位。双击 HTML 可能只显示内置示例。修改知识树后用 `python3 build_static_kb.py` 重新导出。要评测 480 条切片的混合检索，请使用上面的 Streamlit 或评测命令。
 
-**提交问题** 会调用 DeepSeek。凭证按侧栏输入、环境变量 `DEEPSEEK_API_KEY`、macOS 钥匙串的顺序读取。[钥匙串配置](rag_project/Prompt工程联调.md#macos-钥匙串)
+### 3. 可选的原页查看和重建
+
+在仓库根目录创建 `光电材料/`，按需放入以下资料。查看原页需要 Poppler 的 `pdftoppm`。只有重建索引时才需六章 PDF 齐全，并使用 `pdftotext`。程序会核对本地已有讲义与索引的哈希值。
+
+| 用途 | 仓库根目录下的路径 |
+| --- | --- |
+| **重建索引或查看原页** | `光电材料/第一章.pdf` 至 `光电材料/第六章.pdf` |
+| 教材延伸阅读 | `光电材料/半导体物理学(第8版)……pdf`，使用半角括号，目录中只保留一份匹配的教材 PDF |
+| 课程习题回归 | `光电材料/output/习题课15题_完整题目与解题过程.md`，可选，有此文件时优先使用它 |
+
+需要重建时在 `rag_project/` 运行 `.runtime/bin/python ingest.py`。本地重建会更新 `artifacts/active`，请勿单独提交指向本地索引的指针。
 
 ## 当前架构
 
@@ -62,4 +62,4 @@ FAISS 与 BM25 各取最多 15 个候选。RRF 合并后保留 5 个主片段，
 | 接手测试、评分与报告 | [测试 Issue #2](https://github.com/17717449078-vp/nlp_rag/issues/2) · [历史评测报告](rag_project/报告.md) |
 | 查早期方案与抽查记录 | [更新计划](更新计划.md) · [讲义抽查与教材定位](rag_project/任务一_讲义抽查与教材定位.md) |
 
-仓库提交源码、校订文本、概念及页码映射，以及选定的评测记录。课程 PDF、课堂照片、完整本地题集、生成索引、运行输出和凭证按 `.gitignore` 留在本机。
+仓库提交源码、校订文本、概念及页码映射，以及选定的评测记录。课程 PDF、课堂照片、其他本地题集、模型缓存、本地重建的索引、运行输出和凭证按 `.gitignore` 留在本机。

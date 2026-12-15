@@ -559,7 +559,8 @@ with center_zone:
             with st.expander(f"{chunk['chapter']} · PDF 第 {chunk['page']} 页"):
                 st.caption(chunk["section"])
                 st.text(chunk["quote"])
-                st.markdown(f"[↗ 打开讲义原页]({page_url(chunk['source_id'], chunk['page'])})")
+                if LECTURES[chunk["source_id"]].is_file():
+                    st.markdown(f"[↗ 打开讲义原页]({page_url(chunk['source_id'], chunk['page'])})")
 
     # 展示问答结果、引用与教材链接
     if "result" in st.session_state:
@@ -590,7 +591,8 @@ with center_zone:
                     st.caption(chunk["section"])
                     st.write("支持的内容：" + "；".join(claims))
                     st.text(chunk["quote"])
-                    st.markdown(f"[↗ 打开讲义原页]({page_url(chunk['source_id'], chunk['page'])})")
+                    if LECTURES[chunk["source_id"]].is_file():
+                        st.markdown(f"[↗ 打开讲义原页]({page_url(chunk['source_id'], chunk['page'])})")
 
         links = textbook_links(submitted_question, sections)
         if links:
@@ -598,7 +600,7 @@ with center_zone:
             for concept in links:
                 page = concept["pdf_page"]
                 label = f"{concept['name']} · {concept['section']} · PDF 第 {page} 页"
-                st.markdown(f"- [{label}]({page_url('book', page)})")
+                st.markdown(f"- [{label}]({page_url('book', page)})") if BOOK else st.markdown(f"- {label}")
 
     # 底部说明卡片 + 抽象几何装饰条
     st.markdown(

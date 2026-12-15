@@ -28,6 +28,8 @@ REFUSALS = [
 
 def cases():
     reference = MATERIALS / "output" / "习题课15题_完整题目与解题过程.md"
+    if not reference.is_file():
+        reference = PROJECT / "benchmarks" / "course_exercises.md"
     text = reference.read_text(encoding="utf-8")
     pages = json.loads((PROJECT / "eval_evidence.json").read_text(encoding="utf-8"))
     pattern = r"^## 第(\d+)题[：:]\s*(.*?)\n(.*?)(?=^## 第\d+题[：:]|\Z)"

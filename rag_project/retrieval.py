@@ -61,7 +61,11 @@ class Retriever:
         metadata = json.loads((directory / "lectures.json").read_text(encoding="utf-8"))
         if (metadata["embedding_model"], metadata.get("embedding_revision"), metadata["dimension"]) != (MODEL, REVISION, DIMENSION):
             raise ValueError("向量配置有变更，请重建索引。")
-        if metadata["sources"] != {source: digest(path) for source, path in LECTURES.items()}:
+        # The shared index is self-contained. Validate any local PDFs before linking to them.
+        if metadata["generation"] != directory.name or metadata["sources"].keys() != LECTURES.keys():
+            raise ValueError("索引版本或讲义清单不匹配，请检查索引文件。")
+        if any(path.is_file() and digest(path) != metadata["sources"][source]
+               for source, path in LECTURES.items()):
             raise ValueError("讲义 PDF 有变更，请重建索引以保证引用正确。")
         self.generation = metadata["generation"]
         self.chunks = metadata["chunks"]
@@ -84,7 +88,7 @@ class Retriever:
         lexical_tokens = [tokens(chunk["text"]) for chunk in self.chunks]
         self.term_sets = [set(entries) for entries in lexical_tokens]
         self.lexical = BM25Okapi(lexical_tokens)
-        self.model = load_model()
+        self.model = load_model(allow_download=True)
         faiss.omp_set_num_threads(1)
         self.by_page = defaultdict(list)
         for chunk in self.chunks:

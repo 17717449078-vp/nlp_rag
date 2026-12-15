@@ -22,7 +22,12 @@ def main():
     links_raw = load_json_safe(ROOT / "concept_links.json", {})
 
     # 兼容 list 或 dict 格式的 lecture_concepts.json
-    items = lecture_raw if isinstance(lecture_raw, list) else lecture_raw.get("concepts", [])
+    items = lecture_raw if isinstance(lecture_raw, list) else lecture_raw.get("nodes", lecture_raw.get("concepts", []))
+
+    if not items:
+        raise ValueError("讲义知识点为空，请检查 lecture_concepts.json")
+    if isinstance(lecture_raw, dict) and "links" in lecture_raw:
+        links_raw = lecture_raw["links"]
 
     evidence_items = []
     for idx, item in enumerate(items, start=1):
@@ -33,16 +38,24 @@ def main():
             or item.get("description")
             or item.get("quote", "")[:140]
         )
+        chapter = item.get("chapter", "课程讲义")
+        page = item.get("page") or item.get("pdf_page", 1)
         keywords = item.get("keywords") or []
+        if isinstance(lecture_raw, dict) and "nodes" in lecture_raw:
+            # 定义引用使用讲义的章内 PDF 页码。
+            source, number, _ = item["evidence"]["definition"][0].split(":")
+            chapter = f"第{int(source.removeprefix('lecture-'))}章"
+            page = int(number)
+            keywords = [item["name"], *item.get("aliases", [])]
         if isinstance(keywords, str):
             keywords = [k.strip() for k in keywords.split(",") if k.strip()]
 
         evidence_items.append(
             {
                 "evidence_id": item.get("id") or f"E{idx:03d}",
-                "chapter": item.get("chapter", "课程讲义"),
+                "chapter": chapter,
                 "section": item.get("section") or item.get("title") or item.get("name", "核心知识点"),
-                "page": item.get("page") or item.get("pdf_page", 1),
+                "page": page,
                 "summary": summary.strip(),
                 "keywords": keywords,
             }
@@ -54,7 +67,7 @@ def main():
             "name": c.get("name", ""),
             "section": c.get("section", ""),
             "pdf_page": c.get("pdf_page") or c.get("page", 1),
-            "keywords": c.get("keywords", []),
+            "keywords": c.get("keywords", c.get("aliases", [])),
         }
         for c in tb_items
         if c.get("name")

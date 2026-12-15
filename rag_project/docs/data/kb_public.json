@@ -1,0 +1,1455 @@
+{
+  "meta": {
+    "course": "光电材料 · 智能课堂",
+    "retrieval_mode": "browser_keyword_summary",
+    "note": "静态版仅包含获准展示的知识点摘要与页码定位，不包含讲义原文。"
+  },
+  "evidence": [
+    {
+      "evidence_id": "single-electron-approximation",
+      "chapter": "第1章",
+      "section": "单电子近似",
+      "page": 2,
+      "summary": "用固定原子核的势场和其他电子的平均势场处理单个电子的运动。",
+      "keywords": [
+        "单电子近似",
+        "单电子近似法"
+      ]
+    },
+    {
+      "evidence_id": "cubic-cells",
+      "chapter": "第1章",
+      "section": "立方晶胞",
+      "page": 3,
+      "summary": "按格点在顶点、体心或面心的位置区分简单、体心和面心立方晶胞。",
+      "keywords": [
+        "立方晶胞",
+        "简单立方",
+        "体心立方",
+        "面心立方"
+      ]
+    },
+    {
+      "evidence_id": "diamond-structure",
+      "chapter": "第1章",
+      "section": "金刚石结构",
+      "page": 4,
+      "summary": "每个原子有四个呈正四面体排列的最近邻。",
+      "keywords": [
+        "金刚石结构",
+        "金刚石型结构",
+        "正四面体配位"
+      ]
+    },
+    {
+      "evidence_id": "covalent-bond",
+      "chapter": "第1章",
+      "section": "共价键",
+      "page": 4,
+      "summary": "相邻原子共享价电子，由两原子间的电子云将原子结合。",
+      "keywords": [
+        "共价键",
+        "价键"
+      ]
+    },
+    {
+      "evidence_id": "band-filling",
+      "chapter": "第1章",
+      "section": "能带填充",
+      "page": 22,
+      "summary": "导体、半导体和绝缘体的导电性可由能带填充及带隙差别解释。",
+      "keywords": [
+        "能带填充",
+        "导体半导体绝缘体",
+        "导体、半导体、绝缘体"
+      ]
+    },
+    {
+      "evidence_id": "bandgap",
+      "chapter": "第1章",
+      "section": "禁带宽度",
+      "page": 23,
+      "summary": "导带底和价带顶之间的能量差。",
+      "keywords": [
+        "禁带宽度",
+        "带隙",
+        "能隙"
+      ]
+    },
+    {
+      "evidence_id": "intrinsic-excitation",
+      "chapter": "第1章",
+      "section": "本征激发",
+      "page": 23,
+      "summary": "价键上的电子受激进入导带成为准自由电子。",
+      "keywords": [
+        "本征激发",
+        "本征跃迁激发"
+      ]
+    },
+    {
+      "evidence_id": "fermi",
+      "chapter": "第2章",
+      "section": "费米能级",
+      "page": 8,
+      "summary": "热平衡时用 E_F 参数化量子态的电子占据概率，电子总数约束确定 E_F。",
+      "keywords": [
+        "费米能级",
+        "费米能量",
+        "费米分布",
+        "费米狄拉克分布",
+        "电子占据概率"
+      ]
+    },
+    {
+      "evidence_id": "boltzmann",
+      "chapter": "第2章",
+      "section": "玻尔兹曼分布",
+      "page": 11,
+      "summary": "费米分布在电子占据概率很小时退化为指数近似。",
+      "keywords": [
+        "玻尔兹曼分布",
+        "玻耳兹曼分布",
+        "玻尔兹曼近似",
+        "玻尔兹曼统计",
+        "Boltzmann"
+      ]
+    },
+    {
+      "evidence_id": "intrinsic",
+      "chapter": "第2章",
+      "section": "本征载流子浓度",
+      "page": 24,
+      "summary": "本征半导体热平衡下电子与空穴的共同浓度 n_i。",
+      "keywords": [
+        "本征载流子浓度",
+        "本征浓度",
+        "本征半导体",
+        "本征载流子"
+      ]
+    },
+    {
+      "evidence_id": "carrier-product",
+      "chapter": "第2章",
+      "section": "平衡载流子浓度乘积",
+      "page": 24,
+      "summary": "n_0p_0 等于同温同材料的 n_i²。",
+      "keywords": [
+        "平衡载流子浓度乘积",
+        "载流子浓度乘积",
+        "质量作用定律",
+        "电子空穴浓度乘积",
+        "n0p0"
+      ]
+    },
+    {
+      "evidence_id": "doped-fermi-level",
+      "chapter": "第2章",
+      "section": "掺杂对费米能级的影响",
+      "page": 29,
+      "summary": "增加施主浓度使费米能级向导带移动，增加受主浓度使其向价带移动。",
+      "keywords": [
+        "掺杂对费米能级的影响",
+        "掺杂与费米能级",
+        "掺杂费米能级",
+        "费米能级随掺杂",
+        "费米能级的位置",
+        "费米能级变化"
+      ]
+    },
+    {
+      "evidence_id": "scattering",
+      "chapter": "第2章",
+      "section": "载流子散射",
+      "page": 35,
+      "summary": "热振动的晶格及电离杂质等使载流子速度大小或方向改变。",
+      "keywords": [
+        "载流子散射",
+        "散射机制",
+        "散射机构"
+      ]
+    },
+    {
+      "evidence_id": "mean-free-time",
+      "chapter": "第2章",
+      "section": "平均自由时间",
+      "page": 48,
+      "summary": "载流子两次散射之间的平均时间。",
+      "keywords": [
+        "平均自由时间",
+        "平均散射时间",
+        "平均碰撞时间"
+      ]
+    },
+    {
+      "evidence_id": "combined-scattering",
+      "chapter": "第2章",
+      "section": "多种散射机制",
+      "page": 52,
+      "summary": "多个散射通道的散射率相加，总倒迁移率为各通道倒迁移率之和。",
+      "keywords": [
+        "多种散射机制",
+        "散射率相加",
+        "散射概率相加",
+        "倒迁移率",
+        "马蒂森定则",
+        "Matthiessen"
+      ]
+    },
+    {
+      "evidence_id": "mobility",
+      "chapter": "第2章",
+      "section": "迁移率",
+      "page": 32,
+      "summary": "单位电场强度下的平均漂移速率。",
+      "keywords": [
+        "迁移率",
+        "载流子迁移率",
+        "电子迁移率",
+        "空穴迁移率"
+      ]
+    },
+    {
+      "evidence_id": "mobility-dependence",
+      "chapter": "第2章",
+      "section": "迁移率与杂质和温度的关系",
+      "page": 51,
+      "summary": "不同散射机制对迁移率的温度变化贡献不同。同温同材料的电离杂质浓度越大，杂质散射越强。",
+      "keywords": [
+        "迁移率与杂质和温度的关系",
+        "迁移率与温度",
+        "迁移率与杂质",
+        "迁移率随温度",
+        "迁移率随掺杂"
+      ]
+    },
+    {
+      "evidence_id": "compensation",
+      "chapter": "第2章",
+      "section": "杂质补偿",
+      "page": 56,
+      "summary": "施主与受主并存时，载流子浓度与两类杂质浓度之差相关，迁移率受电离杂质总量影响。",
+      "keywords": [
+        "杂质补偿",
+        "补偿掺杂",
+        "补偿材料",
+        "补偿的材料"
+      ]
+    },
+    {
+      "evidence_id": "excess-carriers",
+      "chapter": "第3章",
+      "section": "非平衡载流子",
+      "page": 2,
+      "summary": "外界光照或电作用使浓度偏离平衡，多出来的部分称非平衡载流子。",
+      "keywords": [
+        "非平衡载流子",
+        "过剩载流子",
+        "非平衡载流子注入",
+        "光注入",
+        "电注入"
+      ]
+    },
+    {
+      "evidence_id": "nonequilibrium-recombination",
+      "chapter": "第3章",
+      "section": "非平衡载流子的复合",
+      "page": 4,
+      "summary": "外部注入撤除后，过剩载流子因复合逐渐减少，半导体回到平衡。",
+      "keywords": [
+        "非平衡载流子的复合",
+        "非平衡载流子复合",
+        "过剩载流子复合"
+      ]
+    },
+    {
+      "evidence_id": "indirect-recombination",
+      "chapter": "第3章",
+      "section": "间接复合",
+      "page": 18,
+      "summary": "带隙中的杂质或缺陷能级提供载流子俘获和复合的中间步骤。",
+      "keywords": [
+        "间接复合",
+        "通过复合中心复合",
+        "复合中心"
+      ]
+    },
+    {
+      "evidence_id": "capture-cross-section",
+      "chapter": "第3章",
+      "section": "俘获截面",
+      "page": 31,
+      "summary": "衡量复合中心俘获电子或空穴的能力。",
+      "keywords": [
+        "俘获截面",
+        "电子俘获截面",
+        "空穴俘获截面",
+        "俘获系数"
+      ]
+    },
+    {
+      "evidence_id": "trap-effect",
+      "chapter": "第3章",
+      "section": "陷阱效应",
+      "page": 44,
+      "summary": "杂质能级积累非平衡载流子；电子释陷后再参与复合可延长弛豫。",
+      "keywords": [
+        "陷阱效应",
+        "陷阱能级",
+        "载流子陷阱"
+      ]
+    },
+    {
+      "evidence_id": "einstein",
+      "chapter": "第3章",
+      "section": "爱因斯坦关系",
+      "page": 63,
+      "summary": "把扩散系数与同类载流子的迁移率相联系。",
+      "keywords": [
+        "爱因斯坦关系",
+        "爱因斯坦关系式",
+        "爱因斯坦公式"
+      ]
+    },
+    {
+      "evidence_id": "pn",
+      "chapter": "第4章",
+      "section": "PN 结",
+      "page": 10,
+      "summary": "p 区与 n 区接触形成的结；热平衡时能带弯曲而共同费米能级处处相同。",
+      "keywords": [
+        "PN 结",
+        "pn结能带图",
+        "平衡pn结",
+        "pn结及其能带图"
+      ]
+    },
+    {
+      "evidence_id": "depletion-region",
+      "chapter": "第4章",
+      "section": "空间电荷区",
+      "page": 9,
+      "summary": "相互扩散后留下不能移动的离化受主和施主，从而形成内建电场的区域。",
+      "keywords": [
+        "空间电荷区",
+        "耗尽层",
+        "耗尽区",
+        "耗尽宽度",
+        "势垒区",
+        "耗尽区宽度"
+      ]
+    },
+    {
+      "evidence_id": "builtin",
+      "chapter": "第4章",
+      "section": "内建电势差",
+      "page": 15,
+      "summary": "平衡 PN 结空间电荷区两端的电势差 V_D。",
+      "keywords": [
+        "内建电势差",
+        "内建电势",
+        "接触电势差",
+        "势垒高度",
+        "内建电场"
+      ]
+    },
+    {
+      "evidence_id": "pn-iv",
+      "chapter": "第4章",
+      "section": "PN 结伏安特性",
+      "page": 23,
+      "summary": "正偏降低势垒并引起注入，稳态各处总电流相同，电子与空穴分量可变。",
+      "keywords": [
+        "PN 结伏安特性",
+        "PN结电流电压特性",
+        "PN结I-V特性",
+        "正偏电流分布",
+        "正偏时的电流",
+        "正向电流",
+        "正向偏压下的电流",
+        "PN结伏安曲线",
+        "电流连续性"
+      ]
+    },
+    {
+      "evidence_id": "junction-capacitance",
+      "chapter": "第4章",
+      "section": "PN 结电容",
+      "page": 39,
+      "summary": "偏压改变结区电荷，形成势垒电容或扩散电容。",
+      "keywords": [
+        "PN 结电容",
+        "结电容",
+        "结的电容"
+      ]
+    },
+    {
+      "evidence_id": "diffusion-capacitance",
+      "chapter": "第4章",
+      "section": "扩散电容",
+      "page": 39,
+      "summary": "扩散区非平衡少数载流子存量随电压变化产生的电容。",
+      "keywords": [
+        "扩散电容",
+        "少子存储电容"
+      ]
+    },
+    {
+      "evidence_id": "pn-breakdown",
+      "chapter": "第4章",
+      "section": "PN 结击穿",
+      "page": 66,
+      "summary": "反向偏压达到某个值后反向电流急增。",
+      "keywords": [
+        "PN 结击穿",
+        "反向击穿",
+        "击穿电压"
+      ]
+    },
+    {
+      "evidence_id": "avalanche",
+      "chapter": "第4章",
+      "section": "雪崩击穿",
+      "page": 67,
+      "summary": "反偏强电场加速载流子，碰撞产生新电子–空穴对，再碰撞形成倍增。",
+      "keywords": [
+        "雪崩击穿",
+        "雪崩倍增",
+        "倍增效应",
+        "碰撞电离"
+      ]
+    },
+    {
+      "evidence_id": "absorption",
+      "chapter": "第5章",
+      "section": "本征吸收",
+      "page": 3,
+      "summary": "价带电子吸收光子而跃迁到导带。",
+      "keywords": [
+        "本征吸收",
+        "吸收长波限",
+        "本征吸收限",
+        "吸收边",
+        "吸收阈值"
+      ]
+    },
+    {
+      "evidence_id": "direct-indirect-transition",
+      "chapter": "第5章",
+      "section": "直接跃迁与间接跃迁",
+      "page": 7,
+      "summary": "直接跃迁保持波矢；间接带隙极值位于不同波矢，带边间接跃迁还涉及声子。",
+      "keywords": [
+        "直接跃迁与间接跃迁",
+        "直接跃迁",
+        "间接跃迁",
+        "非直接跃迁",
+        "直接带隙",
+        "间接带隙"
+      ]
+    },
+    {
+      "evidence_id": "exciton-absorption",
+      "chapter": "第5章",
+      "section": "激子吸收",
+      "page": 12,
+      "summary": "受激电子和空穴因库仑作用形成电中性束缚对时的吸收。",
+      "keywords": [
+        "激子吸收",
+        "激子",
+        "激子束缚能",
+        "折合质量"
+      ]
+    },
+    {
+      "evidence_id": "free-carrier-absorption",
+      "chapter": "第5章",
+      "section": "自由载流子吸收",
+      "page": 15,
+      "summary": "现有自由载流子在同一带内发生跃迁形成的吸收。",
+      "keywords": [
+        "自由载流子吸收",
+        "带内吸收",
+        "带内跃迁"
+      ]
+    },
+    {
+      "evidence_id": "impurity-absorption",
+      "chapter": "第5章",
+      "section": "杂质吸收",
+      "page": 16,
+      "summary": "受杂质能级束缚的电子或空穴吸收光子后电离。",
+      "keywords": [
+        "杂质吸收",
+        "杂质光吸收",
+        "杂质吸收限"
+      ]
+    },
+    {
+      "evidence_id": "photoconductivity",
+      "chapter": "第5章",
+      "section": "光电导",
+      "page": 18,
+      "summary": "光照产生过剩载流子，使电导率增加。",
+      "keywords": [
+        "光电导",
+        "光电导效应",
+        "附加光电导",
+        "附加电导率",
+        "暗电导"
+      ]
+    },
+    {
+      "evidence_id": "photoconductivity-relaxation",
+      "chapter": "第5章",
+      "section": "光电导弛豫",
+      "page": 22,
+      "summary": "开光后附加电导逐渐达到定态；关光后因复合逐渐下降。",
+      "keywords": [
+        "光电导弛豫",
+        "光电导弛豫过程",
+        "光电导弛豫现象",
+        "定态光电导",
+        "稳态光电导",
+        "光电导衰减"
+      ]
+    },
+    {
+      "evidence_id": "impurity-photoconductivity",
+      "chapter": "第5章",
+      "section": "杂质光电导",
+      "page": 31,
+      "summary": "光致杂质电子或空穴电离，增加带内自由载流子并升高电导。",
+      "keywords": [
+        "杂质光电导",
+        "外因光电导"
+      ]
+    },
+    {
+      "evidence_id": "photovoltaic",
+      "chapter": "第5章",
+      "section": "光生伏特效应",
+      "page": 33,
+      "summary": "结区内建电场分离光生载流子，PN 结两端形成电压。",
+      "keywords": [
+        "光生伏特效应",
+        "光伏效应",
+        "光生电压",
+        "PN结光伏",
+        "光生电动势"
+      ]
+    },
+    {
+      "evidence_id": "luminescence",
+      "chapter": "第5章",
+      "section": "半导体发光",
+      "page": 37,
+      "summary": "激发电子向低能级跃迁时发出光子。",
+      "keywords": [
+        "半导体发光",
+        "半导体发光机理",
+        "半导体发光原理"
+      ]
+    },
+    {
+      "evidence_id": "electroluminescence",
+      "chapter": "第5章",
+      "section": "电致发光",
+      "page": 37,
+      "summary": "以电流或电场激发载流子实现电能到光能的转换。",
+      "keywords": [
+        "电致发光",
+        "场致发光",
+        "电激发发光"
+      ]
+    },
+    {
+      "evidence_id": "radiative-recombination",
+      "chapter": "第5章",
+      "section": "辐射复合",
+      "page": 39,
+      "summary": "电子与空穴复合时释放光子。",
+      "keywords": [
+        "辐射复合",
+        "辐射跃迁",
+        "本征辐射跃迁",
+        "辐射跃迁复合",
+        "带间发光"
+      ]
+    },
+    {
+      "evidence_id": "injection-emission",
+      "chapter": "第5章",
+      "section": "PN 结注入发光",
+      "page": 46,
+      "summary": "正偏注入的非平衡少数载流子和多数载流子复合发光。",
+      "keywords": [
+        "PN 结注入发光",
+        "结注入发光",
+        "PN结正偏发光"
+      ]
+    },
+    {
+      "evidence_id": "two-level-absorption",
+      "chapter": "第5章",
+      "section": "两能级光吸收",
+      "page": 49,
+      "summary": "基态原子吸收共振光子后跃迁到激发态。",
+      "keywords": [
+        "两能级光吸收",
+        "两能级吸收",
+        "双能级吸收"
+      ]
+    },
+    {
+      "evidence_id": "spontaneous-emission",
+      "chapter": "第5章",
+      "section": "自发辐射",
+      "page": 50,
+      "summary": "激发态原子自行跃迁到低能级并发射光子。",
+      "keywords": [
+        "自发辐射",
+        "自发发射",
+        "spontaneous emission"
+      ]
+    },
+    {
+      "evidence_id": "stimulated-emission",
+      "chapter": "第5章",
+      "section": "受激辐射",
+      "page": 51,
+      "summary": "共振入射光子诱使激发态原子向低能级跃迁并发射一个新光子。",
+      "keywords": [
+        "受激辐射",
+        "受激发射",
+        "stimulated emission"
+      ]
+    },
+    {
+      "evidence_id": "effective-mass",
+      "chapter": "第1章",
+      "section": "有效质量",
+      "page": 26,
+      "summary": "用带边 E(k) 的曲率描述晶体中载流子的动力学响应。",
+      "keywords": [
+        "有效质量",
+        "电子有效质量",
+        "能带曲率",
+        "带底有效质量"
+      ]
+    },
+    {
+      "evidence_id": "donor",
+      "chapter": "第1章",
+      "section": "施主杂质",
+      "page": 35,
+      "summary": "电离时提供导带电子并留下固定正电中心。",
+      "keywords": [
+        "施主杂质",
+        "施主能级",
+        "施主掺杂",
+        "施主电离"
+      ]
+    },
+    {
+      "evidence_id": "acceptor",
+      "chapter": "第1章",
+      "section": "受主杂质",
+      "page": 38,
+      "summary": "接受电子后留下固定负电中心并产生价带导电空穴。",
+      "keywords": [
+        "受主杂质",
+        "受主能级",
+        "受主掺杂",
+        "受主电离"
+      ]
+    },
+    {
+      "evidence_id": "drift",
+      "chapter": "第2章",
+      "section": "漂移运动",
+      "page": 32,
+      "summary": "电场作用下的定向运动。",
+      "keywords": [
+        "漂移运动",
+        "载流子漂移",
+        "漂移速度",
+        "漂移电流"
+      ]
+    },
+    {
+      "evidence_id": "diffusion",
+      "chapter": "第3章",
+      "section": "载流子扩散",
+      "page": 51,
+      "summary": "载流子浓度不均匀导致的净输运。",
+      "keywords": [
+        "载流子扩散",
+        "扩散运动",
+        "扩散电流",
+        "扩散系数",
+        "浓度梯度"
+      ]
+    },
+    {
+      "evidence_id": "conductivity",
+      "chapter": "第2章",
+      "section": "电导率",
+      "page": 34,
+      "summary": "弱场下电流密度与电场强度的比例系数，其倒数为电阻率。",
+      "keywords": [
+        "电导率",
+        "电阻率",
+        "本征电阻率",
+        "导电率"
+      ]
+    },
+    {
+      "evidence_id": "lifetime",
+      "chapter": "第3章",
+      "section": "少数载流子寿命",
+      "page": 5,
+      "summary": "非平衡载流子的平均生存时间，通常指过剩少数载流子。",
+      "keywords": [
+        "少数载流子寿命",
+        "非平衡载流子寿命",
+        "净复合率",
+        "少子寿命",
+        "载流子寿命"
+      ]
+    },
+    {
+      "evidence_id": "quasi-fermi",
+      "chapter": "第3章",
+      "section": "准费米能级",
+      "page": 8,
+      "summary": "非平衡时分别描述导带电子和价带空穴分布的能级参数。",
+      "keywords": [
+        "准费米能级",
+        "准费米能",
+        "准费米能级分裂"
+      ]
+    },
+    {
+      "evidence_id": "population-inversion",
+      "chapter": "第5章",
+      "section": "粒子数反转",
+      "page": 52,
+      "summary": "两能级模型中高能级粒子数超过低能级，受激辐射得以超过吸收。",
+      "keywords": [
+        "粒子数反转",
+        "分布反转",
+        "粒子数分布反转",
+        "光量子放大"
+      ]
+    },
+    {
+      "evidence_id": "nonradiative-recombination",
+      "chapter": "第6章",
+      "section": "非辐射复合",
+      "page": 5,
+      "summary": "电子与空穴消失，能量通过非光子途径释出。",
+      "keywords": [
+        "非辐射复合",
+        "非辐射跃迁",
+        "无辐射复合"
+      ]
+    }
+  ],
+  "textbook_concepts": [
+    {
+      "name": "禁带宽度",
+      "section": "1.2.2 半导体中电子的状态和能带",
+      "pdf_page": 19,
+      "keywords": [
+        "带隙",
+        "能隙"
+      ]
+    },
+    {
+      "name": "施主杂质",
+      "section": "2.1.2 施主杂质、施主能级",
+      "pdf_page": 51,
+      "keywords": [
+        "施主能级",
+        "施主掺杂"
+      ]
+    },
+    {
+      "name": "受主杂质",
+      "section": "2.1.3 受主杂质、受主能级",
+      "pdf_page": 52,
+      "keywords": [
+        "受主能级",
+        "受主掺杂"
+      ]
+    },
+    {
+      "name": "杂质补偿",
+      "section": "2.1.5 杂质的补偿作用",
+      "pdf_page": 54,
+      "keywords": [
+        "补偿掺杂",
+        "补偿作用"
+      ]
+    },
+    {
+      "name": "费米能级",
+      "section": "3.2.1 费米分布函数",
+      "pdf_page": 72,
+      "keywords": [
+        "费米分布",
+        "电子占据概率"
+      ]
+    },
+    {
+      "name": "本征载流子浓度",
+      "section": "3.3 本征半导体的载流子浓度",
+      "pdf_page": 77,
+      "keywords": [
+        "本征浓度",
+        "本征半导体"
+      ]
+    },
+    {
+      "name": "漂移速度",
+      "section": "4.1.2 漂移速度和迁移率",
+      "pdf_page": 106,
+      "keywords": [
+        "漂移运动",
+        "载流子迁移率"
+      ]
+    },
+    {
+      "name": "电导率",
+      "section": "4.1.3 半导体的电导率和迁移率",
+      "pdf_page": 106,
+      "keywords": [
+        "本征电阻率",
+        "电阻率",
+        "导电率"
+      ]
+    },
+    {
+      "name": "载流子散射",
+      "section": "4.2 载流子的散射",
+      "pdf_page": 107,
+      "keywords": [
+        "散射机制",
+        "散射机构"
+      ]
+    },
+    {
+      "name": "少数载流子寿命",
+      "section": "5.2 非平衡载流子的寿命",
+      "pdf_page": 140,
+      "keywords": [
+        "非平衡载流子寿命",
+        "少子寿命"
+      ]
+    },
+    {
+      "name": "载流子扩散",
+      "section": "5.6 载流子的扩散运动",
+      "pdf_page": 156,
+      "keywords": [
+        "扩散运动",
+        "扩散系数"
+      ]
+    },
+    {
+      "name": "爱因斯坦关系",
+      "section": "5.7 载流子的漂移扩散、爱因斯坦关系式",
+      "pdf_page": 160,
+      "keywords": [
+        "爱因斯坦关系式",
+        "漂移扩散"
+      ]
+    },
+    {
+      "name": "PN 结",
+      "section": "6.1 pn 结及其能带图",
+      "pdf_page": 169,
+      "keywords": [
+        "pn结及其能带图",
+        "p-n结"
+      ]
+    },
+    {
+      "name": "内建电势",
+      "section": "6.1.4 pn 结接触电势差",
+      "pdf_page": 172,
+      "keywords": [
+        "内建电场",
+        "接触电势差",
+        "内建电势差"
+      ]
+    },
+    {
+      "name": "本征吸收",
+      "section": "10.2 半导体的光吸收 · 本征吸收",
+      "pdf_page": 289,
+      "keywords": [
+        "吸收长波限",
+        "吸收边",
+        "吸收阈值"
+      ]
+    },
+    {
+      "name": "半导体激光",
+      "section": "10.6 半导体激光",
+      "pdf_page": 310,
+      "keywords": [
+        "半导体激光器",
+        "半导体LD"
+      ]
+    },
+    {
+      "name": "有效质量",
+      "section": "1.3.1 半导体中 E(k) 与 k 的关系",
+      "pdf_page": 25,
+      "keywords": [
+        "电子有效质量",
+        "能带曲率",
+        "带底有效质量"
+      ]
+    },
+    {
+      "name": "状态密度",
+      "section": "3.1.2 状态密度",
+      "pdf_page": 70,
+      "keywords": [
+        "能态密度",
+        "导带状态密度",
+        "价带状态密度"
+      ]
+    },
+    {
+      "name": "平衡载流子浓度乘积",
+      "section": "3.2.4 载流子浓度乘积",
+      "pdf_page": 77,
+      "keywords": [
+        "载流子浓度乘积",
+        "质量作用定律",
+        "电子空穴浓度乘积",
+        "n0p0",
+        "ni²"
+      ]
+    },
+    {
+      "name": "非平衡载流子",
+      "section": "5.1 非平衡载流子的注入与复合",
+      "pdf_page": 139,
+      "keywords": [
+        "过剩载流子",
+        "非平衡载流子注入",
+        "光注入"
+      ]
+    },
+    {
+      "name": "准费米能级",
+      "section": "5.3 准费米能级",
+      "pdf_page": 142,
+      "keywords": [
+        "准费米能",
+        "准费米能级分裂"
+      ]
+    },
+    {
+      "name": "耗尽层",
+      "section": "6.1.2 空间电荷区",
+      "pdf_page": 171,
+      "keywords": [
+        "耗尽区",
+        "耗尽宽度",
+        "空间电荷区"
+      ]
+    },
+    {
+      "name": "PN 结伏安特性",
+      "section": "6.2 pn 结电流—电压特性",
+      "pdf_page": 174,
+      "keywords": [
+        "PN 结电流电压特性",
+        "PN 结电流–电压特性",
+        "PN结I-V特性",
+        "PN结伏安曲线"
+      ]
+    },
+    {
+      "name": "PN 结电容",
+      "section": "6.3.1 pn 结电容的来源",
+      "pdf_page": 184,
+      "keywords": [
+        "结电容",
+        "势垒电容",
+        "扩散电容"
+      ]
+    },
+    {
+      "name": "直接跃迁与间接跃迁",
+      "section": "10.2.2 直接跃迁和间接跃迁",
+      "pdf_page": 291,
+      "keywords": [
+        "直接跃迁",
+        "间接跃迁",
+        "非直接跃迁",
+        "直接带隙",
+        "间接带隙"
+      ]
+    },
+    {
+      "name": "光电导",
+      "section": "10.3 半导体的光电导",
+      "pdf_page": 296,
+      "keywords": [
+        "光电导效应",
+        "附加光电导",
+        "暗电导"
+      ]
+    },
+    {
+      "name": "光生伏特效应",
+      "section": "10.4.1 pn 结的光生伏特效应",
+      "pdf_page": 303,
+      "keywords": [
+        "光伏效应",
+        "光生电压",
+        "PN 结光伏"
+      ]
+    },
+    {
+      "name": "半导体发光",
+      "section": "10.5 半导体发光",
+      "pdf_page": 305,
+      "keywords": [
+        "半导体发光机理",
+        "半导体发光原理"
+      ]
+    },
+    {
+      "name": "辐射复合",
+      "section": "10.5.1 辐射跃迁",
+      "pdf_page": 306,
+      "keywords": [
+        "辐射跃迁",
+        "辐射跃迁复合",
+        "辐射跃迁寿命"
+      ]
+    },
+    {
+      "name": "非辐射复合",
+      "section": "10.5.2 发光效率",
+      "pdf_page": 308,
+      "keywords": [
+        "无辐射复合",
+        "非辐射跃迁",
+        "俄歇复合",
+        "Auger复合"
+      ]
+    },
+    {
+      "name": "双异质结",
+      "section": "10.7.2 双异质结激光器",
+      "pdf_page": 316,
+      "keywords": [
+        "双异质结构",
+        "双异质结激光器",
+        "双异质结LD"
+      ]
+    },
+    {
+      "name": "光学限制",
+      "section": "10.7.2 双异质结激光器",
+      "pdf_page": 316,
+      "keywords": [
+        "光限制",
+        "光场限制",
+        "光学限域",
+        "光学限制因子"
+      ]
+    }
+  ],
+  "concept_links": [
+    {
+      "prerequisite": "bandgap",
+      "next": "absorption",
+      "reason": "本征吸收涉及电子从价带跃迁到导带，光子至少要提供跨越禁带所需的能量。",
+      "evidence": {
+        "prerequisite": "lecture-1:23:1",
+        "connection": "lecture-5:3:1",
+        "next": "lecture-5:3:1"
+      }
+    },
+    {
+      "prerequisite": "carrier-product",
+      "next": "quasi-fermi",
+      "reason": "浓度乘积的平衡关系有热平衡条件。偏离热平衡后，在两个能带各自近似平衡时，可分别引入电子与空穴的准费米能级描述。",
+      "evidence": {
+        "prerequisite": "lecture-2:24:1",
+        "connection": "lecture-3:8:1",
+        "next": "lecture-3:8:1"
+      }
+    },
+    {
+      "prerequisite": "depletion-region",
+      "next": "photovoltaic",
+      "reason": "耗尽区由固定离子形成的电场分离光生载流子，结两侧因此出现电势差。",
+      "evidence": {
+        "prerequisite": "lecture-4:9:1",
+        "connection": "lecture-5:33:1",
+        "next": "lecture-5:33:1"
+      }
+    },
+    {
+      "prerequisite": "direct-indirect-transition",
+      "next": "radiative-recombination",
+      "reason": "波矢条件决定带边辐射跃迁能否无需声子，因而影响跃迁概率。",
+      "evidence": {
+        "prerequisite": "lecture-5:7:1",
+        "connection": "lecture-5:40:1",
+        "next": "lecture-5:39:1"
+      }
+    },
+    {
+      "prerequisite": "direct-indirect-transition",
+      "next": "luminescence",
+      "reason": "直接带隙带边跃迁不必交换声子；辐射几率差异影响发光效率。",
+      "evidence": {
+        "prerequisite": "lecture-5:7:1",
+        "connection": "lecture-6:7:1",
+        "next": "lecture-5:37:1"
+      }
+    },
+    {
+      "prerequisite": "lifetime",
+      "next": "photoconductivity-relaxation",
+      "reason": "关光后过剩载流子复合并衰减；附加电导率随过剩载流子浓度逐渐下降。",
+      "evidence": {
+        "prerequisite": "lecture-3:6:1",
+        "connection": "lecture-5:18:1",
+        "next": "lecture-5:22:1"
+      }
+    },
+    {
+      "prerequisite": "trap-effect",
+      "next": "photoconductivity-relaxation",
+      "reason": "陷阱释放慢，改变过剩载流子的衰减及附加电导恢复的时间。",
+      "evidence": {
+        "prerequisite": "lecture-3:44:1",
+        "connection": "lecture-3:49:1",
+        "next": "lecture-5:22:1"
+      }
+    },
+    {
+      "prerequisite": "fermi",
+      "next": "boltzmann",
+      "reason": "远离费米能级且电子占据概率低时，费米分布化为指数近似。",
+      "evidence": {
+        "prerequisite": "lecture-2:8:1",
+        "connection": "lecture-2:11:1",
+        "next": "lecture-2:11:1"
+      }
+    },
+    {
+      "prerequisite": "fermi",
+      "next": "quasi-fermi",
+      "reason": "热平衡由一个费米能级参数化；非平衡时两带分别维持近似带内平衡，需各自的准费米能级。",
+      "evidence": {
+        "prerequisite": "lecture-2:8:1",
+        "connection": "lecture-3:8:1",
+        "next": "lecture-3:8:1"
+      }
+    },
+    {
+      "prerequisite": "fermi",
+      "next": "pn",
+      "reason": "p、n 侧接触前的费米能级差驱动载流子重新分布；平衡时达到同一 E_F。",
+      "evidence": {
+        "prerequisite": "lecture-2:8:1",
+        "connection": "lecture-4:10:1",
+        "next": "lecture-4:13:1"
+      }
+    },
+    {
+      "prerequisite": "doped-fermi-level",
+      "next": "builtin",
+      "reason": "不同掺杂造成接触前费米能级不同；其差值在平衡后体现为 qV_D。",
+      "evidence": {
+        "prerequisite": "lecture-2:29:1",
+        "connection": "lecture-4:15:1",
+        "next": "lecture-4:15:1"
+      }
+    },
+    {
+      "prerequisite": "depletion-region",
+      "next": "builtin",
+      "reason": "空间电荷区的电场对应两端的内建电势差，能带弯曲量为 qV_D。",
+      "evidence": {
+        "prerequisite": "lecture-4:9:1",
+        "connection": "lecture-4:15:1",
+        "next": "lecture-4:15:1"
+      }
+    },
+    {
+      "prerequisite": "drift",
+      "next": "depletion-region",
+      "reason": "扩散留下固定离子形成电场，电场引起反向的漂移电流，平衡限制耗尽区扩展。",
+      "evidence": {
+        "prerequisite": "lecture-2:32:1",
+        "connection": "lecture-4:9:1",
+        "next": "lecture-4:9:1"
+      }
+    },
+    {
+      "prerequisite": "diffusion",
+      "next": "depletion-region",
+      "reason": "结两侧的浓度梯度引发扩散，留下固定离子并形成热平衡耗尽区。",
+      "evidence": {
+        "prerequisite": "lecture-3:51:1",
+        "connection": "lecture-4:9:1",
+        "next": "lecture-4:9:1"
+      }
+    },
+    {
+      "prerequisite": "donor",
+      "next": "depletion-region",
+      "reason": "施主电离后为固定正离子；在结形成的扩散过程中留在 n 侧。",
+      "evidence": {
+        "prerequisite": "lecture-1:35:1",
+        "connection": "lecture-4:9:1",
+        "next": "lecture-4:9:1"
+      }
+    },
+    {
+      "prerequisite": "acceptor",
+      "next": "depletion-region",
+      "reason": "受主电离后为固定负离子；在结形成的扩散过程中留在 p 侧。",
+      "evidence": {
+        "prerequisite": "lecture-1:38:1",
+        "connection": "lecture-4:9:1",
+        "next": "lecture-4:9:1"
+      }
+    },
+    {
+      "prerequisite": "depletion-region",
+      "next": "avalanche",
+      "reason": "耗尽区必须具有足够的场强和宽度，载流子才有距离积累碰撞电离所需能量。",
+      "evidence": {
+        "prerequisite": "lecture-4:9:1",
+        "connection": "lecture-4:68:1",
+        "next": "lecture-4:67:1"
+      }
+    },
+    {
+      "prerequisite": "pn-iv",
+      "next": "diffusion-capacitance",
+      "reason": "正偏降低势垒并注入少数载流子；偏压改变注入存量而产生扩散电容。",
+      "evidence": {
+        "prerequisite": "lecture-4:23:1",
+        "connection": "lecture-4:22:1",
+        "next": "lecture-4:39:1"
+      }
+    },
+    {
+      "prerequisite": "pn-iv",
+      "next": "injection-emission",
+      "reason": "PN 结正偏引起电注入；过剩少数载流子在扩散区与多数载流子辐射复合。",
+      "evidence": {
+        "prerequisite": "lecture-4:23:1",
+        "connection": "lecture-4:22:1",
+        "next": "lecture-5:46:1"
+      }
+    },
+    {
+      "prerequisite": "nonequilibrium-recombination",
+      "next": "injection-emission",
+      "reason": "正偏注入提供过剩载流子，辐射复合把它们释放的能量转为光。",
+      "evidence": {
+        "prerequisite": "lecture-3:4:1",
+        "connection": "lecture-5:39:1",
+        "next": "lecture-5:46:1"
+      }
+    },
+    {
+      "prerequisite": "electroluminescence",
+      "next": "injection-emission",
+      "reason": "PN 结的正偏注入是电致发光的一种实现，载流子由电驱动并辐射复合。",
+      "evidence": {
+        "prerequisite": "lecture-5:37:1",
+        "connection": "lecture-5:46:1",
+        "next": "lecture-5:46:1"
+      }
+    },
+    {
+      "prerequisite": "capture-cross-section",
+      "next": "indirect-recombination",
+      "reason": "俘获截面控制复合中心俘获系数，而俘获电子和空穴是间接复合的中间过程。",
+      "evidence": {
+        "prerequisite": "lecture-3:31:1",
+        "connection": "lecture-3:19:1",
+        "next": "lecture-3:18:1"
+      }
+    },
+    {
+      "prerequisite": "indirect-recombination",
+      "next": "trap-effect",
+      "reason": "陷阱优先积累而延迟复合，释陷进入导带的电子随后才可经复合中心完成复合。",
+      "evidence": {
+        "prerequisite": "lecture-3:18:1",
+        "connection": "lecture-3:49:1",
+        "next": "lecture-3:44:1"
+      }
+    },
+    {
+      "prerequisite": "mean-free-time",
+      "next": "mobility",
+      "reason": "在各向同性有效质量模型中，散射之间加速积累的漂移速度使迁移率正比于平均自由时间。",
+      "evidence": {
+        "prerequisite": "lecture-2:48:1",
+        "connection": "lecture-2:49:1",
+        "next": "lecture-2:50:2"
+      }
+    },
+    {
+      "prerequisite": "scattering",
+      "next": "mobility",
+      "reason": "散射通过改变平均自由时间限制弱场迁移率；散射率越大，迁移率越低。",
+      "evidence": {
+        "prerequisite": "lecture-2:35:1",
+        "connection": "lecture-2:52:2",
+        "next": "lecture-2:50:2"
+      }
+    },
+    {
+      "prerequisite": "combined-scattering",
+      "next": "mobility-dependence",
+      "reason": "温度和杂质浓度改变各通道散射率，其叠加决定总体迁移率。",
+      "evidence": {
+        "prerequisite": "lecture-2:52:2",
+        "connection": "lecture-2:52:3",
+        "next": "lecture-2:51:1"
+      }
+    },
+    {
+      "prerequisite": "effective-mass",
+      "next": "mobility",
+      "reason": "在弱场、各向同性模型下，同样的自由时间对应 μ=qτ/m*。",
+      "evidence": {
+        "prerequisite": "lecture-1:26:1",
+        "connection": "lecture-2:49:1",
+        "next": "lecture-2:50:2"
+      }
+    },
+    {
+      "prerequisite": "effective-mass",
+      "next": "exciton-absorption",
+      "reason": "电子和空穴的有效质量通过折合质量进入激子的类氢束缚能。",
+      "evidence": {
+        "prerequisite": "lecture-1:26:1",
+        "connection": "lecture-5:13:2",
+        "next": "lecture-5:13:1"
+      }
+    },
+    {
+      "prerequisite": "diffusion",
+      "next": "einstein",
+      "reason": "对非简并载流子，用扩散电流和电场漂移平衡可求出扩散系数与迁移率关系。",
+      "evidence": {
+        "prerequisite": "lecture-3:51:1",
+        "connection": "lecture-3:62:1",
+        "next": "lecture-3:63:2"
+      }
+    },
+    {
+      "prerequisite": "mobility",
+      "next": "einstein",
+      "reason": "平衡漂移和扩散，从已知迁移率可得扩散系数。",
+      "evidence": {
+        "prerequisite": "lecture-2:32:1",
+        "connection": "lecture-3:62:1",
+        "next": "lecture-3:63:2"
+      }
+    },
+    {
+      "prerequisite": "conductivity",
+      "next": "photoconductivity",
+      "reason": "光注入增加电子和空穴浓度，因而增大它们相加的电导率。",
+      "evidence": {
+        "prerequisite": "lecture-2:34:1",
+        "connection": "lecture-3:4:1",
+        "next": "lecture-5:18:1"
+      }
+    },
+    {
+      "prerequisite": "impurity-absorption",
+      "next": "impurity-photoconductivity",
+      "reason": "杂质吸收电离杂质能级，释放的自由载流子在光电导实验中提高电导率。",
+      "evidence": {
+        "prerequisite": "lecture-5:16:1",
+        "connection": "lecture-5:31:1",
+        "next": "lecture-5:31:1"
+      }
+    },
+    {
+      "prerequisite": "excess-carriers",
+      "next": "photoconductivity",
+      "reason": "成对光生载流子增大 n、p，附加电导率是两种载流子贡献的和。",
+      "evidence": {
+        "prerequisite": "lecture-3:2:1",
+        "connection": "lecture-3:4:1",
+        "next": "lecture-5:18:1"
+      }
+    },
+    {
+      "prerequisite": "two-level-absorption",
+      "next": "stimulated-emission",
+      "reason": "共振光子匹配同一能级差；基态吸收向上，激发态受激辐射向下。",
+      "evidence": {
+        "prerequisite": "lecture-5:49:1",
+        "connection": "lecture-5:50:1",
+        "next": "lecture-5:51:1"
+      }
+    },
+    {
+      "prerequisite": "spontaneous-emission",
+      "next": "stimulated-emission",
+      "reason": "两者均由激发态向下发射；受激需要共振光并与入射光同态，自发的相位和方向随机。",
+      "evidence": {
+        "prerequisite": "lecture-5:50:1",
+        "connection": "lecture-5:51:1",
+        "next": "lecture-5:51:1"
+      }
+    },
+    {
+      "prerequisite": "quasi-fermi",
+      "next": "stimulated-emission",
+      "reason": "电子和空穴的占据由各自的准费米能级描述；其差值决定本征能量范围内受激发射能否超过吸收。",
+      "evidence": {
+        "prerequisite": "lecture-3:8:1",
+        "connection": "lecture-5:55:3",
+        "next": "lecture-5:51:1"
+      }
+    },
+    {
+      "prerequisite": "stimulated-emission",
+      "next": "population-inversion",
+      "reason": "受激辐射与吸收竞争；反转令净发射超过吸收并实现放大。",
+      "evidence": {
+        "prerequisite": "lecture-5:51:1",
+        "connection": "lecture-5:52:1",
+        "next": "lecture-5:52:1"
+      }
+    },
+    {
+      "prerequisite": "nonradiative-recombination",
+      "next": "luminescence",
+      "reason": "辐射与非辐射通道竞争，辐射占优才能获得更高发光效率。",
+      "evidence": {
+        "prerequisite": "lecture-6:5:1",
+        "connection": "lecture-6:6:1",
+        "next": "lecture-5:37:1"
+      }
+    }
+  ]
+}
