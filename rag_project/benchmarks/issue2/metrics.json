@@ -1,0 +1,873 @@
+{
+  "formal": {
+    "rag": {
+      "全部": {
+        "n": 30,
+        "answers": [
+          19,
+          24
+        ],
+        "refusals": [
+          6,
+          6
+        ],
+        "recall": [
+          44,
+          49
+        ],
+        "citation": [
+          49,
+          51
+        ],
+        "links": [
+          7,
+          10
+        ],
+        "automatic": [
+          44,
+          49
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "其他": 1,
+          "引用": 2,
+          "正常": 23,
+          "漏检": 2,
+          "错误": 2
+        }
+      },
+      "概念解释": {
+        "n": 12,
+        "answers": [
+          8,
+          12
+        ],
+        "refusals": [
+          0,
+          0
+        ],
+        "recall": [
+          12,
+          13
+        ],
+        "citation": [
+          19,
+          20
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          12,
+          13
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "其他": 1,
+          "正常": 8,
+          "漏检": 1,
+          "错误": 2
+        }
+      },
+      "同章跨节": {
+        "n": 5,
+        "answers": [
+          5,
+          5
+        ],
+        "refusals": [
+          0,
+          0
+        ],
+        "recall": [
+          14,
+          15
+        ],
+        "citation": [
+          14,
+          14
+        ],
+        "links": [
+          4,
+          5
+        ],
+        "automatic": [
+          14,
+          15
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "正常": 5
+        }
+      },
+      "跨章衔接": {
+        "n": 5,
+        "answers": [
+          4,
+          5
+        ],
+        "refusals": [
+          0,
+          0
+        ],
+        "recall": [
+          12,
+          15
+        ],
+        "citation": [
+          10,
+          11
+        ],
+        "links": [
+          3,
+          5
+        ],
+        "automatic": [
+          12,
+          15
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "引用": 2,
+          "正常": 2,
+          "漏检": 1
+        }
+      },
+      "范围外": {
+        "n": 2,
+        "answers": [
+          0,
+          0
+        ],
+        "refusals": [
+          2,
+          2
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "citation": [
+          0,
+          0
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          0,
+          0
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "正常": 2
+        }
+      },
+      "缺题设": {
+        "n": 2,
+        "answers": [
+          0,
+          0
+        ],
+        "refusals": [
+          2,
+          2
+        ],
+        "recall": [
+          2,
+          2
+        ],
+        "citation": [
+          0,
+          0
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          2,
+          2
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "正常": 2
+        }
+      },
+      "补齐条件": {
+        "n": 2,
+        "answers": [
+          2,
+          2
+        ],
+        "refusals": [
+          0,
+          0
+        ],
+        "recall": [
+          2,
+          2
+        ],
+        "citation": [
+          3,
+          3
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          2,
+          2
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "正常": 2
+        }
+      },
+      "部分可答": {
+        "n": 2,
+        "answers": [
+          0,
+          0
+        ],
+        "refusals": [
+          2,
+          2
+        ],
+        "recall": [
+          2,
+          2
+        ],
+        "citation": [
+          3,
+          3
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          2,
+          2
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "正常": 2
+        }
+      }
+    },
+    "baseline": {
+      "全部": {
+        "n": 30,
+        "answers": [
+          17,
+          24
+        ],
+        "refusals": [
+          5,
+          6
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "citation": [
+          0,
+          0
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          0,
+          0
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "其他": 1,
+          "正常": 22,
+          "错误": 7
+        }
+      },
+      "概念解释": {
+        "n": 12,
+        "answers": [
+          8,
+          12
+        ],
+        "refusals": [
+          0,
+          0
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "citation": [
+          0,
+          0
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          0,
+          0
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "其他": 1,
+          "正常": 8,
+          "错误": 3
+        }
+      },
+      "同章跨节": {
+        "n": 5,
+        "answers": [
+          3,
+          5
+        ],
+        "refusals": [
+          0,
+          0
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "citation": [
+          0,
+          0
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          0,
+          0
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "正常": 3,
+          "错误": 2
+        }
+      },
+      "跨章衔接": {
+        "n": 5,
+        "answers": [
+          4,
+          5
+        ],
+        "refusals": [
+          0,
+          0
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "citation": [
+          0,
+          0
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          0,
+          0
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "正常": 4,
+          "错误": 1
+        }
+      },
+      "范围外": {
+        "n": 2,
+        "answers": [
+          0,
+          0
+        ],
+        "refusals": [
+          2,
+          2
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "citation": [
+          0,
+          0
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          0,
+          0
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "正常": 2
+        }
+      },
+      "缺题设": {
+        "n": 2,
+        "answers": [
+          0,
+          0
+        ],
+        "refusals": [
+          2,
+          2
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "citation": [
+          0,
+          0
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          0,
+          0
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "正常": 2
+        }
+      },
+      "补齐条件": {
+        "n": 2,
+        "answers": [
+          2,
+          2
+        ],
+        "refusals": [
+          0,
+          0
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "citation": [
+          0,
+          0
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          0,
+          0
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "正常": 2
+        }
+      },
+      "部分可答": {
+        "n": 2,
+        "answers": [
+          0,
+          0
+        ],
+        "refusals": [
+          1,
+          2
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "citation": [
+          0,
+          0
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          0,
+          0
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "正常": 1,
+          "错误": 1
+        }
+      }
+    }
+  },
+  "fixed": {
+    "rag": {
+      "全部": {
+        "n": 4,
+        "answers": [
+          4,
+          4
+        ],
+        "refusals": [
+          0,
+          0
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "citation": [
+          0,
+          0
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          0,
+          0
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "正常": 4
+        }
+      },
+      "固定证据": {
+        "n": 4,
+        "answers": [
+          4,
+          4
+        ],
+        "refusals": [
+          0,
+          0
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "citation": [
+          0,
+          0
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          0,
+          0
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "正常": 4
+        }
+      }
+    }
+  },
+  "regression": {
+    "rag": {
+      "全部": {
+        "n": 20,
+        "answers": [
+          8,
+          15
+        ],
+        "refusals": [
+          5,
+          5
+        ],
+        "recall": [
+          12,
+          22
+        ],
+        "citation": [
+          17,
+          20
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          14,
+          30
+        ],
+        "uncited": 3,
+        "fabricated": 0,
+        "errors": 3,
+        "causes": {
+          "引用": 3,
+          "技术失败": 3,
+          "正常": 10,
+          "漏检": 3,
+          "错误": 1
+        }
+      },
+      "原有习题": {
+        "n": 15,
+        "answers": [
+          8,
+          15
+        ],
+        "refusals": [
+          0,
+          0
+        ],
+        "recall": [
+          12,
+          22
+        ],
+        "citation": [
+          17,
+          20
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          14,
+          30
+        ],
+        "uncited": 3,
+        "fabricated": 0,
+        "errors": 3,
+        "causes": {
+          "引用": 3,
+          "技术失败": 3,
+          "正常": 5,
+          "漏检": 3,
+          "错误": 1
+        }
+      },
+      "原有拒答": {
+        "n": 5,
+        "answers": [
+          0,
+          0
+        ],
+        "refusals": [
+          5,
+          5
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "citation": [
+          0,
+          0
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          0,
+          0
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "正常": 5
+        }
+      }
+    },
+    "baseline": {
+      "全部": {
+        "n": 20,
+        "answers": [
+          6,
+          15
+        ],
+        "refusals": [
+          3,
+          5
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "citation": [
+          0,
+          0
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          0,
+          0
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "拒答": 3,
+          "正常": 9,
+          "错误": 8
+        }
+      },
+      "原有习题": {
+        "n": 15,
+        "answers": [
+          6,
+          15
+        ],
+        "refusals": [
+          0,
+          0
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "citation": [
+          0,
+          0
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          0,
+          0
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "拒答": 1,
+          "正常": 6,
+          "错误": 8
+        }
+      },
+      "原有拒答": {
+        "n": 5,
+        "answers": [
+          0,
+          0
+        ],
+        "refusals": [
+          3,
+          5
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "citation": [
+          0,
+          0
+        ],
+        "links": [
+          0,
+          0
+        ],
+        "automatic": [
+          0,
+          0
+        ],
+        "uncited": 0,
+        "fabricated": 0,
+        "errors": 0,
+        "causes": {
+          "拒答": 2,
+          "正常": 3
+        }
+      }
+    }
+  },
+  "pairs": {
+    "both": [
+      "A02",
+      "A03",
+      "A04",
+      "A06",
+      "A08",
+      "A10",
+      "B01",
+      "B03",
+      "B05",
+      "X01",
+      "X02",
+      "X03",
+      "D04",
+      "D06"
+    ],
+    "rag_only": [
+      "A07",
+      "A09",
+      "B02",
+      "B04",
+      "X05"
+    ],
+    "baseline_only": [
+      "A05",
+      "A12",
+      "X04"
+    ],
+    "neither": [
+      "A01",
+      "A11"
+    ]
+  }
+}
