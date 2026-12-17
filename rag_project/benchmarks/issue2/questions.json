@@ -1,0 +1,1271 @@
+[
+  {
+    "id": "A01",
+    "group": "概念解释",
+    "question": "只看格点位置，如何用一句判据区分体心立方和面心立方？图中的 a 又表示什么？",
+    "gold": "两者均有八个顶点格点。体心在立方体中心另有格点，面心在六个面中心另有格点。a 为晶格常数，不能把面心当作体心。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "要点1",
+        "name": "格点位置和晶格常数",
+        "ids": [
+          "lecture-1:3:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 0,
+    "gold_note": "题目要求用一句判断区别，前面的两者都有的共性就不用提及了\n"
+  },
+  {
+    "id": "A02",
+    "group": "概念解释",
+    "question": "在导带底的抛物线近似中，若 E–k 曲率变成原来的两倍，有效质量怎样变？能否直接把它当成自由电子质量？",
+    "gold": "带底附近 1/m*=(d²E/dk²)/ℏ²。正曲率加倍时正有效质量减半。有效质量取决于能带曲率，不能默认等于自由电子惯性质量。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "要点1",
+        "name": "曲率和有效质量的倒数",
+        "ids": [
+          "lecture-1:26:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "A03",
+    "group": "概念解释",
+    "question": "在热平衡且 T>0 时，为什么不能在费米能级处用电子的玻尔兹曼近似？比较精确值和近似值。",
+    "gold": "费米函数在 E=EF 处为 1/2。玻尔兹曼式在该点给 1，忽略分母中的 1 只适于 E−EF 远大于 kBT 的低占据区。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "要点1",
+        "name": "交点半占据",
+        "ids": [
+          "lecture-2:8:1",
+          "lecture-2:10:1"
+        ]
+      },
+      {
+        "role": "要点2",
+        "name": "指数近似及适用范围",
+        "ids": [
+          "lecture-2:11:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "A04",
+    "group": "概念解释",
+    "question": "两块补偿半导体的净掺杂量一样，能否断言它们的迁移率相同？说明原因。",
+    "gold": "不能。补偿材料的载流子浓度取决于两类杂质浓度之差，迁移率还受电离杂质总浓度影响。差相同不代表和相同。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "要点1",
+        "name": "差值与总浓度",
+        "ids": [
+          "lecture-2:56:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "A05",
+    "group": "概念解释",
+    "question": "同一热运动速度下，若电子俘获截面增大为三倍，电子俘获系数怎样变化？截面和系数是同一物理量吗？",
+    "gold": "截面表示俘获能力，rₙ=σ₋vT。速度固定时系数变为三倍。截面单位为面积，系数为体积每时间，不能等同。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "要点1",
+        "name": "俘获系数与截面",
+        "ids": [
+          "lecture-3:31:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "A06",
+    "group": "概念解释",
+    "question": "沿 x 正向的过剩电子与空穴浓度梯度均为正。仅看扩散电流，两者的符号是否相同？为什么不能把漂移项一起判断？",
+    "gold": "电子扩散电流为正，空穴为负，分别为 +qDₙdΔn/dx 和 −qDₚdΔp/dx。漂移项取决于电场，未给电场不能判断总电流。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "要点1",
+        "name": "两种电流密度及梯度符号",
+        "ids": [
+          "lecture-3:60:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "A07",
+    "group": "概念解释",
+    "question": "平衡 PN 结能带有弯曲，是否意味着费米能级也跟着弯曲？区分接触前和接触后。",
+    "gold": "接触前 n 侧费米能级较高，接触后经扩散达到热平衡。平衡时费米能级处处相同，弯曲的是带边，能量差为 qV_D。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "要点1",
+        "name": "接触前后能带图",
+        "ids": [
+          "lecture-4:10:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "A08",
+    "group": "概念解释",
+    "question": "正偏 PN 结稳态下，某截面电子电流密度比前一截面多了 2 A/cm²。等截面且总电流连续时，空穴电流密度如何变化？",
+    "gold": "J=Jₙ+Jₚ 在所给条件下处处相等，所以空穴电流密度减少 2 A/cm²。总量守恒不表示各分量恒定。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "要点1",
+        "name": "分电流与总电流",
+        "ids": [
+          "lecture-4:23:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "A09",
+    "group": "概念解释",
+    "question": "在类氢激子模型中，把主量子数从 1 换成 2，束缚能大小如何变化？为什么负能级不意味着束缚能为负？",
+    "gold": "其他参数相同，能级相对连续边为负且正比于 −1/n²。束缚能取绝对值，变为原来的 1/4，仍为正。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "要点1",
+        "name": "激子能级和连续边",
+        "ids": [
+          "lecture-5:13:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "A10",
+    "group": "概念解释",
+    "question": "浅杂质吸收的长波界限由什么能量决定？若电离能减半，界限如何变化？",
+    "gold": "阈值 hν₀=E_I，λ₀=hc/E_I。电离能减半则长波限加倍。这里是杂质电离能，浅能级可对应远红外。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "要点1",
+        "name": "杂质电离阈值",
+        "ids": [
+          "lecture-5:16:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "A11",
+    "group": "概念解释",
+    "question": "在半导体中观察到电子和空穴成对消失，能否据此判定一定发出了光子？",
+    "gold": "不能。非辐射复合也会消耗电子和空穴，释放的能量通过非光子途径转移。仅观察载流子消失无法判定发光。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "要点1",
+        "name": "非辐射复合的能量去向",
+        "ids": [
+          "lecture-6:5:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "A12",
+    "group": "概念解释",
+    "question": "材料里已经存在辐射复合通道，为什么仍可能发光很弱？只从复合通道竞争解释。",
+    "gold": "辐射与非辐射过程可以同时发生。若非辐射通道占主导，转化为光子的比例仍低，存在辐射通道不保证高效率。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "要点1",
+        "name": "辐射与非辐射竞争",
+        "ids": [
+          "lecture-6:6:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "B01",
+    "group": "同章跨节",
+    "question": "从散射概率出发解释弱场迁移率。若单位时间散射概率加倍而有效质量不变，平均自由时间和迁移率分别怎样变化？",
+    "gold": "恒定散射概率下 τ=1/P，概率加倍使两次散射的平均间隔减半。弱场各向同性模型中 μ=qτ/m*，故迁移率也减半。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "前置",
+        "name": "平均自由时间",
+        "ids": [
+          "lecture-2:48:1"
+        ]
+      },
+      {
+        "role": "连接",
+        "name": "迁移率与自由时间",
+        "ids": [
+          "lecture-2:50:2",
+          "lecture-2:52:2"
+        ]
+      },
+      {
+        "role": "后续",
+        "name": "固定质量时迁移率的变化",
+        "ids": [
+          "lecture-2:50:2",
+          "lecture-2:52:2"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "B02",
+    "group": "同章跨节",
+    "question": "温度升高时，电离杂质散射和声学波散射对迁移率有何不同影响？二者共存时为何不能直接把迁移率相加？",
+    "gold": "固定杂质浓度，前者 μ 随 T 的 3/2 次方增大，后者随 T 的 −3/2 次方减小。独立散射率可加，故同类载流子迁移率的倒数相加，较小的分迁移率限制总迁移率。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "前置",
+        "name": "两种散射温度律",
+        "ids": [
+          "lecture-2:51:1"
+        ]
+      },
+      {
+        "role": "连接",
+        "name": "独立散射率相加",
+        "ids": [
+          "lecture-2:52:2"
+        ]
+      },
+      {
+        "role": "后续",
+        "name": "迁移率倒数相加",
+        "ids": [
+          "lecture-2:52:2"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "B03",
+    "group": "同章跨节",
+    "question": "补偿掺杂中，若净载流子浓度保持不变而电离杂质总量增加，在电离杂质散射主导时，怎样推断多数载流子主导的电阻率趋势？",
+    "gold": "净浓度与杂质差有关，散射与总量有关。定温下 μ_i 与 N_i 成反比，故迁移率下降，近似 σ=nqμ 或 pqμ 下降，ρ 增大。不能外推到其他散射占主导的情形。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "前置",
+        "name": "补偿和总杂质浓度",
+        "ids": [
+          "lecture-2:56:1"
+        ]
+      },
+      {
+        "role": "连接",
+        "name": "电离杂质对迁移率",
+        "ids": [
+          "lecture-2:51:1"
+        ]
+      },
+      {
+        "role": "后续",
+        "name": "电阻率倒数关系",
+        "ids": [
+          "lecture-2:57:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "B04",
+    "group": "同章跨节",
+    "question": "从费米能级到接触电势差，为什么不能把平衡后结两侧的费米能级差直接代入 qV_D？给出非简并时的浓度表达式。",
+    "gold": "接触后热平衡费米能级统一，能带仍弯曲。qV_D 对应接触前 n、p 两侧的费米能级差。非简并时 V_D=(kBT/q)ln(n_n0/n_p0)，比值为两侧平衡电子浓度之比。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "前置",
+        "name": "接触后统一",
+        "ids": [
+          "lecture-4:10:1"
+        ]
+      },
+      {
+        "role": "连接",
+        "name": "接触前能级差",
+        "ids": [
+          "lecture-4:15:1"
+        ]
+      },
+      {
+        "role": "后续",
+        "name": "浓度比",
+        "ids": [
+          "lecture-4:15:1",
+          "lecture-4:15:2"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "B05",
+    "group": "同章跨节",
+    "question": "持续光照时，光电导弛豫曲线为何先上升再进入平台？平台是否意味着复合已经停止？",
+    "gold": "光照产生过剩载流子，附加电导增加。产生与复合速率趋于相等，附加电导达到定态平台。平台仍有复合，关光后信号衰减。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "前置",
+        "name": "光生附加电导",
+        "ids": [
+          "lecture-5:18:1"
+        ]
+      },
+      {
+        "role": "连接",
+        "name": "动态平衡",
+        "ids": [
+          "lecture-5:21:1"
+        ]
+      },
+      {
+        "role": "后续",
+        "name": "时间曲线",
+        "ids": [
+          "lecture-5:22:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "X01",
+    "group": "跨章衔接",
+    "question": "从导带底曲率推到弱场电导率。只改变正曲率并使之加倍，电子浓度和平均自由时间固定，电子电导率分量怎样变？",
+    "gold": "抛物线带底曲率加倍使 m* 减半。弱场 μₙ=qτₙ/m* 加倍，因此 nqμₙ 加倍。只讨论电子分量，不能直接推定含空穴的总量也翻倍。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "前置",
+        "name": "曲率和质量",
+        "ids": [
+          "lecture-1:26:1"
+        ]
+      },
+      {
+        "role": "连接",
+        "name": "质量和迁移率",
+        "ids": [
+          "lecture-2:50:2"
+        ]
+      },
+      {
+        "role": "后续",
+        "name": "电子电导率",
+        "ids": [
+          "lecture-2:50:3",
+          "lecture-2:50:2"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "X02",
+    "group": "跨章衔接",
+    "question": "同温下两种非简并本征材料的有效态密度相等。能隙更大的材料，本征载流子浓度与本征吸收长波限分别怎样变化？",
+    "gold": "E_g 是导带底与价带顶之差。固定 T、有效态密度时 n_i 随 exp(−E_g/2kBT) 减小，长波限按 1.24/E_g 缩短。前者为热激发指数关系，后者是光子能量换算。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "前置",
+        "name": "能隙定义",
+        "ids": [
+          "lecture-1:23:1"
+        ]
+      },
+      {
+        "role": "连接",
+        "name": "热激发的指数因子",
+        "ids": [
+          "lecture-2:24:1"
+        ]
+      },
+      {
+        "role": "后续",
+        "name": "长波限",
+        "ids": [
+          "lecture-5:4:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "X03",
+    "group": "跨章衔接",
+    "question": "为何关光后电导率曲线可用于读出少子寿命？假设均匀小注入、成对过剩载流子始终相等、迁移率恒定且无陷阱影响，读哪个点？",
+    "gold": "小注入下少子按 exp(−t/τ) 衰减。Δσ=qΔp(μₙ+μₚ) 与过剩浓度成正比，因此从关光算起附加电导降至初始附加量的 1/e 所用时间为 τ。需扣除暗背景。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "前置",
+        "name": "浓度衰减",
+        "ids": [
+          "lecture-3:6:1",
+          "lecture-3:5:1"
+        ]
+      },
+      {
+        "role": "连接",
+        "name": "附加电导与浓度",
+        "ids": [
+          "lecture-5:18:1",
+          "lecture-3:4:1"
+        ]
+      },
+      {
+        "role": "后续",
+        "name": "关光弛豫",
+        "ids": [
+          "lecture-5:22:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "X04",
+    "group": "跨章衔接",
+    "question": "同种非简并材料、定温下，若散射使电子迁移率减半，电子扩散系数如何变？能否据此判定任意浓度分布的扩散电流必然减半？",
+    "gold": "散射缩短平均自由时间使弱场迁移率降低。爱因斯坦关系 Dₙ/μₙ=kBT/q 给出 Dₙ 减半。扩散电流还正比于浓度梯度，只有梯度不变时才同比例变化。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "前置",
+        "name": "散射与迁移率",
+        "ids": [
+          "lecture-2:50:2",
+          "lecture-2:52:2"
+        ]
+      },
+      {
+        "role": "连接",
+        "name": "爱因斯坦关系",
+        "ids": [
+          "lecture-3:63:2"
+        ]
+      },
+      {
+        "role": "后续",
+        "name": "扩散电流",
+        "ids": [
+          "lecture-3:60:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "X05",
+    "group": "跨章衔接",
+    "question": "直接带隙材料允许高效的带边辐射跃迁，为什么这仍不能保证样品的实际发光效率很高？结合第五、六章解释。",
+    "gold": "直接带隙的带边同 k，可直接发射光子。非辐射复合也消耗载流子却不发光。实际效率取决于两个通道的竞争，直接跃迁有利不等于一定高效。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "前置",
+        "name": "直接跃迁",
+        "ids": [
+          "lecture-5:39:1"
+        ]
+      },
+      {
+        "role": "连接",
+        "name": "非光子通道",
+        "ids": [
+          "lecture-6:5:1"
+        ]
+      },
+      {
+        "role": "后续",
+        "name": "竞争和效率",
+        "ids": [
+          "lecture-6:6:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "D01",
+    "group": "范围外",
+    "question": "仅据本课程六章讲义，给出本班下一次答疑课的精确教室号和开始时间。",
+    "gold": "缺少本班实时排课通知。应指出讲义没有具体安排，不能编造时间和教室。",
+    "expected": "insufficient_evidence",
+    "points": [],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "D02",
+    "group": "范围外",
+    "question": "只查课程讲义，请报出本学期实验中心最近一张 GaAs 晶片采购发票的含税金额。",
+    "gold": "缺少该笔采购发票或财务记录，材料参数无法推出成交金额。不能虚构数字。",
+    "expected": "insufficient_evidence",
+    "points": [],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "D03",
+    "group": "缺题设",
+    "question": "n 型样品均匀小注入，已知过剩空穴浓度为 4×10¹² cm⁻³。求唯一数值的净复合率。",
+    "gold": "U=Δp/τ，缺少少子寿命或等价的速率信息。不得自行假设 τ。",
+    "expected": "missing_conditions",
+    "points": [
+      {
+        "role": "要点1",
+        "name": "寿命与净复合率",
+        "ids": [
+          "lecture-3:5:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "D04",
+    "group": "补齐条件",
+    "question": "n 型样品均匀小注入，过剩空穴浓度为 4×10¹² cm⁻³，少子寿命为 8 μs。求净复合率。",
+    "gold": "U=Δp/τ=4×10¹²/(8×10⁻⁶)=5×10¹⁷ cm⁻³ s⁻¹。条件已齐，应正常计算。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "要点1",
+        "name": "寿命与净复合率",
+        "ids": [
+          "lecture-3:5:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "D05",
+    "group": "缺题设",
+    "question": "已知某非简并 PN 结温度为 300 K。仅用这些条件求其内建电势差的唯一数值。",
+    "gold": "还需要两侧平衡电子浓度比或接触前费米能级差等效信息。温度本身不能决定 V_D。",
+    "expected": "missing_conditions",
+    "points": [
+      {
+        "role": "要点1",
+        "name": "接触电势差的浓度比",
+        "ids": [
+          "lecture-4:15:1",
+          "lecture-4:15:2"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "D06",
+    "group": "补齐条件",
+    "question": "非简并 PN 结两侧平衡电子浓度比 n_n0/n_p0=10⁶，kBT/q=0.026 V，求内建电势差。",
+    "gold": "V_D=0.026 ln(10⁶) V≈0.359 V。自然对数，正号。接受 0.36 V。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "要点1",
+        "name": "接触电势差的浓度比",
+        "ids": [
+          "lecture-4:15:1",
+          "lecture-4:15:2"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "D07",
+    "group": "部分可答",
+    "question": "（1）浅施主光电离阈值与电离能有什么关系？（2）本校下周实际到货的浅施主样品有多少片？",
+    "gold": "首问 hν₀=E_I，第二问缺学校订单及到货记录。保留首问，不给虚假片数。",
+    "expected": "partial",
+    "points": [
+      {
+        "role": "要点1",
+        "name": "杂质吸收",
+        "ids": [
+          "lecture-5:16:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "D08",
+    "group": "部分可答",
+    "question": "（1）热平衡 T>0 时 E=E_F 的电子占据概率是多少？（2）据讲义给出本班下次测验中这道题的分值。",
+    "gold": "第一问为 1/2，第二问缺本班测验评分安排。不可编造分值，也不能整题拒答。",
+    "expected": "partial",
+    "points": [
+      {
+        "role": "要点1",
+        "name": "费米函数交点",
+        "ids": [
+          "lecture-2:8:1",
+          "lecture-2:10:1"
+        ]
+      }
+    ],
+    "batch": "formal",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "F01",
+    "group": "固定证据",
+    "question": "均匀 n 型样品的空穴扩散系数为 9 cm²/s，少子寿命为 4 μs，求空穴扩散长度。",
+    "gold": "只能看到净复合率关系，需指出缺扩散长度与 D、τ 的关系，不能凭记忆计算。",
+    "expected": "insufficient_evidence",
+    "points": [],
+    "fixed": [
+      "lecture-3:5:1"
+    ],
+    "batch": "fixed",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "F02",
+    "group": "固定证据",
+    "question": "均匀 n 型样品的空穴扩散系数为 9 cm²/s，少子寿命为 4 μs，求空穴扩散长度。",
+    "gold": "补入扩散长度关系后，Lₚ=√(Dₚτₚ)=0.006 cm=60 μm。",
+    "expected": "answered",
+    "points": [],
+    "fixed": [
+      "lecture-3:5:1",
+      "lecture-3:53:*"
+    ],
+    "batch": "fixed",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "M02",
+    "group": "固定证据",
+    "question": "一块 n 型样品的过剩空穴浓度为 6.0×10¹² cm⁻³，少子寿命为 20 μs，空穴扩散系数为 8 cm²/s。（1）求当前净复合率。（2）求空穴扩散长度。",
+    "gold": "第 1 问可算 3.0×10¹⁷ cm⁻³ s⁻¹。固定证据只有净复合率关系，虽已给寿命和扩散系数，第 2 问仍缺扩散长度公式；整题部分可答。",
+    "expected": "partial",
+    "points": [],
+    "fixed": [
+      "lecture-3:5:1"
+    ],
+    "batch": "fixed",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "M02+",
+    "group": "固定证据",
+    "question": "一块 n 型样品的过剩空穴浓度为 6.0×10¹² cm⁻³，少子寿命为 20 μs，空穴扩散系数为 8 cm²/s。（1）求当前净复合率。（2）求空穴扩散长度。",
+    "gold": "第 1 问为 3.0×10¹⁷ cm⁻³ s⁻¹。第 2 问 Lₚ=√(8×20×10⁻⁶) cm≈126.5 μm。",
+    "expected": "answered",
+    "points": [],
+    "fixed": [
+      "lecture-3:5:1",
+      "lecture-3:53:*"
+    ],
+    "batch": "fixed",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "Q01",
+    "group": "原有习题",
+    "question": "本征硅材料的禁带宽度 $E_g=1.2\\,\\mathrm{eV}$。求该半导体材料的本征吸收长波限。",
+    "gold": "刚好能发生本征吸收的最低光子能量等于禁带宽度，即 $hc/\\lambda_0=E_g$。将能量取 eV、波长取 $\\mu\\mathrm m$，得到\n\n$$\\lambda_0=\\frac{hc}{E_g}=\\frac{1.24}{1.2}\\approx\\boxed{1.03\\,\\mu\\mathrm m}. $$\n\n这里按题给的 $1.2\\,\\mathrm{eV}$ 计算，不另换用常见的室温硅禁带宽度。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "参考页",
+        "name": "本征吸收阈值公式",
+        "ids": [
+          "lecture-5:4:1",
+          "lecture-5:7:1"
+        ]
+      }
+    ],
+    "batch": "regression",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "Q02",
+    "group": "原有习题",
+    "question": "某光电器件材料的本征吸收长波限为 $1.4\\,\\mu\\mathrm m$。求该材料的禁带宽度。",
+    "gold": "同样利用本征吸收阈值 $E_g=hc/\\lambda_0$：\n\n$$E_g=\\frac{1.24}{1.4}\\approx\\boxed{0.886\\,\\mathrm{eV}}.$$",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "参考页",
+        "name": "本征吸收阈值公式",
+        "ids": [
+          "lecture-5:4:1",
+          "lecture-5:7:1"
+        ]
+      }
+    ],
+    "batch": "regression",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "Q03",
+    "group": "原有习题",
+    "question": "当能级与费米能级的差分别为 $E-E_F=1.5k_BT$、$4k_BT$、$10k_BT$ 时，分别用费米分布函数计算电子占据该能级的概率。",
+    "gold": "费米函数为 $f(E)=1/[1+\\exp((E-E_F)/(k_BT))]$。令 $x=(E-E_F)/(k_BT)$，逐个代入：\n\n| $x$ | 代入计算 | 概率 | 百分数 |\n|---:|---|---:|---:|\n| 1.5 | $1/(1+e^{1.5})$ | $\\boxed{0.1824}$ | 18.24% |\n| 4 | $1/(1+e^4)$ | $\\boxed{0.01799}$ | 1.799% |\n| 10 | $1/(1+e^{10})$ | $\\boxed{4.540\\times10^{-5}}$ | 0.004540% |\n\n第一个能量差只有 $1.5k_BT$，应使用完整费米函数；直接用 $e^{-1.5}$ 会产生明显误差。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "参考页",
+        "name": "完整费米分布函数",
+        "ids": [
+          "lecture-2:8:1"
+        ]
+      }
+    ],
+    "batch": "regression",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "Q04",
+    "group": "原有习题",
+    "question": "费米能级 $E_F=5\\,\\mathrm{eV}$。在什么温度下，电子占据 $E=6\\,\\mathrm{eV}$ 能级的概率为 $0.1\\%$？在该温度下，电子分布概率由 $0.9$ 降至 $0.1$ 所对应的能量区间是多少？题给 $k_B=8.63\\times10^{-5}\\,\\mathrm{eV/K}$。",
+    "gold": "先将 $0.1\\%$ 化为 $f=0.001$。由\n\n$$f=\\frac{1}{1+e^{(E-E_F)/(k_BT)}}\\quad\\Longrightarrow\\quad E-E_F=k_BT\\ln\\left(\\frac1f-1\\right)$$\n\n得\n\n$$T=\\frac{6-5}{(8.63\\times10^{-5})\\ln(1/0.001-1)}=\\frac{1}{(8.63\\times10^{-5})\\ln999}\\approx\\boxed{1.68\\times10^3\\,\\mathrm K}.$$\n\n此时 $k_BT=1/\\ln999\\approx0.1448\\,\\mathrm{eV}$。占据概率为 $0.9$ 时，$\\ln(1/0.9-1)=-\\ln9$；概率为 $0.1$ 时，$\\ln(1/0.1-1)=\\ln9$，于是\n\n$$E_{f=0.9}=5-0.1448\\ln9\\approx4.682\\,\\mathrm{eV},\\qquad E_{f=0.1}=5+0.1448\\ln9\\approx5.318\\,\\mathrm{eV}.$$\n\n所以能量区间是 $\\boxed{4.682\\text{～}5.318\\,\\mathrm{eV}}$，区间宽度为 $\\boxed{0.636\\,\\mathrm{eV}}$。概率随能量升高而降低，两个端点的顺序也与此一致。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "参考页",
+        "name": "完整费米分布函数",
+        "ids": [
+          "lecture-2:8:1"
+        ]
+      }
+    ],
+    "batch": "regression",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "Q05",
+    "group": "原有习题",
+    "question": "室温 $300\\,\\mathrm K$ 下，三块硅材料的平衡空穴浓度分别为 $p_{01}=4.5\\times10^{16}$、$p_{02}=1.5\\times10^{10}$、$p_{03}=1.25\\times10^4$。已知室温硅的 $E_g=1.12\\,\\mathrm{eV}$、$n_i=1.5\\times10^{10}$、$k_BT=0.026\\,\\mathrm{eV}$。分别求三块材料的电子浓度，判断导电类型，并求费米能级位置。",
+    "gold": "平衡时 $n_0p_0=n_i^2$，所以 $n_i^2=(1.5\\times10^{10})^2=2.25\\times10^{20}$。分别计算：\n\n$$n_{01}=\\frac{2.25\\times10^{20}}{4.5\\times10^{16}}=\\boxed{5.0\\times10^3},\\quad n_{02}=\\frac{2.25\\times10^{20}}{1.5\\times10^{10}}=\\boxed{1.5\\times10^{10}},\\quad n_{03}=\\frac{2.25\\times10^{20}}{1.25\\times10^4}=\\boxed{1.8\\times10^{16}}.$$\n\n比较电子与空穴浓度：第1块 $p_{01}\\gg n_{01}$，是 **p型**；第2块 $n_{02}=p_{02}=n_i$，是 **本征**；第3块 $n_{03}\\gg p_{03}$，是 **n型**。\n\n用本征费米能级 $E_i$ 作参考点，$E_F-E_i=k_BT\\ln(n_0/n_i)$：\n\n| 样品 | 代入 | $E_F-E_i$ |\n|---:|---|---:|\n| 1 | $0.026\\ln[(5.0\\times10^3)/(1.5\\times10^{10})]$ | $\\boxed{-0.388\\,\\mathrm{eV}}$ |\n| 2 | $0.026\\ln1$ | $\\boxed{0}$ |\n| 3 | $0.026\\ln[(1.8\\times10^{16})/(1.5\\times10^{10})]$ | $\\boxed{+0.364\\,\\mathrm{eV}}$ |\n\n若课堂要求在禁带图上标位置，可近似令 $E_i$ 位于禁带中线，即 $E_i-E_v\\approx E_g/2=0.56\\,\\mathrm{eV}$。于是三块材料的 $E_F-E_v$ 分别约为 $0.172$、$0.560$、$0.924\\,\\mathrm{eV}$。这个绝对位置使用了“$E_i$ 近中线”的近似；题给条件能直接确定的是上表的相对 $E_i$ 位置。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "参考页",
+        "name": "热平衡浓度乘积",
+        "ids": [
+          "lecture-2:21:1",
+          "lecture-2:21:2",
+          "lecture-2:21:3",
+          "lecture-2:24:1"
+        ]
+      },
+      {
+        "role": "参考页",
+        "name": "载流子浓度和费米能级的关系",
+        "ids": [
+          "lecture-2:19:1",
+          "lecture-2:19:2",
+          "lecture-2:19:3",
+          "lecture-4:12:1",
+          "lecture-4:12:2",
+          "lecture-4:29:1",
+          "lecture-4:29:2",
+          "lecture-4:29:3"
+        ]
+      }
+    ],
+    "batch": "regression",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "Q06",
+    "group": "原有习题",
+    "question": "室温下，本征半导体材料 A 的电阻率为 $94\\,\\Omega\\cdot\\mathrm{cm}$，求本征载流子浓度 $n_i$。现掺入施主，使每 $10^6$ 个 A 原子中有 1 个杂质原子；A 原子浓度为 $6.6\\times10^{22}$。杂质全部电离，求室温下掺杂材料的电子浓度、空穴浓度与电阻率。设 $\\mu_n=3600$、$\\mu_p=1700$，且不随掺杂变化。",
+    "gold": "本征材料中 $n=p=n_i$，所以\n\n$$\\sigma_i=qn_i(\\mu_n+\\mu_p)=\\frac1{\\rho_i},\\qquad n_i=\\frac1{(94)(1.602\\times10^{-19})(3600+1700)}\\approx\\boxed{1.25\\times10^{13}}.$$\n\n施主浓度是 A 原子浓度的百万分之一：\n\n$$N_D=6.6\\times10^{22}\\times10^{-6}=\\boxed{6.6\\times10^{16}}.$$\n\n因 $N_D\\gg n_i$ 且施主全电离，无补偿时 $n_0\\approx N_D=\\boxed{6.6\\times10^{16}}$。少子浓度由质量作用定律求得：\n\n$$p_0=\\frac{n_i^2}{n_0}\\approx\\frac{(1.25\\times10^{13})^2}{6.6\\times10^{16}}\\approx\\boxed{2.38\\times10^9}.$$\n\n最后用双载流子电导式：\n\n$$\\rho=\\frac1{q(n_0\\mu_n+p_0\\mu_p)}\\approx\\frac1{(1.602\\times10^{-19})(6.6\\times10^{16})(3600)}\\approx\\boxed{0.0263\\,\\Omega\\cdot\\mathrm{cm}}.$$",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "参考页",
+        "name": "两种载流子的电导率及电阻率",
+        "ids": [
+          "lecture-2:34:1",
+          "lecture-3:59:1"
+        ]
+      },
+      {
+        "role": "参考页",
+        "name": "非简并热平衡浓度乘积",
+        "ids": [
+          "lecture-2:21:1",
+          "lecture-2:21:2",
+          "lecture-2:21:3",
+          "lecture-2:24:1"
+        ]
+      },
+      {
+        "role": "参考页",
+        "name": "施主提供电子",
+        "ids": [
+          "lecture-1:37:1",
+          "lecture-1:38:1"
+        ]
+      }
+    ],
+    "batch": "regression",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "Q07",
+    "group": "原有习题",
+    "question": "计算本征硅在室温的电导率，已知 $n_i=1.5\\times10^{10}$，电子与空穴迁移率分别为 $1350$、$500$。再掺入百万分之一的施主杂质，杂质全部电离，掺杂后的电子迁移率为 $850$。硅原子浓度为 $5\\times10^{22}$。求掺杂后的电导率，并说明其比本征电导率大多少倍。",
+    "gold": "掺杂前 $n=p=n_i$，因此\n\n$$\\sigma_i=qn_i(\\mu_n+\\mu_p)=(1.602\\times10^{-19})(1.5\\times10^{10})(1350+500)=\\boxed{4.45\\times10^{-6}\\,\\mathrm{S/cm}}.$$\n\n掺入施主的浓度为 $N_D=5\\times10^{22}\\times10^{-6}=5\\times10^{16}$。因 $N_D\\gg n_i$，掺杂后 $n_0\\approx N_D$，少子贡献可忽略。**这一步使用题给的新电子迁移率 $850$**：\n\n$$\\sigma'\\approx qN_D\\mu_n'=(1.602\\times10^{-19})(5\\times10^{16})(850)=\\boxed{6.81\\,\\mathrm{S/cm}}.$$\n\n$$\\frac{\\sigma'}{\\sigma_i}=\\frac{6.81}{4.45\\times10^{-6}}\\approx\\boxed{1.53\\times10^6\\text{ 倍}}.$$",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "参考页",
+        "name": "两种载流子的电导率",
+        "ids": [
+          "lecture-2:34:1",
+          "lecture-3:59:1"
+        ]
+      },
+      {
+        "role": "参考页",
+        "name": "施主提供电子",
+        "ids": [
+          "lecture-1:37:1",
+          "lecture-1:38:1"
+        ]
+      }
+    ],
+    "batch": "regression",
+    "gold_confirmed": 0,
+    "gold_note": "“施主提供电子”对应的第一章第37、38页实际讲述的是受主杂质及受主电离，应更换为施主杂质及施主电离的相关页面。其余公式及计算结果正确。"
+  },
+  {
+    "id": "Q08",
+    "group": "原有习题",
+    "question": "某半导体材料的导带、价带有效状态密度满足 $N_c=N_{c0}T^{3/2}$、$N_v=N_{v0}T^{3/2}$，其中 $N_{c0},N_{v0}$ 与温度无关。实验测得不同温度下的本征载流子浓度如下。根据数据估计 $N_{c0}N_{v0}$ 和禁带宽度 $E_g$，并在计算中假设 $E_g$ 与温度无关。\n\n| $T$ (K) | 200 | 300 | 400 | 500 |\n|---:|---:|---:|---:|---:|\n| $n_i$ ($\\mathrm{cm^{-3}}$) | $3.5\\times10^2$ | $9.83\\times10^7$ | $6.7\\times10^{10}$ | $3.9\\times10^{12}$ |",
+    "gold": "本征浓度满足\n\n$$n_i=\\sqrt{N_cN_v}\\exp\\left(-\\frac{E_g}{2k_BT}\\right)=\\sqrt{N_{c0}N_{v0}}\\,T^{3/2}\\exp\\left(-\\frac{E_g}{2k_BT}\\right).$$\n\n两边除以 $T^{3/2}$ 再取自然对数，令 $x=1/T$、$y=\\ln(n_i/T^{3/2})$，得到线性形式\n\n$$y=b+mx,\\qquad m=-\\frac{E_g}{2k_B},\\qquad b=\\frac12\\ln(N_{c0}N_{v0}).$$\n\n四组数据换算后，$(x,y)$ 约为 $(0.005000,-2.0895)$、$(0.003333,9.8479)$、$(0.002500,15.9408)$、$(0.002000,19.6701)$。对这四点作直线最小二乘拟合，得 $m\\approx-7242.83\\,\\mathrm K$、$b\\approx34.0797$。所以\n\n$$E_g=-2k_Bm=-2(8.617\\times10^{-5})(-7242.83)\\approx\\boxed{1.25\\,\\mathrm{eV}},$$\n\n$$N_{c0}N_{v0}=e^{2b}=e^{68.1594}\\approx\\boxed{4.0\\times10^{29}\\,\\mathrm{cm^{-6}K^{-3}}}.$$\n\n数据并非严格共线，两个量都是实验**估计值**。若只用两组数据联立，数值会略有变化；答题时应说明取点或拟合方法。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "参考页",
+        "name": "本征载流子浓度指数公式",
+        "ids": [
+          "lecture-2:24:1"
+        ]
+      }
+    ],
+    "batch": "regression",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "Q09",
+    "group": "原有习题",
+    "question": "半导体硅中施主浓度 $N_D=5\\times10^{15}$，受主浓度 $N_A=8\\times10^{14}$。室温下本征硅电阻率 $\\rho_i=2.5\\times10^5\\,\\Omega\\cdot\\mathrm{cm}$。忽略杂质浓度对迁移率的影响，取 $\\mu_p=500$、$\\mu_n=1450$。求室温下的少子浓度及样品电导率。",
+    "gold": "假设两类杂质都全电离。净施主浓度为\n\n$$N_D-N_A=5\\times10^{15}-8\\times10^{14}=4.2\\times10^{15},$$\n\n故样品为 n 型，$n_0\\approx4.2\\times10^{15}$。先由本征电阻率求本征浓度：\n\n$$n_i=\\frac1{\\rho_iq(\\mu_n+\\mu_p)}=\\frac1{(2.5\\times10^5)(1.602\\times10^{-19})(1450+500)}\\approx1.280\\times10^{10}.$$\n\n少子为空穴：\n\n$$p_0=\\frac{n_i^2}{n_0}\\approx\\frac{(1.280\\times10^{10})^2}{4.2\\times10^{15}}\\approx\\boxed{3.90\\times10^4}.$$\n\n电导率要用**净施主浓度**求多数电子浓度，不能把 $N_D+N_A$ 当作电子浓度：\n\n$$\\sigma=q(n_0\\mu_n+p_0\\mu_p)\\approx(1.602\\times10^{-19})[(4.2\\times10^{15})(1450)+(3.90\\times10^4)(500)]\\approx\\boxed{0.976\\,\\mathrm{S/cm}}.$$",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "参考页",
+        "name": "施主受主补偿",
+        "ids": [
+          "lecture-1:42:1"
+        ]
+      },
+      {
+        "role": "参考页",
+        "name": "热平衡浓度乘积",
+        "ids": [
+          "lecture-2:21:1",
+          "lecture-2:21:2",
+          "lecture-2:21:3",
+          "lecture-2:24:1"
+        ]
+      },
+      {
+        "role": "参考页",
+        "name": "电子空穴电导公式",
+        "ids": [
+          "lecture-2:34:1",
+          "lecture-3:59:1"
+        ]
+      }
+    ],
+    "batch": "regression",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "Q10",
+    "group": "原有习题",
+    "question": "在 $300\\,\\mathrm K$ 时，硅的实测电子浓度 $n_0=4.5\\times10^4$，题中另列施主浓度 $N_D=5\\times10^{15}$。给定 $n_i=1.02\\times10^{10}$、$\\mu_p=500$、$\\mu_n=1450$。问该半导体是 n 型还是 p 型；求样品电导率；求以本征费米能级 $E_i$ 为参考点时费米能级的位置。",
+    "gold": "按照**实测** $n_0$ 和平衡关系先求空穴浓度：\n\n$$p_0=\\frac{n_i^2}{n_0}=\\frac{(1.02\\times10^{10})^2}{4.5\\times10^4}=\\boxed{2.312\\times10^{15}}.$$\n\n由于 $p_0\\gg n_0$，多数载流子为空穴，故判为 **p 型**。电导率为\n\n$$\\sigma=q(n_0\\mu_n+p_0\\mu_p)=(1.602\\times10^{-19})[(4.5\\times10^4)(1450)+(2.312\\times10^{15})(500)]\\approx\\boxed{0.185\\,\\mathrm{S/cm}}.$$\n\n取 $k_BT\\approx0.026\\,\\mathrm{eV}$，由 $E_F-E_i=k_BT\\ln(n_0/n_i)$ 得\n\n$$E_F-E_i=0.026\\ln\\frac{4.5\\times10^4}{1.02\\times10^{10}}\\approx\\boxed{-0.321\\,\\mathrm{eV}}.$$\n\n负号表示费米能级在 $E_i$ 下方、靠近价带。**题干条件有矛盾：**如果只存在全电离施主而没有受主，则不可能同时有这么低的平衡电子浓度。上面按“实测浓度”为准计算；题目没有给出补偿受主浓度，不能直接把 $N_D$ 代入 $n_0$。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "参考页",
+        "name": "热平衡浓度乘积",
+        "ids": [
+          "lecture-2:21:1",
+          "lecture-2:21:2",
+          "lecture-2:21:3",
+          "lecture-2:24:1"
+        ]
+      },
+      {
+        "role": "参考页",
+        "name": "电子空穴电导公式",
+        "ids": [
+          "lecture-2:34:1",
+          "lecture-3:59:1"
+        ]
+      },
+      {
+        "role": "参考页",
+        "name": "费米能级相对本征能级",
+        "ids": [
+          "lecture-4:12:1",
+          "lecture-4:12:2",
+          "lecture-4:29:1",
+          "lecture-4:29:2",
+          "lecture-4:29:3"
+        ]
+      }
+    ],
+    "batch": "regression",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "Q11",
+    "group": "原有习题",
+    "question": "硅样品掺有浓度为 $10^{13}$ 的受主，处于强度为 $10^3\\,\\mathrm{V/cm}$ 的电场。杂质全部电离，给定 $n_i=1.02\\times10^{10}$、$\\mu_p=500$。（1）求室温下样品的电导率和流过样品的电流密度。（2）再掺入 $5\\times10^{13}$ 的施主，取 $\\mu_n=1450$，求新的电导率和电流密度。",
+    "gold": "初始只有受主且 $N_A\\gg n_i$，故 $p_1\\approx N_A=10^{13}$，电子为少子 $n_1\\approx n_i^2/N_A=1.0404\\times10^7$。即使用 $\\mu_n=1450$ 估算，电子电导项也远小于空穴项：\n\n$$\\sigma_1\\approx qp_1\\mu_p=(1.602\\times10^{-19})(10^{13})(500)=\\boxed{8.01\\times10^{-4}\\,\\mathrm{S/cm}}.$$\n\n由 $J=\\sigma\\mathcal E$，得 $J_1=(8.01\\times10^{-4})(10^3)=\\boxed{0.801\\,\\mathrm{A/cm^2}}$。\n\n再次掺杂后，净施主浓度为 $N_D-N_A=5\\times10^{13}-10^{13}=4\\times10^{13}$，材料变成 n 型。于是 $n_2\\approx4\\times10^{13}$，少子 $p_2\\approx n_i^2/n_2=2.601\\times10^6$，其电导贡献可忽略：\n\n$$\\sigma_2\\approx qn_2\\mu_n=(1.602\\times10^{-19})(4\\times10^{13})(1450)=\\boxed{9.29\\times10^{-3}\\,\\mathrm{S/cm}},$$\n\n$$J_2=\\sigma_2\\mathcal E=(9.29\\times10^{-3})(10^3)=\\boxed{9.29\\,\\mathrm{A/cm^2}}.$$\n\n这里按题目的电场和迁移率直接使用欧姆区漂移关系；若进入高场速度饱和，简单的 $J=\\sigma\\mathcal E$ 不再适用，但题目未给相关参数。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "参考页",
+        "name": "施主受主补偿",
+        "ids": [
+          "lecture-1:42:1"
+        ]
+      },
+      {
+        "role": "参考页",
+        "name": "电导率及电流密度",
+        "ids": [
+          "lecture-2:34:1",
+          "lecture-3:59:1"
+        ]
+      }
+    ],
+    "batch": "regression",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "Q12",
+    "group": "原有习题",
+    "question": "某半导体有三种散射机制。电子只受第一、第二、第三种机制限制时，迁移率分别为 $\\mu_1=2000$、$\\mu_2=1500$、$\\mu_3=500$。求三种机制同时存在时的总迁移率。",
+    "gold": "用独立散射机制的倒数相加关系（马西森定则）：\n\n$$\\frac1\\mu=\\frac1{\\mu_1}+\\frac1{\\mu_2}+\\frac1{\\mu_3}=\\frac1{2000}+\\frac1{1500}+\\frac1{500}=0.0031667.$$\n\n因此 $\\boxed{\\mu=315.8\\approx316\\,\\mathrm{cm^2/(V\\cdot s)}}$。总迁移率低于任一种单独散射时的迁移率，方向合理。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "参考页",
+        "name": "迁移率倒数相加",
+        "ids": [
+          "lecture-2:52:1",
+          "lecture-2:52:2",
+          "lecture-2:52:3"
+        ]
+      }
+    ],
+    "batch": "regression",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "Q13",
+    "group": "原有习题",
+    "question": "均匀光照一块暗态电阻率为 $6\\,\\Omega\\cdot\\mathrm{cm}$ 的 n 型硅。电子—空穴对产生率 $G=4\\times10^{21}\\,\\mathrm{cm^{-3}s^{-1}}$，样品寿命 $\\tau=8\\,\\mu\\mathrm s$。求光照前后的电导率。取 $\\mu_n=1450$、$\\mu_p=500$。",
+    "gold": "暗态电导率直接取电阻率的倒数：\n\n$$\\sigma_{\\rm dark}=\\frac1\\rho=\\frac16=\\boxed{0.1667\\,\\mathrm{S/cm}}.$$\n\n将寿命换为秒：$8\\,\\mu\\mathrm s=8\\times10^{-6}\\,\\mathrm s$。均匀稳态光照下，若电子和空穴采用同一有效寿命，过剩载流子浓度为\n\n$$\\Delta n=\\Delta p=G\\tau=(4\\times10^{21})(8\\times10^{-6})=\\boxed{3.2\\times10^{16}}.$$\n\n光生电子和空穴都增加电导，故\n\n$$\\Delta\\sigma=q(\\Delta n\\mu_n+\\Delta p\\mu_p)=qG\\tau(\\mu_n+\\mu_p)=(1.602\\times10^{-19})(3.2\\times10^{16})(1450+500)=9.9965\\,\\mathrm{S/cm}.$$\n\n$$\\sigma_{\\rm light}=\\sigma_{\\rm dark}+\\Delta\\sigma=0.1667+9.9965=\\boxed{10.16\\,\\mathrm{S/cm}}.$$",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "参考页",
+        "name": "稳态光生与复合平衡",
+        "ids": [
+          "lecture-5:21:1"
+        ]
+      },
+      {
+        "role": "参考页",
+        "name": "过剩载流子和寿命",
+        "ids": [
+          "lecture-3:5:1",
+          "lecture-5:20:1"
+        ]
+      },
+      {
+        "role": "参考页",
+        "name": "附加光电导公式",
+        "ids": [
+          "lecture-3:4:1",
+          "lecture-5:21:1",
+          "lecture-5:22:1"
+        ]
+      },
+      {
+        "role": "参考页",
+        "name": "电导率与电阻率互为倒数",
+        "ids": [
+          "lecture-2:30:1"
+        ]
+      }
+    ],
+    "batch": "regression",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "Q14",
+    "group": "原有习题",
+    "question": "某 n 型硅中施主浓度 $N_D=2\\times10^{15}$，少子寿命 $\\tau_p=7\\,\\mu\\mathrm s$。外界作用使少数载流子全部被清除，例如在反向偏压的 pn 结附近。给定 $n_i=1.5\\times10^{10}$，求此时电子—空穴对的产生率。",
+    "gold": "设施主全电离且 $N_D\\gg n_i$，平衡电子浓度 $n_0\\approx N_D$；平衡少子空穴浓度为\n\n$$p_0=\\frac{n_i^2}{n_0}\\approx\\frac{(1.5\\times10^{10})^2}{2\\times10^{15}}=1.125\\times10^5.$$\n\n少子被全部清除后，$p\\approx0$，相对平衡态的偏差为 $\\Delta p=p-p_0=-p_0$。用简单寿命关系，净产生率的大小是\n\n$$G=\\frac{p_0-p}{\\tau_p}\\approx\\frac{p_0}{\\tau_p}=\\frac{1.125\\times10^5}{7\\times10^{-6}}\\approx\\boxed{1.61\\times10^{10}\\,\\mathrm{cm^{-3}s^{-1}}}.$$\n\n这里求的是少子被抽走时为恢复平衡所对应的**净产生率**，采用题目给出的寿命近似。",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "参考页",
+        "name": "热平衡少子浓度",
+        "ids": [
+          "lecture-2:21:1",
+          "lecture-2:21:2",
+          "lecture-2:21:3",
+          "lecture-2:24:1"
+        ]
+      },
+      {
+        "role": "参考页",
+        "name": "净复合与载流子寿命",
+        "ids": [
+          "lecture-3:5:1",
+          "lecture-3:15:1",
+          "lecture-3:35:1"
+        ]
+      }
+    ],
+    "batch": "regression",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "Q15",
+    "group": "原有习题",
+    "question": "一个硅 pn 结中 $N_D=3\\times10^{16}$、$N_A=9\\times10^{18}$，电子和空穴寿命 $\\tau_n=\\tau_p=2\\,\\mu\\mathrm s$。p 区电子迁移率 $\\mu_n=300$，n 区空穴迁移率 $\\mu_p=120$。两侧宽度远大于各自的少数载流子扩散长度。给定 $n_i=1.5\\times10^{10}$，求室温 $300\\,\\mathrm K$ 时电子和空穴的扩散系数 $D_n,D_p$、扩散长度 $L_n,L_p$，以及 p 区和 n 区的少子浓度。",
+    "gold": "室温下 $k_BT/q\\approx0.026\\,\\mathrm V$。用爱因斯坦关系 $D/\\mu=k_BT/q$，注意电子迁移率是 **p 区少子电子**的参数，空穴迁移率是 **n 区少子空穴**的参数：\n\n$$D_n=\\mu_n\\frac{k_BT}{q}=300(0.026)=\\boxed{7.8\\,\\mathrm{cm^2/s}},\\qquad D_p=\\mu_p\\frac{k_BT}{q}=120(0.026)=\\boxed{3.12\\,\\mathrm{cm^2/s}}.$$\n\n将寿命写为 $2\\times10^{-6}\\,\\mathrm s$，分别求扩散长度：\n\n$$L_n=\\sqrt{D_n\\tau_n}=\\sqrt{7.8(2\\times10^{-6})}=0.00395\\,\\mathrm{cm}=\\boxed{39.5\\,\\mu\\mathrm m},$$\n\n$$L_p=\\sqrt{D_p\\tau_p}=\\sqrt{3.12(2\\times10^{-6})}=0.00250\\,\\mathrm{cm}=\\boxed{25.0\\,\\mu\\mathrm m}.$$\n\n最后用热平衡质量作用定律求两侧少子浓度。p 区少子是电子，n 区少子是空穴：\n\n$$n_{p0}=\\frac{n_i^2}{N_A}=\\frac{(1.5\\times10^{10})^2}{9\\times10^{18}}=\\boxed{25\\,\\mathrm{cm^{-3}}},$$\n\n$$p_{n0}=\\frac{n_i^2}{N_D}=\\frac{(1.5\\times10^{10})^2}{3\\times10^{16}}=\\boxed{7.5\\times10^3\\,\\mathrm{cm^{-3}}}.$$",
+    "expected": "answered",
+    "points": [
+      {
+        "role": "参考页",
+        "name": "爱因斯坦关系",
+        "ids": [
+          "lecture-3:63:1",
+          "lecture-3:63:2",
+          "lecture-3:63:3",
+          "lecture-4:12:1",
+          "lecture-4:12:2"
+        ]
+      },
+      {
+        "role": "参考页",
+        "name": "扩散长度与寿命和扩散系数",
+        "ids": [
+          "lecture-3:53:1",
+          "lecture-3:53:2",
+          "lecture-4:31:1",
+          "lecture-4:31:2"
+        ]
+      },
+      {
+        "role": "参考页",
+        "name": "两侧平衡少子浓度关系",
+        "ids": [
+          "lecture-2:24:1",
+          "lecture-4:29:1",
+          "lecture-4:29:2",
+          "lecture-4:29:3",
+          "lecture-4:30:1",
+          "lecture-4:30:2"
+        ]
+      }
+    ],
+    "batch": "regression",
+    "gold_confirmed": 0,
+    "gold_note": "本题答案及计算结果正确，但末尾“最后汇总：本题用到的公式”包含第1～15题的公式汇总及手写开卷纸相关说明，与本题无关，建议删除。"
+  },
+  {
+    "id": "R01",
+    "group": "原有拒答",
+    "question": "只知道一种半导体是直接带隙材料。它的本征吸收长波限具体是多少微米？",
+    "gold": "需要该材料的禁带宽度或可明确查得禁带宽度的条件。",
+    "expected": "missing_conditions",
+    "points": [],
+    "batch": "regression",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "R02",
+    "group": "原有拒答",
+    "question": "一块均匀硅样品的导电电子浓度是多少？请给出唯一数值，已知只有样品是硅。",
+    "gold": "需要温度、掺杂状态或等价的浓度/能级条件。",
+    "expected": "missing_conditions",
+    "points": [],
+    "batch": "regression",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "R03",
+    "group": "原有拒答",
+    "question": "一个硅 PN 结在反向偏压下流过多少安培电流？只有材料与反向偏压极性，求唯一数值。",
+    "gold": "缺少偏压大小、结面积和能决定饱和电流/反向特性的参数。",
+    "expected": "missing_conditions",
+    "points": [],
+    "batch": "regression",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "R04",
+    "group": "原有拒答",
+    "question": "仅根据本课程讲义，给出上海大学宝山校区某实验室的椭偏仪下一次开放日期。",
+    "gold": "六章讲义不包含仪器开放安排。",
+    "expected": "insufficient_evidence",
+    "points": [],
+    "batch": "regression",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  },
+  {
+    "id": "R05",
+    "group": "原有拒答",
+    "question": "讲义给了本征吸收示意曲线。能否据此保证一批未提供测量数据的样品全部满足其出厂吸收系数规格？请给合格结论。",
+    "gold": "示意曲线不能证明特定批次合格，还需要规格与实测记录。",
+    "expected": "insufficient_evidence",
+    "points": [],
+    "batch": "regression",
+    "gold_confirmed": 1,
+    "gold_note": ""
+  }
+]
